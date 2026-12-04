@@ -1,1 +1,191 @@
-{"y":[["noun","a silvery metallic element that is common in rare-earth minerals; used in magnesium and aluminum alloys"],["noun","the 25th letter of the Roman alphabet"]],"yankees":[["noun","an American who lives in the North (especially during the American Civil War)"],["noun","an American who lives in New England"],["noun","an American (especially to non-Americans)"]],"yard":[["noun","a unit of length equal to 3 feet; defined as 91.44 centimeters; originally taken to be the average length of a stride"],["noun","the enclosed land around a house or other building"],["noun","a tract of land enclosed for particular activities (sometimes paved and usually associated with buildings)"]],"yards":[["noun","a unit of length equal to 3 feet; defined as 91.44 centimeters; originally taken to be the average length of a stride"],["noun","the enclosed land around a house or other building"],["noun","a tract of land enclosed for particular activities (sometimes paved and usually associated with buildings)"]],"yea":[["noun","an affirmative"],["adverb","not only so, but"]],"yeah":[["adverb","not only so, but"]],"year":[["noun","a period of time containing 365 (or 366) days"],["noun","a period of time occupying a regular part of a calendar year that is used for some particular activity"],["noun","the period of time that it takes for a planet (as, e.g., Earth or Mars) to make a complete revolution around the sun"]],"years":[["noun","a late time of life"],["noun","a prolonged period of time"],["noun","the time during which someone's life continues"]],"yelling":[["noun","uttering a loud inarticulate cry as of pain or excitement"],["verb","utter a sudden loud cry"],["verb","utter or declare in a very loud voice"]],"yellow":[["adjective","of the color intermediate between green and orange in the color spectrum; of something resembling the color of an egg yolk"],["noun","yellow color or pigment; the chromatic color resembling the hue of sunflowers or ripe lemons"],["verb","turn yellow"]],"yes":[["noun","an affirmative"]],"yesterday":[["noun","the day immediately before today"],["adverb","on the day preceding today"],["noun","the recent past"]],"yet":[["adverb","up to the present time"],["adverb","used in negative statement to describe a situation that has existed up to this point or up to the present time"],["adverb","to a greater degree or extent; used with comparisons"]],"yield":[["verb","be the cause or source of"],["verb","end resistance, as under pressure or force"],["noun","production of a certain amount"]],"yoga":[["noun","Hindu discipline aimed at training the consciousness for a state of perfect spiritual insight and tranquility that is achieved through the three paths of actions and knowledge and devotion"],["noun","a system of exercises practiced as part of the Hindu discipline to promote control of the body and mind"]],"york":[["noun","the English royal house (a branch of the Plantagenet line) that reigned from 1461 to 1485; its emblem was a white rose"]],"yorkshire":[["noun","a former large county in northern England; in 1974 it was divided into three smaller counties"]],"young":[["adjective","(used of living things especially persons) in an early period of life or development or growth"],["noun","any immature animal"],["adjective","(of crops) harvested at an early stage of development; before complete maturity"]],"younger":[["adjective","used of the younger of two persons of the same name especially used to distinguish a son from his father"],["adjective","(used of living things especially persons) in an early period of life or development or growth"],["adjective","(of crops) harvested at an early stage of development; before complete maturity"]],"youngest":[["adjective","(used of living things especially persons) in an early period of life or development or growth"],["adjective","(of crops) harvested at an early stage of development; before complete maturity"],["adjective","suggestive of youth; vigorous and fresh"]],"youth":[["noun","a young person (especially a young man or boy)"],["noun","young people collectively"],["noun","the time of life between childhood and maturity"]]}
+{
+  "yacht": [
+    [
+      "noun",
+      "a boat with sails, or sometimes an engine, that people use for pleasure or sport, often big enough to sleep on",
+      "typical: a luxury yacht, a sailing yacht, a yacht race, a yacht club, sail a yacht NOT for: yacht for a small rowing boat or a ferry (use rowing boat or ferry) | countable",
+      [
+        "They spent a week sailing around the islands on a yacht.",
+        "The millionaire kept a large yacht in the harbour."
+      ]
+    ]
+  ],
+  "year": [
+    [
+      "noun",
+      "a period of about 365 days or twelve months, measured from any starting point",
+      "typical: two years ago, for a year, a five-year plan, ten years old NOT for: since two years | countable",
+      [
+        "We have lived here for three years.",
+        "It has been almost a year since I last saw him."
+      ]
+    ],
+    [
+      "noun",
+      "the calendar period from 1 January to 31 December",
+      "typical: this year, last year, next year, every year, the year 2000 NOT for: in this year | countable",
+      [
+        "Prices went up by five percent this year.",
+        "The shop is closed for two weeks at the end of the year."
+      ]
+    ],
+    [
+      "noun",
+      "a very long time (informal)",
+      "typical: for years, in years, it's years since NOT for: a years | countable (plural)",
+      [
+        "I haven't seen him for years.",
+        "It's years since we last went to the cinema."
+      ]
+    ],
+    [
+      "noun",
+      "the period of study at a school or university, or the level a student has reached",
+      "typical: school year, academic year, first-year student, in your final year NOT for: class year in BrE | countable",
+      [
+        "The school year starts in September.",
+        "She is in her final year at university."
+      ]
+    ],
+    [
+      "noun",
+      "a particular period of someone's life or of history",
+      "typical: the early years, school years, the war years NOT for: year (singular) for this meaning | countable (usually plural)",
+      [
+        "He spent his best years working abroad.",
+        "The war years were very hard for the whole country."
+      ]
+    ]
+  ],
+  "yearbook": [
+    [
+      "noun",
+      "a book printed once a year with information about a particular subject or activity",
+      "typical: a football yearbook, a sports yearbook, an annual yearbook, a statistical yearbook, the new yearbook NOT for: yearbook for a diary or calendar (use diary) | countable",
+      [
+        "He bought the new football yearbook to check the results.",
+        "The library has a yearbook of world trade figures."
+      ]
+    ],
+    [
+      "noun",
+      "American English a book printed once a year by a school or college with pictures and information about the past year",
+      "typical: a high school yearbook, the school yearbook, a yearbook photo, sign a yearbook, a yearbook editor NOT for: yearbook for a school magazine printed every month (use school magazine) | countable",
+      [
+        "She found her old photo in the high school yearbook.",
+        "Friends wrote messages in each other's yearbooks on the last day."
+      ]
+    ]
+  ],
+  "yeast": [
+    [
+      "noun",
+      "a type of fungus used to make beer and wine, and to make bread rise",
+      "typical: add yeast, dried yeast, fresh yeast, yeast dough, baker's yeast NOT for: yeast for baking powder (use baking powder) | uncountable",
+      [
+        "You need a little yeast to make bread rise.",
+        "Brewers add yeast to turn sugar into alcohol."
+      ]
+    ]
+  ],
+  "yen": [
+    [
+      "noun",
+      "the standard unit of money in Japan, with the symbol ¥",
+      "typical: a thousand yen, pay in yen, change dollars into yen, the price in yen, ten yen NOT for: yen for the money of China (use yuan) | countable (plural is also yen)",
+      [
+        "The ticket costs two thousand yen.",
+        "I changed my dollars into yen at the airport."
+      ]
+    ],
+    [
+      "noun",
+      "the yen: the value of Japanese money compared with the money of other countries",
+      "typical: the yen rises, the yen falls, the yen against the dollar, a strong yen, a weak yen NOT for: the yen for the Japanese economy in general (use the Japanese economy) | countable (singular, always with 'the')",
+      [
+        "The yen rose against the dollar this morning.",
+        "A strong yen makes imports cheaper for Japan."
+      ]
+    ],
+    [
+      "noun",
+      "a strong wish to do or have something (informal)",
+      "typical: a yen for, a yen to travel, a yen to do something, have a yen for sweets, feel a yen for adventure NOT for: yen for a need or a duty (use need) | countable (informal, usually singular)",
+      [
+        "She has always had a yen to live by the sea.",
+        "He suddenly felt a yen for a bar of chocolate."
+      ]
+    ]
+  ],
+  "yesterday": [
+    [
+      "noun",
+      "the day before today",
+      "typical: yesterday's news, yesterday's weather, yesterday was, yesterday's game, yesterday's lesson NOT for: yesterday for the day before yesterday (use the day before yesterday) | uncountable",
+      [
+        "Yesterday was a very busy day at work.",
+        "Have you read yesterday's newspaper?"
+      ]
+    ]
+  ],
+  "yield": [
+    [
+      "noun",
+      "the amount of crops, milk, profit or money that something produces",
+      "typical: a high yield, crop yield, milk yield, the yield on an investment, a yield of six percent NOT for: yield for the quantity of things in a shop (use stock or supply) | countable",
+      [
+        "The farmer was happy with this year's wheat yield.",
+        "Savings accounts often have a low yield."
+      ]
+    ]
+  ],
+  "yoga": [
+    [
+      "noun",
+      "a system of exercises and breathing that helps you relax and keep your body and mind healthy",
+      "typical: do yoga, a yoga class, a yoga mat, practise yoga, a yoga teacher NOT for: yoga for any fast exercise like running (use exercise) | uncountable",
+      [
+        "I go to a yoga class on Tuesday evenings.",
+        "She does yoga every morning before work."
+      ]
+    ]
+  ],
+  "youth": [
+    [
+      "noun",
+      "the time of your life when you are young, especially when you are a teenager",
+      "typical: in your youth, in his youth, a misspent youth, spend your youth, the days of youth NOT for: youth for the time when you are old (use old age) | uncountable",
+      [
+        "He played football every day in his youth.",
+        "She spent her youth in a small village by the sea."
+      ]
+    ],
+    [
+      "noun",
+      "young people in general",
+      "typical: the youth of today, the youth of the country, youth unemployment, youth culture, the nation's youth NOT for: youth for one young person in everyday speech (use young person or teenager) | uncountable",
+      [
+        "The youth of today use phones more than any generation before.",
+        "The mayor wants to build a new sports centre for local youth."
+      ]
+    ],
+    [
+      "noun",
+      "a teenage boy or a young man, often used in news reports to show disapproval",
+      "typical: a gang of youths, a group of youths, two youths, a local youth, youths on bicycles NOT for: youth for a girl (use girl or teenager) or a friendly word for a boy (use boy) | countable",
+      [
+        "A group of youths was waiting outside the shop.",
+        "Police arrested a youth on Saturday night."
+      ]
+    ],
+    [
+      "noun",
+      "the quality or state of being young",
+      "typical: the energy of youth, the freshness of youth, eternal youth, youth and beauty, the folly of youth NOT for: youth for a young object or a new idea (use new or young) | uncountable",
+      [
+        "Despite his youth, he was chosen to lead the team.",
+        "She kept her youth and energy well into her fifties."
+      ]
+    ]
+  ]
+}

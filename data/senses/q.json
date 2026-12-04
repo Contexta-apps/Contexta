@@ -1,1 +1,487 @@
-{"q":[["noun","the 17th letter of the Roman alphabet"]],"qualified":[["adjective","meeting the proper standards and requirements and training for an office or position or task"],["adjective","limited or restricted; not absolute"],["adjective","holding appropriate documentation and officially on record as qualified to perform a specified function or practice a specified skill"]],"qualify":[["verb","prove capable or fit; meet requirements"],["verb","pronounce fit or able"],["verb","make more specific"]],"qualifying":[["noun","the grammatical relation that exists when a word qualifies the meaning of the phrase"],["noun","success in satisfying a test or requirement"],["verb","prove capable or fit; meet requirements"]],"qualities":[["noun","an essential and distinguishing attribute of something or someone; --Shakespeare"],["noun","a degree or grade of excellence or worth"],["noun","a characteristic property that defines the apparent individual nature of something"]],"quality":[["noun","an essential and distinguishing attribute of something or someone; --Shakespeare"],["noun","a degree or grade of excellence or worth"],["noun","a characteristic property that defines the apparent individual nature of something"]],"quantity":[["noun","how much there is or how many there are of something that you can quantify"],["noun","an adequate or large amount"],["noun","the concept that something has a magnitude and can be represented in mathematical expressions by a constant or a variable"]],"quantum":[["noun","a discrete amount of something that is analogous to the quantities in quantum theory"],["noun","(physics) the smallest discrete quantity of some physical property that a system can possess (according to quantum theory)"]],"quarter":[["noun","one of four equal parts"],["noun","a district of a city having some distinguishing character"],["noun","(football, professional basketball) one of four divisions into which some games are divided"]],"quarterback":[["noun","(football) the person who plays quarterback"],["noun","(American football) the position of the football player in the backfield who directs the offensive play of his team"],["verb","play the quarterback"]],"quarterly":[["adjective","of or relating to or consisting of a quarter"],["noun","a periodical that is published every quarter (or four issues per year)"],["adverb","in diagonally opposed quarters of an escutcheon"]],"quarters":[["noun","housing available for people to live in"],["noun","one of four equal parts"],["noun","a district of a city having some distinguishing character"]],"quebec":[["noun","the French-speaking capital of the province of Quebec; situated on the Saint Lawrence River"],["noun","the largest province of Canada; a French colony from 1663 to 1759 when it was lost to the British"]],"queen":[["noun","the only fertile female in a colony of social insects such as bees and ants and termites; its function is to lay eggs"],["noun","a female sovereign ruler"],["noun","the wife or widow of a king"]],"queens":[["noun","a borough of New York City"],["noun","the only fertile female in a colony of social insects such as bees and ants and termites; its function is to lay eggs"],["noun","a female sovereign ruler"]],"queensland":[["noun","a state in northeastern Australia"]],"quest":[["noun","a search for an alternative that meets cognitive criteria"],["noun","the act of searching for something"],["verb","make a search (for)"]],"question":[["noun","an instance of questioning"],["noun","the subject matter at issue"],["verb","challenge the accuracy, probity, or propriety of"]],"questioned":[["verb","challenge the accuracy, probity, or propriety of"],["verb","pose a series of questions to"],["verb","pose a question"]],"questioning":[["noun","a request for information"],["adjective","perplexed (as if being expected to know something that you do not know)"],["verb","challenge the accuracy, probity, or propriety of"]],"questions":[["noun","an instance of questioning"],["noun","the subject matter at issue"],["noun","a sentence of inquiry that asks for a reply"]],"quick":[["adjective","accomplished rapidly and without delay"],["adverb","with little or no delay"],["adjective","hurried and brief"]],"quickly":[["adverb","with rapid movements"],["adverb","with little or no delay"],["adverb","without taking pains"]],"quiet":[["adjective","characterized by an absence or near absence of agitation or activity"],["adjective","free of noise or uproar; or making little if any sound"],["adjective","not showy or obtrusive"]],"quiet down":[["verb","become quiet or quieter"]],"quietly":[["adverb","with low volume"],["adverb","with little or no sound"],["adverb","with little or no activity or no agitation (`quiet' is a nonstandard variant for `quietly')"]],"quit":[["verb","put an end to a state or an activity"],["verb","give up or retire from a position"],["verb","go away or leave"]],"quite":[["adverb","to a degree (not used with a negative)"],["adverb","to the greatest extent; completely"],["adverb","of an unusually noticeable or exceptional or remarkable kind (not used with a negative)"]],"quote":[["verb","repeat a passage from"],["noun","a punctuation mark used to attribute the enclosed text to someone else"],["noun","a passage or expression that is quoted or cited"]],"quoted":[["verb","repeat a passage from"],["verb","name the price of"],["verb","refer to for illustration or proof"]],"quotes":[["noun","a punctuation mark used to attribute the enclosed text to someone else"],["noun","a passage or expression that is quoted or cited"],["verb","repeat a passage from"]]}
+{
+  "quagmire": [
+    [
+      "noun",
+      "an area of soft, wet, muddy ground that is difficult to walk through",
+      "typical: turn into a quagmire, a muddy quagmire, a quagmire of mud, a quagmire after the rain, stuck in a quagmire NOT for: quagmire for a clean pond or lake (use pond or lake) | countable (usually singular)",
+      [
+        "The football field turned into a quagmire after three days of rain.",
+        "The farm track was a quagmire and the car got stuck."
+      ]
+    ],
+    [
+      "noun",
+      "a difficult or complicated situation that is hard to escape from",
+      "typical: a legal quagmire, a political quagmire, a bureaucratic quagmire, a financial quagmire, bogged down in a quagmire NOT for: quagmire for a small problem that is easy to fix (use problem) | countable (usually singular)",
+      [
+        "The government was dragged into a military quagmire.",
+        "She got lost in a quagmire of rules and forms."
+      ]
+    ]
+  ],
+  "quake": [
+    [
+      "noun",
+      "an earthquake; informal, used especially in newspapers",
+      "typical: a powerful quake, a quake hits, a quake struck, quake victims, quake damage NOT for: quake for a small shaking of the ground (use tremor) | countable",
+      [
+        "A powerful quake hit the island early on Sunday.",
+        "Thousands of people lost their homes in the quake."
+      ]
+    ]
+  ],
+  "qualification": [
+    [
+      "noun",
+      "an exam, course or certificate that shows you have a certain level of skill or knowledge",
+      "typical: a university qualification, a teaching qualification, academic qualifications, a professional qualification, no formal qualifications NOT for: qualification for the school grade or mark you got (use grade or mark) | countable (usually plural)",
+      [
+        "She has a qualification in nursing from a local college.",
+        "You need good qualifications to get this job."
+      ]
+    ],
+    [
+      "noun",
+      "a skill, quality or experience that makes you suitable for a job or a position",
+      "typical: the right qualifications, qualifications for the job, the necessary qualifications, a qualification to lead, lack the qualifications NOT for: qualification for a person's good character only (use quality) | countable (usually plural)",
+      [
+        "Patience is the main qualification for a good teacher.",
+        "He has all the qualifications to become a manager."
+      ]
+    ],
+    [
+      "noun",
+      "the act of reaching the standard you need, for example by passing an exam or winning a match",
+      "typical: qualification for, upon qualification, qualification for the final, qualification for the World Cup, a qualification match NOT for: qualification for simply entering a competition (use entry) | uncountable",
+      [
+        "Our team celebrated its qualification for the final.",
+        "After qualification, she worked as a lawyer in London."
+      ]
+    ],
+    [
+      "noun",
+      "something that you add to a statement to make it less strong or less general",
+      "typical: without qualification, with some qualification, a qualification to the rule, an important qualification, accept with qualification NOT for: qualification for a polite rejection of an offer (use refusal) | both (countable, uncountable)",
+      [
+        "I agree with your plan, with one small qualification.",
+        "He praised the film without any qualification."
+      ]
+    ]
+  ],
+  "quality": [
+    [
+      "noun",
+      "how good or bad something is",
+      "typical: poor quality, high quality, good quality, the quality of, quality control NOT for: quality for the amount of something (use quantity) | both (countable and uncountable)",
+      [
+        "The quality of the water is good.",
+        "The shoes were of poor quality."
+      ]
+    ],
+    [
+      "noun",
+      "something that people may have as part of their character, such as courage or intelligence",
+      "typical: personal qualities, leadership qualities, good qualities, a quality of kindness, the qualities needed NOT for: quality for a job title (use position) | countable (usually plural)",
+      [
+        "She has strong leadership qualities.",
+        "Honesty is a quality I admire."
+      ]
+    ],
+    [
+      "noun",
+      "something that is typical of one thing and makes it different from other things",
+      "typical: the quality of light, an addictive quality, physical qualities, a special quality, a strange quality NOT for: quality for a colour (use colour) | countable",
+      [
+        "The light has a soft quality in the evening.",
+        "The drug has an addictive quality."
+      ]
+    ],
+    [
+      "noun",
+      "a high standard of something",
+      "typical: quality food, wines of quality, a quality product, quality over quantity, quality time NOT for: quality for something expensive (use luxury) | uncountable",
+      [
+        "The shop sells only quality furniture.",
+        "He is proud of the quality of his work."
+      ]
+    ]
+  ],
+  "quantity": [
+    [
+      "noun",
+      "an amount of something that you can count or measure",
+      "typical: a large quantity, a small quantity, in large quantities, the quantity of, quantity and quality NOT for: quantity for the number of separate people (use number) | both (countable, uncountable)",
+      [
+        "The recipe needs a small quantity of salt.",
+        "They bought food in large quantities for the party."
+      ]
+    ]
+  ],
+  "quantum": [
+    [
+      "noun",
+      "the smallest separate amount of energy, especially light (plural: quanta; technical)",
+      "typical: a quantum of energy, a quantum of light, quantum physics, quantum theory, quantum mechanics NOT for: quantum for a large amount of something (use amount) | countable",
+      [
+        "Light travels in small packets called quanta.",
+        "A quantum is the smallest unit of energy in this theory."
+      ]
+    ],
+    [
+      "noun",
+      "used before another noun to mean something that is very big or sudden (in phrases such as quantum leap)",
+      "typical: a quantum leap, a quantum jump, a quantum improvement, a quantum change, a quantum shift NOT for: quantum for a small gradual change (use step) | countable (usually in the phrase quantum leap)",
+      [
+        "The new medicine was a quantum leap in the treatment of the disease.",
+        "The invention brought a quantum jump in speed."
+      ]
+    ]
+  ],
+  "quarantine": [
+    [
+      "noun",
+      "a period of time or a place where a person or an animal is kept apart from others so that a disease cannot spread",
+      "typical: in quarantine, put someone in quarantine, a quarantine period, a quarantine kennel, quarantine rules NOT for: quarantine for a punishment or a prison (use prison) | uncountable",
+      [
+        "The dog was kept in quarantine for six months after the flight.",
+        "Passengers with a fever were put in quarantine."
+      ]
+    ]
+  ],
+  "quarry": [
+    [
+      "noun",
+      "a place where stone or sand is dug out of the ground",
+      "typical: a stone quarry, a slate quarry, a limestone quarry, work in a quarry, an abandoned quarry NOT for: quarry for a mine that digs out coal or metal (use mine) | countable",
+      [
+        "The stone for the old church came from a local quarry.",
+        "Workers use big machines to cut stone in the quarry."
+      ]
+    ],
+    [
+      "noun",
+      "a person or an animal that is being hunted or chased",
+      "typical: the hunter and his quarry, track the quarry, chase its quarry, the fox's quarry, pursue a quarry NOT for: quarry for a person who is a friend or an ally (use companion) | countable (singular)",
+      [
+        "The hunter followed his quarry through the forest.",
+        "The police finally caught up with their quarry."
+      ]
+    ]
+  ],
+  "quarter": [
+    [
+      "noun",
+      "one of four equal parts into which something can be divided",
+      "typical: a quarter of, three quarters of, cut into quarters, a quarter of the population, one quarter NOT for: quarter of (without a) for the same meaning (say a quarter of) | countable",
+      [
+        "I ate a quarter of the pizza.",
+        "About a quarter of the students walk to school."
+      ]
+    ],
+    [
+      "noun",
+      "a period of 15 minutes, used when telling the time",
+      "typical: a quarter past, a quarter to, a quarter of an hour, three quarters of an hour, a quarter after (AmE) NOT for: quarter for 25 minutes | countable",
+      [
+        "The film starts at a quarter past eight.",
+        "It is a quarter to six, so we must go."
+      ]
+    ],
+    [
+      "noun",
+      "a period of three months, used especially in business and finance",
+      "typical: the first quarter, the fourth quarter, in the third quarter, every quarter, quarterly results NOT for: quarter for a part of a game | countable",
+      [
+        "Sales rose sharply in the third quarter.",
+        "The company reports its results every quarter."
+      ]
+    ],
+    [
+      "noun",
+      "a coin used in the US and Canada that is worth 25 cents",
+      "typical: a quarter for, put in a quarter, pay in quarters, two quarters, the machine takes quarters NOT for: quarter for a part of a pound or euro | countable (US and Canada)",
+      [
+        "Do you have a quarter for the parking meter?",
+        "The machine only takes quarters."
+      ]
+    ],
+    [
+      "noun",
+      "an area of a town or city",
+      "typical: the old quarter, the Latin Quarter, the student quarter, a historic quarter, the Jewish quarter NOT for: quarter for a whole city | countable (usually singular)",
+      [
+        "We stayed in the old quarter near the river.",
+        "The student quarter has many cheap cafes."
+      ]
+    ]
+  ],
+  "quarterback": [
+    [
+      "noun",
+      "the player in American football who leads the team's attack and passes the ball to other players",
+      "typical: the starting quarterback, a star quarterback, throw a pass, the quarterback threw, the team's quarterback NOT for: quarterback for the person who leads a football team in other sports (use captain) | countable",
+      [
+        "The quarterback threw the ball to the receiver.",
+        "She dreams of becoming the best quarterback in the league."
+      ]
+    ]
+  ],
+  "quartet": [
+    [
+      "noun",
+      "a group of four singers or musicians who perform together",
+      "typical: a string quartet, a jazz quartet, a vocal quartet, play in a quartet, a quartet of musicians NOT for: quartet for a group of three or five performers (use trio or quintet) | countable",
+      [
+        "The string quartet played at the wedding.",
+        "He sings in a jazz quartet on Saturday nights."
+      ]
+    ],
+    [
+      "noun",
+      "a piece of music written for four performers",
+      "typical: a Mozart quartet, write a quartet, play a quartet, a piano quartet, a quartet by Beethoven NOT for: quartet for a piece of music for one instrument (use solo) | countable",
+      [
+        "They played a quartet by Haydn.",
+        "The composer wrote a quartet for two violins, a viola and a cello."
+      ]
+    ],
+    [
+      "noun",
+      "a group of four people or things of the same kind",
+      "typical: a quartet of something, a quartet of friends, a quartet of films, a quartet of books, a quartet of players NOT for: quartet for any group of more than four (use group) | countable",
+      [
+        "A quartet of short stories appeared in the magazine.",
+        "A quartet of young players led the team to victory."
+      ]
+    ]
+  ],
+  "quartz": [
+    [
+      "noun",
+      "a hard, clear or coloured mineral that is used, for example, in watches and clocks",
+      "typical: a quartz watch, a quartz crystal, a quartz clock, pink quartz, rose quartz NOT for: quartz for a soft rock or a precious metal (use limestone or gold) | uncountable",
+      [
+        "My grandfather gave me a quartz watch.",
+        "The cave walls were covered with shining quartz."
+      ]
+    ]
+  ],
+  "queen": [
+    [
+      "noun",
+      "a woman who rules a country, or the wife of a king",
+      "typical: Queen Elizabeth, the queen of Sweden, crown a queen, the queen's speech, a queen and a king NOT for: queen for the wife of a president | countable",
+      [
+        "The queen opened the new hospital last week.",
+        "Queen Victoria ruled for more than sixty years."
+      ]
+    ],
+    [
+      "noun",
+      "a playing card with a picture of a queen, or the most powerful piece in the game of chess",
+      "typical: the queen of hearts, a queen in chess, move the queen, lose the queen, play a queen NOT for: queen for a woman ruler | countable",
+      [
+        "She played the queen of hearts and won the round.",
+        "In chess, the queen can move in any direction."
+      ]
+    ],
+    [
+      "noun",
+      "the queen of sth: a woman or a place that is thought to be the best in a certain area or activity",
+      "typical: the queen of pop, the queen of soul, the queen of fashion, the queen of comedy, the queen of crime NOT for: queen for a woman ruler | countable",
+      [
+        "She was the queen of country music for many years.",
+        "Paris is often called the queen of fashion."
+      ]
+    ],
+    [
+      "noun",
+      "a woman who is chosen as the winner of a beauty competition or to represent a school or a town (AmE)",
+      "typical: the prom queen, the homecoming queen, the carnival queen, a beauty queen, the May Queen NOT for: queen for a ruler | countable (AmE)",
+      [
+        "She was chosen prom queen at her high school.",
+        "The carnival queen waved to the crowd from the float."
+      ]
+    ],
+    [
+      "noun",
+      "the large female bee, ant or similar insect that lays the eggs for the whole group",
+      "typical: a queen bee, a queen ant, the queen lays eggs, a hive's queen, protect the queen NOT for: queen for a human woman | countable",
+      [
+        "The queen bee lays thousands of eggs.",
+        "Every ant colony has one queen."
+      ]
+    ]
+  ],
+  "query": [
+    [
+      "noun",
+      "a question that you ask to get information or to check that something is correct",
+      "typical: answer a query, send a query, a customer query, have a query about, deal with a query NOT for: query for a long complaint (use complaint) | countable",
+      [
+        "If you have any queries about the course, please email us.",
+        "The shop assistant answered my query about the price."
+      ]
+    ]
+  ],
+  "quest": [
+    [
+      "noun",
+      "a long search for something that is difficult to find (literary)",
+      "typical: a quest for, in quest of, a quest for truth, a spiritual quest, a quest for peace NOT for: quest for a short walk to find something (use trip) | countable (literary)",
+      [
+        "The knight went on a quest to find the cup.",
+        "Her quest for happiness lasted many years."
+      ]
+    ]
+  ],
+  "question": [
+    [
+      "noun",
+      "a sentence or phrase that you use to ask for information or to test someone's knowledge",
+      "typical: ask a question, answer a question, a difficult question, an exam question, have a question NOT for: question for a polite request (that is a request) | countable",
+      [
+        "The teacher asked a question about the homework.",
+        "Please answer all the questions on the first page."
+      ]
+    ],
+    [
+      "noun",
+      "a subject or problem that needs to be discussed or dealt with",
+      "typical: the question of money, raise the question, the question is whether, an open question, the main question NOT for: question for a sentence that you ask someone | countable",
+      [
+        "We must discuss the question of safety at the meeting.",
+        "The question is whether we can afford a new car."
+      ]
+    ],
+    [
+      "noun",
+      "doubt about something, or the feeling that something is not certain",
+      "typical: no question that, beyond question, call into question, open to question, in question NOT for: question for something that you ask | countable or uncountable (both)",
+      [
+        "There is no question that he is the best player in the team.",
+        "The new evidence calls the result into question."
+      ]
+    ]
+  ],
+  "questionnaire": [
+    [
+      "noun",
+      "a written set of questions that you give to many people in order to collect information",
+      "typical: fill in a questionnaire, complete a questionnaire, send out a questionnaire, an online questionnaire, a questionnaire about NOT for: questionnaire for a spoken talk with one person (use interview) | countable",
+      [
+        "All students were asked to fill in a questionnaire about the school lunches.",
+        "The company sent a questionnaire to its customers."
+      ]
+    ]
+  ],
+  "queue": [
+    [
+      "noun",
+      "a line of people who are waiting for something, one behind the other",
+      "typical: join the queue, wait in a queue, a long queue, a queue for, the end of the queue NOT for: queue for a crowd of people who are not in a line (use crowd) | countable",
+      [
+        "There was a long queue outside the cinema.",
+        "I joined the queue at the bus stop."
+      ]
+    ],
+    [
+      "noun",
+      "all the people who are waiting to get something, such as a service or a home, in the order they asked",
+      "typical: the housing queue, the queue for treatment, jump the queue, at the front of the queue, a long queue of patients NOT for: queue for a short wait of a few minutes (use wait) | countable",
+      [
+        "She put her name on the queue for a flat.",
+        "Some patients wait months in the queue for an operation."
+      ]
+    ],
+    [
+      "noun",
+      "a list of things, such as computer jobs or telephone calls, that must wait their turn",
+      "typical: the print queue, a queue of jobs, a call queue, add to the queue, clear the queue NOT for: queue for a normal list of names (use list) | countable",
+      [
+        "The printer stopped, and the print queue got longer.",
+        "Your call is in the queue and will be answered soon."
+      ]
+    ]
+  ],
+  "quintessence": [
+    [
+      "noun",
+      "the quintessence of something: the most perfect or most typical example of it; formal",
+      "typical: the quintessence of, the quintessence of elegance, the quintessence of Englishness, the quintessence of style, the very quintessence NOT for: quintessence for an ordinary, average example (use example) | countable (singular, used with 'the')",
+      [
+        "The old village is the quintessence of English country life.",
+        "Her calm answer was the quintessence of good manners."
+      ]
+    ]
+  ],
+  "quiz": [
+    [
+      "noun",
+      "a game or competition in which people answer questions to test their knowledge",
+      "typical: a pub quiz, a general knowledge quiz, a quiz show, a quiz night, win a quiz NOT for: quiz for a serious official exam (use exam) | countable",
+      [
+        "We took part in a quiz at the local pub.",
+        "She loves watching quiz shows on television."
+      ]
+    ],
+    [
+      "noun",
+      "a short test that a teacher gives to students (mainly American English)",
+      "typical: a history quiz, a weekly quiz, a spelling quiz, a pop quiz, take a quiz NOT for: quiz for a long final exam (use exam) | countable",
+      [
+        "We had a spelling quiz on Friday morning.",
+        "The teacher gave us a short maths quiz."
+      ]
+    ]
+  ],
+  "quota": [
+    [
+      "noun",
+      "an official limit on the number or amount of something that is allowed during a particular period",
+      "typical: impose a quota, a quota on imports, a fishing quota, set a quota, an immigration quota NOT for: quota for a price that you have to pay (use fee or charge) | countable",
+      [
+        "The government set a quota on imported cars.",
+        "Fishing quotas help to protect the fish stocks."
+      ]
+    ],
+    [
+      "noun",
+      "an amount of something that you are expected to achieve or do",
+      "typical: meet a quota, a sales quota, a production quota, fill a quota, a quota of tickets NOT for: quota for a prize that you win (use prize) | countable",
+      [
+        "Each worker has a daily quota of boxes to pack.",
+        "She worked hard to reach her sales quota this month."
+      ]
+    ],
+    [
+      "noun",
+      "an amount of something that you think is fair or normal for a person to have",
+      "typical: have your quota of something, more than your quota, your fair quota, a quota of problems, your quota of luck NOT for: quota for a big and unfair share (use too much) | countable (singular)",
+      [
+        "We have had our quota of bad weather this year.",
+        "I have already had my quota of coffee today."
+      ]
+    ]
+  ],
+  "quotation": [
+    [
+      "noun",
+      "a sentence or phrase from a book, speech or other text that you repeat in your own speech or writing",
+      "typical: a quotation from, a famous quotation, a dictionary of quotations, a quotation from the Bible, use a quotation NOT for: quotation for your own idea written in your own words (use paraphrase) | countable",
+      [
+        "The speech began with a quotation from Shakespeare.",
+        "She read a short quotation from the novel to the class."
+      ]
+    ],
+    [
+      "noun",
+      "a written statement of how much a job or a service will cost",
+      "typical: a quotation for, get a quotation, ask for a quotation, a written quotation, a free quotation NOT for: quotation for the final bill you pay (use bill) | countable",
+      [
+        "The builder gave us a written quotation for the new kitchen.",
+        "Get quotations from three companies before you choose."
+      ]
+    ]
+  ]
+}
