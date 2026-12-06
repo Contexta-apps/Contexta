@@ -10383,6 +10383,32 @@ var GEN_LANGS = ['en','de','fr','es','it','pt','cz','pl','sk','nl','sv','tr','uk
 
 var genFromLangVal = (typeof webLang !== 'undefined') ? webLang : 'en';
 var genToLangVal   = (genFromLangVal === 'en') ? 'cz' : 'en';
+// Obnov uloženou dvojici jazyků přesně tak, jak byla při zavření aplikace
+// (včetně automatického přepnutí zdroje na angličtinu). Platí pro všechny jazyky.
+// Uživatel, který jazyk nikdy neměnil, nemá nic uloženo -> rozhraní se řídí
+// jazykem prohlížeče (viz START: priorita localStorage > prohlížeč > en).
+try {
+  var _savedFromLang = localStorage.getItem('gen_from_lang_v1');
+  if (_savedFromLang && GEN_LANGS.indexOf(_savedFromLang) !== -1) {
+    genFromLangVal = _savedFromLang;
+    genToLangVal   = (genFromLangVal === 'en') ? 'cz' : 'en';
+  }
+  var _savedToLang = localStorage.getItem('gen_to_lang_v1');
+  if (_savedToLang && _savedToLang !== genFromLangVal && GEN_LANGS.indexOf(_savedToLang) !== -1) {
+    genToLangVal = _savedToLang;
+  }
+} catch (e) {}
+
+// Uloží aktuální dvojici jazyků (volá se jen při skutečné změně jazyka):
+//  - zdrojový → 'gen_from_lang_v1', cílový → 'gen_to_lang_v1'
+//  - jazyk rozhraní → klíč 'lang' (načítá se při startu už dřív)
+function _saveGenLangs() {
+  try {
+    localStorage.setItem('gen_from_lang_v1', genFromLangVal);
+    localStorage.setItem('gen_to_lang_v1', genToLangVal);
+    localStorage.setItem('lang', webLang === 'cz' ? 'cs' : webLang);
+  } catch (e) {}
+}
 
 // Když si uživatel jazyk "z" zvolí ručně (dropdown/swap), respektuj to a
 // nepřepisuj to autodetekcí, dokud se text v poli skutečně nezmění.
@@ -10524,6 +10550,7 @@ function selectGenLang(side, code, e) {
     _markManualFromLangOverride();
     checkLangMismatchHint();
   }
+  _saveGenLangs();
 }
 
 // Gettery pro zbytek kódu (genGenerate atd.)
@@ -10553,6 +10580,7 @@ function swapLangs() {
   }
   _markManualFromLangOverride();
   checkLangMismatchHint();
+  _saveGenLangs();
 }
 // (syncGenFromLang, onFromLangChange, onToLangChange, swapLangs
 //  are now defined above in the GEN LANG DROPDOWNS section)
@@ -11783,6 +11811,7 @@ function checkLangMismatchHint() {
   if (autoSwitchToEnglish && genToLangVal !== 'en') {
     genFromLangVal = 'en';
     if (typeof updateGenLangBtn === 'function') updateGenLangBtn('from', 'en');
+    _saveGenLangs();
     _errEl.style.display = 'none';
     _errEl.style.color = '';
     return;
@@ -13076,6 +13105,7 @@ function insertRandomInspiration() {
     genFromLangVal = 'en';
     if (typeof updateGenLangBtn === 'function') updateGenLangBtn('from', 'en');
     if (typeof checkLangMismatchHint === 'function') checkLangMismatchHint();
+    _saveGenLangs();
   }
 
   var lang = (typeof getGenFromLang === 'function') ? getGenFromLang() : 'cz';
