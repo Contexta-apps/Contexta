@@ -1,97 +1,147 @@
 {
-  "zeitgeist": [
-    [
-      "noun",
-      "the general spirit or mood of a period in history, shown in the ideas and beliefs that people have at that time",
-      "typical: the spirit of the zeitgeist, capture the zeitgeist, reflect the zeitgeist, the cultural zeitgeist, the zeitgeist of the 1960s NOT for: zeitgeist for a short fashion that people forget quickly (use fad) | uncountable (singular)",
-      [
-        "The film captured the zeitgeist of the 1990s.",
-        "Her songs perfectly reflect the zeitgeist of her generation."
-      ]
-    ]
+ "z": [
+  [
+   "noun",
+   "the ending of a series or sequence; --Revelation"
   ],
-  "zen": [
-    [
-      "noun",
-      "a kind of Buddhism from Japan that gives great importance to meditation",
-      "typical: Zen Buddhism, a Zen master, a Zen monk, a Zen garden, study Zen NOT for: Zen for Buddhism in general (use Buddhism) | uncountable (usually written with a capital Z)",
-      [
-        "He studied Zen for several years in a temple in Kyoto.",
-        "Many people find that Zen meditation helps them relax."
-      ]
-    ]
-  ],
-  "zinc": [
-    [
-      "noun",
-      "a blue-white metal that is used to make brass and to protect iron from rust; chemical symbol Zn",
-      "typical: zinc oxide, a zinc coating, zinc and copper, a zinc roof, zinc supplements NOT for: zinc for any shiny metal in general (use metal) | uncountable",
-      [
-        "The metal roof was covered with a layer of zinc.",
-        "Zinc is also an important mineral in our food."
-      ]
-    ]
-  ],
-  "zodiac": [
-    [
-      "noun",
-      "the zodiac: an imaginary area in the sky through which the Sun, Moon and planets seem to move, divided into twelve parts called signs, which some people believe influence our lives",
-      "typical: a sign of the zodiac, the signs of the zodiac, the zodiac chart, the twelve zodiac signs, born under a zodiac sign NOT for: zodiac for the study of stars as science (use astronomy) | uncountable (singular)",
-      [
-        "What is your zodiac sign, and what does it say about you?",
-        "There are twelve signs in the zodiac."
-      ]
-    ]
-  ],
-  "zombie": [
-    [
-      "noun",
-      "a dead person who is brought back to life by magic and moves without thinking, in stories and films",
-      "typical: a zombie film, a zombie movie, a zombie attack, zombie apocalypse, dress up as a zombie NOT for: zombie for a ghost or a spirit without a body (use ghost) | countable",
-      [
-        "The children watched a zombie film at the party.",
-        "In the game, you must run away from the zombies."
-      ]
-    ],
-    [
-      "noun",
-      "an informal word for someone who is very tired and moves slowly without thinking",
-      "typical: walk like a zombie, feel like a zombie, look like a zombie, a coffee zombie, a sleepy zombie NOT for: zombie for a person who is only lazy (use lazy) | countable",
-      [
-        "After three nights without sleep, I felt like a zombie.",
-        "He walked around like a zombie after the exams."
-      ]
-    ],
-    [
-      "noun",
-      "a computer that someone has secretly taken control of and uses to do bad things, such as sending spam",
-      "typical: a zombie computer, a zombie machine, a network of zombies, a zombie attack on a website, infected zombies NOT for: zombie for a normal computer that works slowly (use slow computer) | countable",
-      [
-        "Hackers used thousands of zombie computers to attack the website.",
-        "His laptop became a zombie without him knowing."
-      ]
-    ]
-  ],
-  "zone": [
-    [
-      "noun",
-      "a large area that is different from the areas around it, for example because of a special use or rule",
-      "typical: a danger zone, a war zone, a no-parking zone, a pedestrian zone, a disaster zone NOT for: zone for a small room or part of a building (use area or room) | countable",
-      [
-        "Cars are not allowed in the pedestrian zone.",
-        "The government declared the flooded area a disaster zone."
-      ]
-    ]
-  ],
-  "zoo": [
-    [
-      "noun",
-      "a place where many kinds of wild animals are kept so that people can look at them",
-      "typical: go to the zoo, visit the zoo, a zoo keeper, animals in the zoo, a petting zoo NOT for: zoo for a farm or a pet shop (use farm or pet shop) | countable",
-      [
-        "We took the children to the zoo on Sunday.",
-        "The zoo has two young elephants this year."
-      ]
-    ]
+  [
+   "noun",
+   "the 26th letter of the Roman alphabet"
   ]
+ ],
+ "zealand": [
+  [
+   "noun",
+   "the largest island of Denmark and the site of Copenhagen"
+  ]
+ ],
+ "zeitgeist": [
+  [
+   "noun",
+   "the general spirit or mood of a period in history, shown in the ideas and beliefs that people have at that time",
+   "typical: the spirit of the zeitgeist, capture the zeitgeist, reflect the zeitgeist, the cultural zeitgeist, the zeitgeist of the 1960s NOT for: zeitgeist for a short fashion that people forget quickly (use fad) | uncountable (singular)",
+   [
+    "The film captured the zeitgeist of the 1990s.",
+    "Her songs perfectly reflect the zeitgeist of her generation."
+   ]
+  ]
+ ],
+ "zen": [
+  [
+   "noun",
+   "a kind of Buddhism from Japan that gives great importance to meditation",
+   "typical: Zen Buddhism, a Zen master, a Zen monk, a Zen garden, study Zen NOT for: Zen for Buddhism in general (use Buddhism) | uncountable (usually written with a capital Z)",
+   [
+    "He studied Zen for several years in a temple in Kyoto.",
+    "Many people find that Zen meditation helps them relax."
+   ]
+  ]
+ ],
+ "zero": [
+  [
+   "noun",
+   "a quantity of no importance"
+  ],
+  [
+   "noun",
+   "a mathematical element that when added to another number yields the same number"
+  ],
+  [
+   "adjective",
+   "indicating the absence of any or all units under consideration"
+  ]
+ ],
+ "zero in": [
+  [
+   "verb",
+   "direct onto a point or target, especially by automatic navigational aids"
+  ]
+ ],
+ "zinc": [
+  [
+   "noun",
+   "a blue-white metal that is used to make brass and to protect iron from rust; chemical symbol Zn",
+   "typical: zinc oxide, a zinc coating, zinc and copper, a zinc roof, zinc supplements NOT for: zinc for any shiny metal in general (use metal) | uncountable",
+   [
+    "The metal roof was covered with a layer of zinc.",
+    "Zinc is also an important mineral in our food."
+   ]
+  ]
+ ],
+ "zodiac": [
+  [
+   "noun",
+   "the zodiac: an imaginary area in the sky through which the Sun, Moon and planets seem to move, divided into twelve parts called signs, which some people believe influence our lives",
+   "typical: a sign of the zodiac, the signs of the zodiac, the zodiac chart, the twelve zodiac signs, born under a zodiac sign NOT for: zodiac for the study of stars as science (use astronomy) | uncountable (singular)",
+   [
+    "What is your zodiac sign, and what does it say about you?",
+    "There are twelve signs in the zodiac."
+   ]
+  ]
+ ],
+ "zombie": [
+  [
+   "noun",
+   "a dead person who is brought back to life by magic and moves without thinking, in stories and films",
+   "typical: a zombie film, a zombie movie, a zombie attack, zombie apocalypse, dress up as a zombie NOT for: zombie for a ghost or a spirit without a body (use ghost) | countable",
+   [
+    "The children watched a zombie film at the party.",
+    "In the game, you must run away from the zombies."
+   ]
+  ],
+  [
+   "noun",
+   "an informal word for someone who is very tired and moves slowly without thinking",
+   "typical: walk like a zombie, feel like a zombie, look like a zombie, a coffee zombie, a sleepy zombie NOT for: zombie for a person who is only lazy (use lazy) | countable",
+   [
+    "After three nights without sleep, I felt like a zombie.",
+    "He walked around like a zombie after the exams."
+   ]
+  ],
+  [
+   "noun",
+   "a computer that someone has secretly taken control of and uses to do bad things, such as sending spam",
+   "typical: a zombie computer, a zombie machine, a network of zombies, a zombie attack on a website, infected zombies NOT for: zombie for a normal computer that works slowly (use slow computer) | countable",
+   [
+    "Hackers used thousands of zombie computers to attack the website.",
+    "His laptop became a zombie without him knowing."
+   ]
+  ]
+ ],
+ "zone": [
+  [
+   "noun",
+   "a large area that is different from the areas around it, for example because of a special use or rule",
+   "typical: a danger zone, a war zone, a no-parking zone, a pedestrian zone, a disaster zone NOT for: zone for a small room or part of a building (use area or room) | countable",
+   [
+    "Cars are not allowed in the pedestrian zone.",
+    "The government declared the flooded area a disaster zone."
+   ]
+  ]
+ ],
+ "zones": [
+  [
+   "noun",
+   "a locally circumscribed place characterized by some distinctive features"
+  ],
+  [
+   "noun",
+   "any of the regions of the surface of the Earth loosely divided according to latitude or longitude"
+  ],
+  [
+   "noun",
+   "an area or region distinguished from adjacent parts by a distinctive feature or characteristic"
+  ]
+ ],
+ "zoo": [
+  [
+   "noun",
+   "a place where many kinds of wild animals are kept so that people can look at them",
+   "typical: go to the zoo, visit the zoo, a zoo keeper, animals in the zoo, a petting zoo NOT for: zoo for a farm or a pet shop (use farm or pet shop) | countable",
+   [
+    "We took the children to the zoo on Sunday.",
+    "The zoo has two young elephants this year."
+   ]
+  ]
+ ]
 }

@@ -1,1734 +1,2839 @@
 {
-  "vacancy": [
-    [
-      "noun",
-      "a job that is available for someone to start doing",
-      "typical: fill a vacancy, a job vacancy, no vacancies, advertise a vacancy, a vacancy for a teacher NOT for: vacancy for an empty office with no job attached to it (use space) | countable",
-      [
-        "The firm has no vacancies at the moment.",
-        "There are two vacancies on the school board."
-      ]
-    ],
-    [
-      "noun",
-      "a room in a hotel or a building that is empty and available for someone to stay in",
-      "typical: no vacancies, a vacancy for tonight, a vacancy sign, check for vacancies, a vacancy at the hotel NOT for: vacancy for a free seat on a bus (use seat) | countable",
-      [
-        "The sign in the window read 'No Vacancies'.",
-        "Let me see if the hotel has a vacancy for tonight."
-      ]
-    ],
-    [
-      "noun",
-      "a look on someone's face that shows no interest or thought (written)",
-      "typical: a look of vacancy, vacancy in his eyes, the vacancy of his stare, a face full of vacancy, an expression of vacancy NOT for: vacancy for a free time in a diary (use gap) | uncountable",
-      [
-        "A look of vacancy returned to his face.",
-        "She stared at the wall with vacancy in her eyes."
-      ]
-    ]
-  ],
-  "vacation": [
-    [
-      "noun",
-      "a holiday, or a time when you are not working (mainly American English)",
-      "typical: go on vacation, on vacation, a summer vacation, take a vacation, a family vacation, a long vacation NOT for: vacation for a short rest in the day (use break) | both (countable and uncountable, AmE)",
-      [
-        "We are going on vacation in July.",
-        "They took a vacation in Florida."
-      ]
-    ],
-    [
-      "noun",
-      "the number of days or weeks of paid holiday that your employer gives you (mainly American English)",
-      "typical: vacation days, paid vacation, vacation time, how much vacation, annual vacation, vacation pay NOT for: vacation for the money you earn (use pay) | uncountable (AmE)",
-      [
-        "How much vacation do you get each year?",
-        "I have five vacation days left."
-      ]
-    ],
-    [
-      "noun",
-      "a time when a school or university is closed",
-      "typical: the summer vacation, the Christmas vacation, the long vacation, the Easter vacation, in the vacations, spring vacation NOT for: vacation for a day off for one person (use day off) | countable",
-      [
-        "The students go home for the summer vacation.",
-        "She got a job during the Easter vacation."
-      ]
-    ]
-  ],
-  "vaccination": [
-    [
-      "noun",
-      "the act of giving someone a vaccine, usually by an injection, to protect them from a disease",
-      "typical: a flu vaccination, a vaccination against, get a vaccination, a vaccination programme, childhood vaccination NOT for: vaccination for the medicine itself (use vaccine) | both (countable, uncountable)",
-      [
-        "Children need a vaccination against measles.",
-        "She got her flu vaccination at the doctor's office."
-      ]
-    ]
-  ],
-  "vaccine": [
-    [
-      "noun",
-      "a substance that contains a weak form of a germ and is given to people to protect them from a disease",
-      "typical: a flu vaccine, a polio vaccine, develop a vaccine, receive a vaccine, a vaccine against measles NOT for: vaccine for a medicine that cures a disease you already have (use treatment or cure) | both (countable, uncountable)",
-      [
-        "Scientists are developing a new vaccine against the virus.",
-        "There was not enough vaccine for everyone."
-      ]
-    ]
-  ],
-  "vacuum": [
-    [
-      "noun",
-      "a space that is completely empty of air or other gas",
-      "typical: a perfect vacuum, in a vacuum, a vacuum pump, a vacuum flask, a vacuum seal NOT for: vacuum for any empty room or box (use empty space) | countable",
-      [
-        "Sound cannot travel through a vacuum.",
-        "The food was sealed in a vacuum pack."
-      ]
-    ],
-    [
-      "noun",
-      "a vacuum cleaner, a machine that cleans floors by sucking up dirt (informal)",
-      "typical: use the vacuum, a new vacuum, push the vacuum, a cordless vacuum, a robot vacuum NOT for: vacuum for a broom that you sweep with (use broom) | countable (informal)",
-      [
-        "I ran the vacuum over the carpet before the guests came.",
-        "Our old vacuum stopped working yesterday."
-      ]
-    ],
-    [
-      "noun",
-      "a situation in which something important is missing or lacking",
-      "typical: a power vacuum, a political vacuum, create a vacuum, leave a vacuum, fill the vacuum NOT for: vacuum for a small gap in a schedule (use gap) | countable (usually singular)",
-      [
-        "The leader's death left a political vacuum.",
-        "The closing of the factory created a vacuum in the town."
-      ]
-    ]
-  ],
-  "validation": [
-    [
-      "noun",
-      "the act of proving that something is true or correct, or of making it officially accepted",
-      "typical: scientific validation, data validation, the validation of results, require validation, a validation process NOT for: validation for a simple check of spelling (use check) | uncountable (also countable)",
-      [
-        "The results need validation by other scientists.",
-        "The software checks the data before final validation."
-      ]
-    ],
-    [
-      "noun",
-      "a feeling that other people accept you and take your ideas and feelings seriously",
-      "typical: seek validation, need validation, emotional validation, social validation, receive validation NOT for: validation for praise or flattery (use praise) | uncountable",
-      [
-        "Teenagers often look for validation from their friends.",
-        "He wanted validation for his decision."
-      ]
-    ]
-  ],
-  "validity": [
-    [
-      "noun",
-      "the quality of being based on good reasons or facts, so that people can accept it",
-      "typical: question the validity of, the validity of the claim, the validity of the test, scientific validity, doubt its validity NOT for: validity for the truth of a statement alone (use truth) | uncountable",
-      [
-        "I would question the validity of that statement.",
-        "The court tested the validity of the evidence."
-      ]
-    ]
-  ],
-  "valuation": [
-    [
-      "noun",
-      "a professional judgment about how much something is worth",
-      "typical: a valuation of, the market valuation, a property valuation, get a valuation, a company valuation NOT for: valuation for the price you pay in a shop (use price) | both (countable, uncountable)",
-      [
-        "The house has a valuation of two million pounds.",
-        "The company's market valuation rose sharply."
-      ]
-    ],
-    [
-      "noun",
-      "a judgment about how good, effective or useful an idea or plan is",
-      "typical: a fair valuation, a critical valuation, an honest valuation, make a valuation of, a valuation of the plan NOT for: valuation for a school mark (use grade) | both (countable, uncountable)",
-      [
-        "The team made a careful valuation of the new plan.",
-        "His valuation of the project was too optimistic."
-      ]
-    ]
-  ],
-  "value": [
-    [
-      "noun",
-      "the amount of money that something is worth",
-      "typical: the value of, market value, rise in value, lose value, a high value, the value of the house NOT for: value for the price on a label (use price) | both (countable and uncountable)",
-      [
-        "The value of the house has doubled.",
-        "The painting lost value after the war."
-      ]
-    ],
-    [
-      "noun",
-      "the quality of being worth what you pay for something",
-      "typical: good value, value for money, poor value, great value, a good value, excellent value NOT for: value for a small cost (use cheap) | both (countable and uncountable)",
-      [
-        "The lunch menu is very good value.",
-        "The hotel offers great value for money."
-      ]
-    ],
-    [
-      "noun",
-      "the importance or usefulness of something",
-      "typical: the value of, of great value, of little value, practical value, nutritional value, sentimental value NOT for: value for the cost of something (use price) | uncountable",
-      [
-        "The teacher spoke about the value of reading.",
-        "The ring has great sentimental value."
-      ]
-    ],
-    [
-      "noun",
-      "values: the beliefs that people have about what is right and important",
-      "typical: family values, moral values, traditional values, shared values, core values, social values NOT for: values for numbers in an equation (use figures) | countable (plural)",
-      [
-        "She teaches her children good values.",
-        "The school is proud of its core values."
-      ]
-    ]
-  ],
-  "vanilla": [
-    [
-      "noun",
-      "a substance made from the beans of a tropical plant that gives a sweet flavour to ice cream, cakes and drinks",
-      "typical: vanilla ice cream, vanilla essence, a vanilla pod, vanilla flavour, vanilla sauce NOT for: vanilla for the sweet taste of sugar (use sugar or sweetness) | uncountable",
-      [
-        "Add a teaspoon of vanilla to the cake mixture.",
-        "I prefer vanilla ice cream to chocolate."
-      ]
-    ]
-  ],
-  "vanity": [
-    [
-      "noun",
-      "too much pride in yourself, so that you think about your appearance or your qualities all the time",
-      "typical: pure vanity, out of vanity, hurt vanity, wounded vanity, driven by vanity NOT for: vanity for a proper pride in your work (use pride) | uncountable",
-      [
-        "Her vanity kept her from wearing glasses.",
-        "He bought the expensive car out of pure vanity."
-      ]
-    ],
-    [
-      "noun",
-      "in American English, a small table with a mirror that is used for putting on make-up, or a bathroom cabinet with a sink",
-      "typical: a bathroom vanity, a vanity table, a vanity mirror, a vanity with a sink, a vanity unit NOT for: vanity for a kitchen cupboard (use cupboard) | countable (American English)",
-      [
-        "She sat at the vanity and brushed her hair.",
-        "We installed a new vanity in the bathroom."
-      ]
-    ]
-  ],
-  "vapor": [
-    [
-      "noun",
-      "a mass of very small drops of a liquid that float in the air, for example because the liquid has been heated",
-      "typical: water vapor, a vapor trail, vapor in the air, fuel vapor, toxic vapor NOT for: vapor for thick smoke (use smoke) | both (countable, uncountable)",
-      [
-        "Water vapor rose from the hot pan.",
-        "The cold window was covered with vapor."
-      ]
-    ]
-  ],
-  "variability": [
-    [
-      "noun",
-      "the fact that something often changes or is different in different situations",
-      "typical: variability in, high variability, seasonal variability, the variability of the weather, wide variability NOT for: variability for one single change (use change) | uncountable",
-      [
-        "There is great variability in the weather here.",
-        "The study found a high variability in test results."
-      ]
-    ]
-  ],
-  "variable": [
-    [
-      "noun",
-      "something that can be different in different situations, so that you cannot be sure what will happen",
-      "typical: too many variables, an unknown variable, a key variable, control a variable, a variable in the experiment NOT for: variable for something that never changes (use constant) | countable",
-      [
-        "There are too many variables to predict who will win the game.",
-        "The scientist controlled each variable in the experiment."
-      ]
-    ],
-    [
-      "noun",
-      "in mathematics and computing, a symbol or a name that can stand for different values",
-      "typical: a variable x, declare a variable, a global variable, assign a value to a variable, a random variable NOT for: variable for a fixed number (use constant) | countable",
-      [
-        "In this equation, x is the variable.",
-        "The program stores the user's name in a variable."
-      ]
-    ]
-  ],
-  "variance": [
-    [
-      "noun",
-      "the amount by which two or more things are different or by which they change (formal)",
-      "typical: a variance of, price variance, a small variance, a budget variance, a variance in NOT for: variance for any small difference in taste (use difference) | both (countable, uncountable)",
-      [
-        "There was a price variance of five percent between the shops.",
-        "The report explained the variance in costs."
-      ]
-    ],
-    [
-      "noun",
-      "official permission to do something that is different from what is normally allowed (American English, law)",
-      "typical: request a variance, get a variance, a zoning variance, apply for a variance, grant a variance NOT for: variance for a general permit (use permit) | countable",
-      [
-        "The church asked for a variance to expand its parking lot.",
-        "The city granted a variance for the new building."
-      ]
-    ]
-  ],
-  "variation": [
-    [
-      "noun",
-      "a difference between similar things, or a change from the usual amount or form of something",
-      "typical: variation in, variation between, seasonal variation, wide variation, regional variation NOT for: variation for a complete change into something else (use change) | both (countable, uncountable)",
-      [
-        "There is a big variation in prices between the shops.",
-        "The temperature shows little seasonal variation."
-      ]
-    ],
-    [
-      "noun",
-      "something that is done in a way that is a little different from the usual way",
-      "typical: a variation on, a variation of, a simple variation, a new variation, a variation of the recipe NOT for: variation for an exact copy of something (use copy) | countable",
-      [
-        "This dish is a variation on a traditional recipe.",
-        "The game has several variations."
-      ]
-    ],
-    [
-      "noun",
-      "one of a set of short pieces of music, each of them based on the same simple tune",
-      "typical: variations on a theme, the Goldberg Variations, a set of variations, piano variations, a theme and variations NOT for: variation for a whole new song (use song) | countable",
-      [
-        "The composer wrote twelve variations on a folk tune.",
-        "She played Bach's variations on the piano."
-      ]
-    ]
-  ],
-  "variety": [
-    [
-      "noun",
-      "a number of different things of the same general type",
-      "typical: a variety of, a wide variety, a great variety, in a variety of ways, a variety of colours NOT for: variety for a large number of the same thing (use many or a lot) | countable (singular, a variety of)",
-      [
-        "The shop sells a variety of cheeses.",
-        "Students can choose from a wide variety of courses."
-      ]
-    ],
-    [
-      "noun",
-      "the quality of being different and not the same all the time, which makes something interesting",
-      "typical: add variety, a lack of variety, give variety, for variety, variety in your diet NOT for: variety for a boring routine (use routine) | uncountable",
-      [
-        "Try a new recipe for a bit of variety.",
-        "Her job offers plenty of variety."
-      ]
-    ],
-    [
-      "noun",
-      "a type of thing, such as a plant or an animal, that is different from others in the same group",
-      "typical: a variety of, a new variety, a rare variety, a variety of apple, varieties of rice NOT for: variety for a completely different species (use species) | countable",
-      [
-        "This variety of apple has red skin.",
-        "Farmers grow several varieties of wheat."
-      ]
-    ]
-  ],
-  "varsity": [
-    [
-      "noun",
-      "in American English, the main team that represents a school or a university in a sport",
-      "typical: the varsity team, a varsity athlete, make varsity, play varsity football, the varsity squad NOT for: varsity for a team of beginners (use junior team) | countable (American English)",
-      [
-        "She made the varsity basketball team in her first year.",
-        "The varsity plays its first game on Friday."
-      ]
-    ],
-    [
-      "noun",
-      "in British English, an old-fashioned word for a university, especially Oxford or Cambridge",
-      "typical: at varsity, a varsity man, a varsity town, a varsity sport, a varsity tradition NOT for: varsity for a school for young children (use school) | countable (British English, old-fashioned)",
-      [
-        "He studied at varsity before he became a lawyer.",
-        "Rowing is an old varsity tradition in England."
-      ]
-    ]
-  ],
-  "vase": [
-    [
-      "noun",
-      "a container used for putting flowers in or for decoration",
-      "typical: a flower vase, a glass vase, a vase of flowers, a china vase, fill a vase NOT for: vase for a pot that grows plants (use flowerpot) | countable",
-      [
-        "She put the roses in a glass vase.",
-        "The vase fell and broke on the floor."
-      ]
-    ]
-  ],
-  "vat": [
-    [
-      "noun",
-      "a tax added to the price of goods and services in Britain and the EU (short for value-added tax, usually written VAT)",
-      "typical: pay VAT, VAT included, add VAT, the VAT rate, prices exclude VAT NOT for: VAT for a tax on a person's income (use income tax) | uncountable",
-      [
-        "All prices on the list include VAT.",
-        "The government raised the rate of VAT."
-      ]
-    ],
-    [
-      "noun",
-      "a very large container for storing liquids",
-      "typical: a vat of wine, a large vat, a vat of oil, a brewing vat, a dye vat NOT for: vat for a small cup or jar (use cup or jar) | countable",
-      [
-        "The beer was stored in a huge vat.",
-        "He fell into a vat of paint."
-      ]
-    ]
-  ],
-  "vault": [
-    [
-      "noun",
-      "a room with thick walls and a strong door in which money, jewels or other valuable things are kept",
-      "typical: a bank vault, a safe vault, a vault door, locked in a vault, break into a vault NOT for: vault for a small box or a locker (use safe or locker) | countable",
-      [
-        "The robbers broke into the bank vault.",
-        "The jewels are kept in a secure vault."
-      ]
-    ],
-    [
-      "noun",
-      "a roof or ceiling made of several arches that are joined together, especially in a church",
-      "typical: a stone vault, a vaulted ceiling, the vault of the church, a high vault, an arched vault NOT for: vault for a flat ceiling (use ceiling) | countable",
-      [
-        "The vault of the old church is held up by stone columns.",
-        "Light fell through the high vault of the hall."
-      ]
-    ],
-    [
-      "noun",
-      "a room under a church or in a cemetery where members of the same family are buried",
-      "typical: a family vault, a burial vault, a church vault, a vault under the church, a stone vault NOT for: vault for a grave in the ground (use grave) | countable",
-      [
-        "The family vault is under the church floor.",
-        "He was buried in the vault beside his parents."
-      ]
-    ],
-    [
-      "noun",
-      "a jump over something, especially in sport, using your hands or a pole",
-      "typical: a pole vault, a vault over, a vault horse, a perfect vault, a high vault NOT for: vault for a long jump into sand (use long jump) | countable",
-      [
-        "The gymnast made a perfect vault.",
-        "Her vault over the fence surprised everyone."
-      ]
-    ]
-  ],
-  "vector": [
-    [
-      "noun",
-      "a quantity, such as force or speed, that has a direction as well as a size (technical)",
-      "typical: a force vector, a velocity vector, a unit vector, a vector in physics, a vector in mathematics NOT for: vector for a number that has size only (use scalar) | countable (technical)",
-      [
-        "Velocity is a vector because it has a direction.",
-        "The students drew a vector to show the direction of the force."
-      ]
-    ],
-    [
-      "noun",
-      "an insect or animal that carries a disease from one person or animal to another",
-      "typical: a disease vector, mosquitoes as vectors, a vector of malaria, a vector for infection, act as a vector NOT for: vector for the disease itself (use disease) | countable (technical)",
-      [
-        "Mosquitoes are vectors of malaria.",
-        "Ticks can be a vector for Lyme disease."
-      ]
-    ]
-  ],
-  "vegetable": [
-    [
-      "noun",
-      "a plant or part of a plant that you eat, such as a carrot, cabbage or potato",
-      "typical: fresh vegetables, grow vegetables, green vegetables, vegetable soup, a vegetable garden NOT for: vegetable for sweet fruits such as apples and oranges (use fruit) | countable",
-      [
-        "We grow our own vegetables in the back garden.",
-        "Children should eat more fresh vegetables."
-      ]
-    ]
-  ],
-  "vegetation": [
-    [
-      "noun",
-      "plants in general, especially all the plants that grow in a particular place",
-      "typical: thick vegetation, dense vegetation, lush vegetation, natural vegetation, desert vegetation NOT for: vegetation for the vegetables you eat (use vegetables) | uncountable",
-      [
-        "They walked through the thick vegetation by the river.",
-        "The island has an abundance of green vegetation."
-      ]
-    ]
-  ],
-  "vehicle": [
-    [
-      "noun",
-      "a machine with an engine that is used to carry people or goods from one place to another, such as a car, a bus or a truck",
-      "typical: a motor vehicle, park a vehicle, a stolen vehicle, an electric vehicle, vehicle tax NOT for: vehicle for a bicycle or a boat | countable",
-      [
-        "The police found the stolen vehicle in a car park.",
-        "Electric vehicles are becoming more popular in Europe."
-      ]
-    ],
-    [
-      "noun",
-      "something that you use to express or spread your ideas, opinions or messages",
-      "typical: a vehicle for, a vehicle of expression, an important vehicle, use as a vehicle, a political vehicle NOT for: vehicle for a machine that moves (see sense 1) | countable (usually singular)",
-      [
-        "The magazine was used as a vehicle for his political ideas.",
-        "Music can be a powerful vehicle for change."
-      ]
-    ]
-  ],
-  "veil": [
-    [
-      "noun",
-      "a thin piece of material that women wear over the face or head, for example at a wedding or for religious reasons",
-      "typical: a bridal veil, a wedding veil, wear a veil, lift her veil, a black veil NOT for: veil for a thick scarf that covers the hair (use scarf or headscarf) | countable",
-      [
-        "The bride lifted her veil and smiled.",
-        "She wore a thin black veil at the funeral."
-      ]
-    ],
-    [
-      "noun",
-      "a thin layer or something that hides or covers something so that you cannot see it clearly",
-      "typical: a veil of secrecy, a veil of mist, a veil of silence, a veil of clouds, a veil of smoke NOT for: veil for a thick wall that blocks everything (use wall or barrier) | countable (usually singular)",
-      [
-        "The moon was hidden behind a veil of clouds.",
-        "The company worked behind a veil of secrecy."
-      ]
-    ]
-  ],
-  "velocity": [
-    [
-      "noun",
-      "the speed of something that is moving in a particular direction (technical)",
-      "typical: the velocity of light, high velocity, wind velocity, escape velocity, terminal velocity NOT for: velocity for the distance that something has travelled (use distance) | both (countable, uncountable; technical)",
-      [
-        "The velocity of the car was measured by a radar.",
-        "Scientists measured the wind velocity during the storm."
-      ]
-    ],
-    [
-      "noun",
-      "a very high speed",
-      "typical: at great velocity, with great velocity, a ball at high velocity, a bullet's velocity, gain velocity NOT for: velocity for a slow movement (use slowness) | uncountable",
-      [
-        "The ball flew past him at great velocity.",
-        "The wind hit the house with great velocity."
-      ]
-    ]
-  ],
-  "vendetta": [
-    [
-      "noun",
-      "a situation in which a person or group tries for a long time to harm another person or group",
-      "typical: a vendetta against, a personal vendetta, a political vendetta, pursue a vendetta, the victim of a vendetta NOT for: vendetta for a short argument (use argument) | countable",
-      [
-        "He said the newspaper had a personal vendetta against him.",
-        "She felt she was the victim of a political vendetta."
-      ]
-    ],
-    [
-      "noun",
-      "a long violent argument between two groups or people, often about something that happened in the past (also feud)",
-      "typical: a bitter vendetta, a family vendetta, a vendetta between, an old vendetta, a gang vendetta NOT for: vendetta for a sports rivalry that is friendly (use rivalry) | both (countable, uncountable)",
-      [
-        "The two families were locked in a bitter vendetta.",
-        "The killing was the result of an old vendetta."
-      ]
-    ]
-  ],
-  "vendor": [
-    [
-      "noun",
-      "a person who sells things, especially on the street",
-      "typical: a street vendor, a newspaper vendor, a hot dog vendor, an ice cream vendor, a food vendor NOT for: vendor for a shop owner with a permanent shop (use shopkeeper) | countable",
-      [
-        "He bought a newspaper from a street vendor.",
-        "Vendors sold flags and drinks in the crowd."
-      ]
-    ],
-    [
-      "noun",
-      "a person or a company that sells something, especially in business or law",
-      "typical: a software vendor, a vendor of computers, choose a vendor, the vendor of the house, a leading vendor NOT for: vendor for the person who buys something (use buyer) | countable (formal)",
-      [
-        "The company chose a new software vendor.",
-        "The vendor agreed to lower the price of the house."
-      ]
-    ]
-  ],
-  "vengeance": [
-    [
-      "noun",
-      "a violent or harmful action that someone does to punish another person who has hurt them or their family",
-      "typical: seek vengeance, a desire for vengeance, take vengeance, a vow of vengeance, an act of vengeance NOT for: vengeance for a fair punishment given by a court (use justice or punishment) | uncountable",
-      [
-        "He swore vengeance on the men who destroyed his home.",
-        "Her desire for vengeance led her to a terrible act."
-      ]
-    ]
-  ],
-  "ventilation": [
-    [
-      "noun",
-      "a system or process by which fresh air moves into and through a room, building or other space",
-      "typical: a ventilation system, poor ventilation, good ventilation, natural ventilation, a ventilation shaft NOT for: ventilation for the heating of a room (use heating) | uncountable",
-      [
-        "The room has very poor ventilation.",
-        "A ventilation system keeps the air in the tunnel fresh."
-      ]
-    ]
-  ],
-  "venture": [
-    [
-      "noun",
-      "a new business activity or project that involves taking risks, often with money",
-      "typical: a joint venture, a business venture, a new venture, a risky venture, launch a venture NOT for: venture for a normal job in a safe company (use job or career) | countable",
-      [
-        "The two companies started a joint venture to build engines.",
-        "His first business venture failed after a year."
-      ]
-    ]
-  ],
-  "verb": [
-    [
-      "noun",
-      "a word or group of words that describes an action, an experience or a state, such as 'come', 'see' or 'put on'",
-      "typical: a regular verb, an irregular verb, a phrasal verb, a modal verb, the main verb NOT for: verb for a word that names a thing (use noun) | countable",
-      [
-        "'Run' is a verb, but 'runner' is a noun.",
-        "Many English verbs change their form in the past tense."
-      ]
-    ]
-  ],
-  "verdict": [
-    [
-      "noun",
-      "an official decision made in a court of law, especially about whether someone is guilty of a crime",
-      "typical: a guilty verdict, a not guilty verdict, reach a verdict, the jury's verdict, return a verdict NOT for: verdict for the punishment that a judge gives (use sentence) | countable",
-      [
-        "The jury reached a verdict after two days.",
-        "The verdict was 'not guilty'."
-      ]
-    ],
-    [
-      "noun",
-      "an official decision made by a person or a group with authority, such as an umpire or a committee",
-      "typical: the verdict of the umpire, await the verdict, the final verdict, a verdict of the committee, announce a verdict NOT for: verdict for a rule that is written in advance (use rule or law) | countable",
-      [
-        "The players waited anxiously for the umpire's verdict.",
-        "The committee will announce its verdict next week."
-      ]
-    ],
-    [
-      "noun",
-      "someone's opinion about something after thinking about it",
-      "typical: give your verdict, the final verdict, my verdict on the film, a verdict on the plan, the public's verdict NOT for: verdict for a feeling or a guess without thinking (use impression or hunch) | countable",
-      [
-        "What's your verdict on the new restaurant?",
-        "The critics' verdict on the film was very positive."
-      ]
-    ]
-  ],
-  "verisimilitude": [
-    [
-      "noun",
-      "the quality of seeming true or real",
-      "typical: the verisimilitude of a story, a sense of verisimilitude, lack verisimilitude, give verisimilitude to, artistic verisimilitude NOT for: verisimilitude for a true fact (use truth) | uncountable",
-      [
-        "The details give the novel a strong sense of verisimilitude.",
-        "Critics questioned the verisimilitude of the film's battle scenes."
-      ]
-    ]
-  ],
-  "vernacular": [
-    [
-      "noun",
-      "the form of a language that ordinary people use, especially when it is not the official or written language",
-      "typical: in the vernacular, the local vernacular, the common vernacular, write in the vernacular, a street vernacular NOT for: vernacular for a formal style of writing (use formal language) | countable (usually singular)",
-      [
-        "Galileo wrote in the vernacular to reach more readers.",
-        "He slipped into the local vernacular when he spoke to his friends."
-      ]
-    ],
-    [
-      "noun",
-      "a style of building, music or art that is made for ordinary people and suits the place",
-      "typical: the local vernacular, vernacular architecture style, the vernacular of the region, a vernacular of building, the English vernacular NOT for: vernacular for a very modern design (use modern style) | countable (usually singular)",
-      [
-        "The house is built in the local vernacular.",
-        "The museum studies the vernacular of village buildings."
-      ]
-    ]
-  ],
-  "versatility": [
-    [
-      "noun",
-      "the ability to do many different things or to be used in many different ways",
-      "typical: great versatility, the versatility of, show versatility, remarkable versatility, the versatility of the tool NOT for: versatility for being unable to decide (use indecision) | uncountable",
-      [
-        "I admire the versatility of this simple recipe.",
-        "The actor showed great versatility in many different roles."
-      ]
-    ]
-  ],
-  "verse": [
-    [
-      "noun",
-      "a group of lines that forms one part of a song, a poem or a religious book such as the Bible",
-      "typical: the first verse, sing a verse, a verse of a poem, read a verse, the last verse NOT for: verse for the whole song or the chorus (use song or chorus) | countable",
-      [
-        "The children sang the first verse of the song.",
-        "She read a verse from the Bible."
-      ]
-    ],
-    [
-      "noun",
-      "words that are arranged in the form of poetry",
-      "typical: in verse, comic verse, a book of verse, write verse, blank verse NOT for: verse for plain writing that has no rhythm (use prose) | uncountable",
-      [
-        "He wrote his letters to her in verse.",
-        "The book is a collection of light verse."
-      ]
-    ]
-  ],
-  "version": [
-    [
-      "noun",
-      "a form of something that is slightly different from other forms or from earlier ones",
-      "typical: a new version, a final version, the original version, a version of, the English version, a film version NOT for: version for an exact copy (use copy) | countable",
-      [
-        "The new version of the app is faster.",
-        "I prefer the book to the film version."
-      ]
-    ],
-    [
-      "noun",
-      "someone's description of an event, especially when it is different from other people's",
-      "typical: his version of events, her version of the story, the official version, give your version, tell your version, a different version NOT for: version for the plain true facts (use fact) | countable",
-      [
-        "His version of the accident was different from hers.",
-        "The police asked her for her version of events."
-      ]
-    ]
-  ],
-  "vessel": [
-    [
-      "noun",
-      "a ship or large boat (formal)",
-      "typical: a fishing vessel, a naval vessel, a sailing vessel, a cargo vessel, a vessel at sea, an empty vessel NOT for: vessel for a small rowing boat (use boat) | countable (formal)",
-      [
-        "A fishing vessel was lost in the storm.",
-        "The vessel entered the port at dawn."
-      ]
-    ],
-    [
-      "noun",
-      "a tube in the body that carries blood",
-      "typical: a blood vessel, a burst vessel, a vessel in the brain, narrow vessels, damage a vessel NOT for: vessel for a tube in a machine (use pipe) | countable (technical)",
-      [
-        "A burst blood vessel caused the bruise.",
-        "Exercise keeps your blood vessels healthy."
-      ]
-    ]
-  ],
-  "vest": [
-    [
-      "noun",
-      "a piece of clothing without sleeves that you wear over your clothes, often for protection or for a job",
-      "typical: a bulletproof vest, a life vest, a safety vest, a reflective vest, wear a vest NOT for: vest for a long coat with sleeves (use coat or jacket) | countable",
-      [
-        "The police officers wore bulletproof vests.",
-        "Workers on the road must wear a bright safety vest."
-      ]
-    ],
-    [
-      "noun",
-      "in British English, a piece of underwear without sleeves that you wear on the top half of your body",
-      "typical: a cotton vest, a thermal vest, a vest and pants, wear a vest, a baby's vest NOT for: vest for a shirt with sleeves (use T-shirt or shirt) | countable (British English)",
-      [
-        "He wore a cotton vest under his shirt.",
-        "She bought a packet of vests for the baby."
-      ]
-    ],
-    [
-      "noun",
-      "in American English, a piece of clothing without sleeves and with buttons down the front that is worn as part of a suit",
-      "typical: a suit vest, a wool vest, a three-piece suit with a vest, button a vest, a vest and tie NOT for: vest for underwear (use undershirt in American English) | countable (American English)",
-      [
-        "He wore a grey suit with a matching vest.",
-        "The waiter wore a black vest and a white shirt."
-      ]
-    ]
-  ],
-  "vet": [
-    [
-      "noun",
-      "a doctor who treats sick or injured animals",
-      "typical: take the dog to the vet, call the vet, a vet's surgery, see the vet, a vet bill NOT for: vet for a doctor who treats people (use doctor) | countable",
-      [
-        "We took our cat to the vet because it was not eating.",
-        "The vet gave the dog an injection."
-      ]
-    ],
-    [
-      "noun",
-      "a person who used to serve in the army, navy or air force (informal, American English)",
-      "typical: a Vietnam vet, a war vet, a disabled vet, a vet from the war, a combat vet NOT for: vet for a soldier who is serving now (use soldier) | countable (informal, American English)",
-      [
-        "The old vet told us stories about the war.",
-        "The city has a parade for vets every year."
-      ]
-    ]
-  ],
-  "veteran": [
-    [
-      "noun",
-      "a person who has been a soldier, sailor or other member of the armed forces in a war",
-      "typical: a war veteran, a Vietnam veteran, a veteran of the war, a veteran's pension, veterans' day NOT for: veteran for a soldier who is serving now (use soldier or serving member) | countable",
-      [
-        "My grandfather is a veteran of the Second World War.",
-        "Veterans marched through the town on the anniversary."
-      ]
-    ],
-    [
-      "noun",
-      "a person who has a lot of experience in a particular activity",
-      "typical: a veteran of many campaigns, a veteran journalist, a veteran politician, a veteran actor, a veteran of the industry NOT for: veteran for a person who is only beginning an activity (use beginner) | countable",
-      [
-        "The team's goalkeeper is a veteran with fifteen years of experience.",
-        "She is a veteran of countless election campaigns."
-      ]
-    ]
-  ],
-  "viability": [
-    [
-      "noun",
-      "the ability of a plan, business or idea to work well and succeed",
-      "typical: economic viability, financial viability, the viability of the plan, doubt the viability, test the viability NOT for: viability for a plain wish to live (use survival) | uncountable",
-      [
-        "The bank doubted the viability of the new business.",
-        "They tested the viability of the plan before spending any money."
-      ]
-    ]
-  ],
-  "vibration": [
-    [
-      "noun",
-      "a continuous, slight shaking movement",
-      "typical: the vibrations of, feel a vibration, a vibration from, reduce vibration, a slight vibration NOT for: vibration for a single hard shake (use jolt) | both (countable, uncountable)",
-      [
-        "We felt the vibrations from the earthquake.",
-        "The machine must be kept free from vibration."
-      ]
-    ]
-  ],
-  "vice": [
-    [
-      "noun",
-      "a bad habit that is not very serious",
-      "typical: a small vice, my only vice, a harmless vice, a vice of his, an expensive vice NOT for: vice for a very serious crime (use crime) | countable",
-      [
-        "Chocolate is my only vice.",
-        "His one vice is staying up late."
-      ]
-    ],
-    [
-      "noun",
-      "a bad or immoral quality in a person, or bad behaviour in general",
-      "typical: vice and virtue, a vice such as greed, a moral vice, punish vice, a human vice NOT for: vice for a good quality (use virtue) | both (countable and uncountable)",
-      [
-        "Greed is a common vice.",
-        "The preacher spoke against vice."
-      ]
-    ],
-    [
-      "noun",
-      "illegal activities connected with sex, drugs or gambling",
-      "typical: the vice squad, a vice officer, vice crime, vice in the city, a vice raid NOT for: vice for ordinary theft (use theft) | uncountable",
-      [
-        "A vice squad officer arrested the man.",
-        "The area is known for vice."
-      ]
-    ],
-    [
-      "noun",
-      "a tool with two metal parts that holds something firmly while you work on it (American English: vise)",
-      "typical: a bench vice, hold in a vice, a metal vice, clamp in a vice, tighten a vice, a vice grip NOT for: vice for a tool that cuts wood (use saw) | countable",
-      [
-        "He held the wood in a vice while he cut it.",
-        "The vice was fixed to the workbench."
-      ]
-    ]
-  ],
-  "vicinity": [
-    [
-      "noun",
-      "the area near a particular place",
-      "typical: in the vicinity of, in the immediate vicinity, in the vicinity of the station, nearby in the vicinity, somewhere in the vicinity NOT for: vicinity for a long distance away (use far away) | countable (usually singular, formal)",
-      [
-        "The stolen car was found in the vicinity of the station.",
-        "There are several good restaurants in the vicinity."
-      ]
-    ]
-  ],
-  "victim": [
-    [
-      "noun",
-      "a person who has been attacked, robbed or killed",
-      "typical: a murder victim, a crime victim, victims of crime, the victim of an attack, an accident victim NOT for: victim for a person who is guilty of the crime (use criminal) | countable",
-      [
-        "The police spoke to the victim of the robbery.",
-        "The victim was taken to the hospital."
-      ]
-    ],
-    [
-      "noun",
-      "a person who suffers because of something bad that happens, such as an illness, a disaster or an unfair rule",
-      "typical: a victim of, flood victims, famine victims, earthquake victims, victims of discrimination NOT for: victim for a person who chooses to take a risk (use volunteer) | countable",
-      [
-        "Many victims of the storm lost their homes.",
-        "She was a victim of unfair treatment at work."
-      ]
-    ]
-  ],
-  "victory": [
-    [
-      "noun",
-      "a win in a battle, a game, an election or an argument",
-      "typical: a victory over, win a victory, a great victory, an easy victory, celebrate a victory NOT for: victory for a draw or for a tie (use draw) | both",
-      [
-        "The team celebrated its victory over the champions.",
-        "The court's decision was a victory for local people."
-      ]
-    ]
-  ],
-  "video": [
-    [
-      "noun",
-      "a recording of moving pictures and sound, such as a film, a short clip or an event",
-      "typical: watch a video, make a video, a music video, a video clip, a video of NOT for: video for a still photograph (use photo) | countable",
-      [
-        "We watched a funny video of a dog on the internet.",
-        "She made a video of her brother's birthday party."
-      ]
-    ],
-    [
-      "noun",
-      "the process or business of recording and showing moving pictures",
-      "typical: on video, learn through video, video games, video call, video production NOT for: video for sound only (use audio) | uncountable",
-      [
-        "The course teaches students to work with video.",
-        "The film is not yet available on video."
-      ]
-    ]
-  ],
-  "view": [
-    [
-      "noun",
-      "what you think or believe about something",
-      "typical: my view, in my view, a view on, a strong view, express a view, different views NOT for: view for a fact that is true (use fact) | countable",
-      [
-        "What is your view on the new law?",
-        "In my view, the plan is too expensive."
-      ]
-    ],
-    [
-      "noun",
-      "what you can see from a place, especially nice scenery",
-      "typical: a view of, a sea view, a mountain view, a room with a view, a beautiful view, the view from NOT for: view for a photo of a place (use photo) | both (countable and uncountable)",
-      [
-        "The hotel room has a lovely view of the sea.",
-        "We stopped to enjoy the view from the hill."
-      ]
-    ],
-    [
-      "noun",
-      "a way of thinking about or understanding something",
-      "typical: a view of, a realistic view, a balanced view, a clear view, a traditional view, a dim view NOT for: view for a short look (use glance) | countable (usually singular)",
-      [
-        "She has a realistic view of her chances.",
-        "Mum's view of the problem was different from mine."
-      ]
-    ]
-  ],
-  "viewer": [
-    [
-      "noun",
-      "a person who watches television or a film",
-      "typical: television viewers, millions of viewers, attract viewers, young viewers, viewers at home NOT for: viewer for a person who listens to the radio (use listener) | countable",
-      [
-        "The new series has been popular with viewers.",
-        "Millions of viewers watched the president's speech."
-      ]
-    ],
-    [
-      "noun",
-      "a person who looks at something, for example a picture or an exhibition",
-      "typical: the viewer of a painting, a viewer of the exhibition, face the viewer, attract the viewer, the viewer's eye NOT for: viewer for a person who reads a text (use reader) | countable",
-      [
-        "In the painting, the woman has her back to the viewer.",
-        "The bright colours draw the viewer's eye."
-      ]
-    ]
-  ],
-  "viewpoint": [
-    [
-      "noun",
-      "a particular way of thinking about a subject or a problem",
-      "typical: from the viewpoint of, a different viewpoint, a political viewpoint, an economic viewpoint, see it from my viewpoint NOT for: viewpoint for a fixed rule of an organization (use policy) | countable",
-      [
-        "Try to look at the problem from the child's viewpoint.",
-        "The book shows the war from several different viewpoints."
-      ]
-    ],
-    [
-      "noun",
-      "a place from which you can see something, especially a beautiful view",
-      "typical: a mountain viewpoint, a scenic viewpoint, reach the viewpoint, a viewpoint over the valley, stop at a viewpoint NOT for: viewpoint for the view itself (use view) | countable",
-      [
-        "We stopped at a viewpoint to take photographs.",
-        "From this viewpoint you can see the whole valley."
-      ]
-    ]
-  ],
-  "vigilance": [
-    [
-      "noun",
-      "careful attention to what is happening, so that you notice any danger or illegal activity",
-      "typical: constant vigilance, increased vigilance, vigilance against, require vigilance, the need for vigilance NOT for: vigilance for keeping a secret (use discretion) | uncountable",
-      [
-        "The police asked the public for greater vigilance.",
-        "Constant vigilance is needed in a busy crowd."
-      ]
-    ]
-  ],
-  "vignette": [
-    [
-      "noun",
-      "a short description or scene in a book, film or play that shows the typical features of a person or a situation",
-      "typical: a short vignette, a vignette of village life, a series of vignettes, a charming vignette, a vignette from childhood NOT for: vignette for a whole story (use story) | countable",
-      [
-        "The film is a series of short vignettes about city life.",
-        "She wrote a charming vignette about her grandmother's kitchen."
-      ]
-    ],
-    [
-      "noun",
-      "a small picture or design at the beginning or end of a book or chapter",
-      "typical: a printed vignette, a decorative vignette, a vignette on the title page, a vignette at the end of the chapter, a small vignette NOT for: vignette for a large picture that fills a page (use illustration) | countable",
-      [
-        "A small vignette of a ship decorated the title page.",
-        "Each chapter ends with a tiny vignette of a flower."
-      ]
-    ]
-  ],
-  "villa": [
-    [
-      "noun",
-      "a house that you rent or use on holiday, usually in a warm country (British English)",
-      "typical: rent a villa, a holiday villa, a villa in Spain, a villa with a pool, a private villa, a luxury villa NOT for: villa for a hotel room (use room) | countable (BrE)",
-      [
-        "We rented a villa in Italy for two weeks.",
-        "The villa has its own swimming pool."
-      ]
-    ],
-    [
-      "noun",
-      "a big house in the country with a large garden",
-      "typical: a country villa, a grand villa, a villa with gardens, an old villa, a villa on the hill, a white villa NOT for: villa for a small cottage (use cottage) | countable",
-      [
-        "A rich family lives in the villa on the hill.",
-        "The old villa has a large garden."
-      ]
-    ],
-    [
-      "noun",
-      "a house or farm with land around it in ancient Rome",
-      "typical: a Roman villa, an ancient villa, the ruins of a villa, a villa near Rome, a villa mosaic NOT for: villa for a modern flat (use flat) | countable (historical)",
-      [
-        "We visited the ruins of a Roman villa.",
-        "The mosaic in the villa is nearly two thousand years old."
-      ]
-    ]
-  ],
-  "village": [
-    [
-      "noun",
-      "a small place with houses, shops and other buildings in the countryside, smaller than a town",
-      "typical: a small village, a fishing village, live in a village, a village shop, a village school NOT for: village for a large place with many streets and shops (use town) | countable",
-      [
-        "My grandparents live in a small village near the mountains.",
-        "The village has one shop and one church."
-      ]
-    ],
-    [
-      "noun",
-      "all the people who live in a village",
-      "typical: the whole village, the village voted, the village came out, the village was shocked, the people of the village NOT for: village for a group of people who work together (use team or group) | countable (singular, with a singular or plural verb in BrE)",
-      [
-        "The whole village came to see the parade.",
-        "The village was shocked by the news of the fire."
-      ]
-    ]
-  ],
-  "vine": [
-    [
-      "noun",
-      "a plant that produces grapes",
-      "typical: grapes on a vine, a grape vine, prune the vine, vines in a vineyard, a young vine NOT for: vine for a large tree with fruit (use tree) | countable",
-      [
-        "The farmer picked grapes from the vine.",
-        "Old vines produce small but tasty grapes."
-      ]
-    ],
-    [
-      "noun",
-      "a plant with long thin stems that climb up trees, walls or other plants",
-      "typical: a climbing vine, a vine on the wall, a vine covered the house, a tropical vine, cut the vine NOT for: vine for a thick tree branch (use branch) | countable",
-      [
-        "A green vine grew up the side of the old house.",
-        "Thick vines hung from the trees in the jungle."
-      ]
-    ]
-  ],
-  "vinegar": [
-    [
-      "noun",
-      "a sour liquid made from wine or malt that is used for flavouring or preserving food",
-      "typical: wine vinegar, malt vinegar, vinegar and oil, balsamic vinegar, a bottle of vinegar NOT for: vinegar for a sweet sauce (use sauce or syrup) | uncountable",
-      [
-        "I put oil and vinegar on the salad.",
-        "He sprinkled malt vinegar on his chips."
-      ]
-    ]
-  ],
-  "vineyard": [
-    [
-      "noun",
-      "a piece of land where grapevines are grown to produce wine",
-      "typical: a vineyard in, visit a vineyard, a family vineyard, a vineyard tour, the vineyard's wine NOT for: vineyard for a place where wine is made (use winery) | countable",
-      [
-        "We visited a vineyard in the south of France.",
-        "The family owns a small vineyard on the hill."
-      ]
-    ]
-  ],
-  "vintage": [
-    [
-      "noun",
-      "wine that was made in a particular year, or the year when the grapes were picked",
-      "typical: a fine vintage, a good vintage, the 1990 vintage, a rare vintage, a vintage of wine NOT for: vintage for a cheap everyday wine (use table wine) | countable",
-      [
-        "The wine merchant recommended a fine vintage.",
-        "Nineteen ninety-five was a very good vintage for the region."
-      ]
-    ]
-  ],
-  "vinyl": [
-    [
-      "noun",
-      "a strong type of plastic that is used to make floors, bags and clothing",
-      "typical: a vinyl floor, vinyl wallpaper, a vinyl bag, vinyl flooring, a vinyl cover NOT for: vinyl for natural rubber (use rubber) | uncountable",
-      [
-        "The kitchen has a vinyl floor that is easy to clean.",
-        "She bought a red vinyl jacket."
-      ]
-    ],
-    [
-      "noun",
-      "records that you play on a record player, especially when compared with CDs",
-      "typical: on vinyl, a vinyl record, vinyl collectors, buy vinyl, a vinyl revival NOT for: vinyl for a CD or a digital music file (use CD or download) | uncountable",
-      [
-        "My dad prefers the sound of vinyl.",
-        "The band released the album on vinyl."
-      ]
-    ]
-  ],
-  "violation": [
-    [
-      "noun",
-      "an action that breaks a law, an agreement or a rule",
-      "typical: a violation of the law, human rights violations, in violation of, a traffic violation, a flagrant violation NOT for: violation for the punishment given for breaking a rule (use penalty or fine) | both (countable, uncountable)",
-      [
-        "Troops crossed the border in violation of the agreement.",
-        "He received a fine for a parking violation."
-      ]
-    ],
-    [
-      "noun",
-      "an action that harms someone or something by treating them without respect",
-      "typical: a violation of privacy, a violation of trust, a violation of rights, a serious violation, a violation of someone's space NOT for: violation for a small mistake that harms no one (use mistake) | both (countable, uncountable)",
-      [
-        "Reading her private letters was a violation of her privacy.",
-        "The photographs were a serious violation of his trust."
-      ]
-    ]
-  ],
-  "violence": [
-    [
-      "noun",
-      "behaviour that is intended to hurt other people physically",
-      "typical: violence against, domestic violence, an act of violence, outbreaks of violence, street violence NOT for: violence for a strong argument without physical harm (use quarrel) | uncountable",
-      [
-        "The film contains scenes of extreme violence.",
-        "Violence against women is a serious problem."
-      ]
-    ],
-    [
-      "noun",
-      "extreme force that can cause a lot of damage",
-      "typical: the violence of the storm, the violence of the explosion, great violence, with violence, the violence of the waves NOT for: violence for a mild force (use gentle force) | uncountable",
-      [
-        "The violence of the wind broke the windows.",
-        "The waves hit the rocks with great violence."
-      ]
-    ]
-  ],
-  "violin": [
-    [
-      "noun",
-      "a small wooden musical instrument that you hold under your chin and play with a bow",
-      "typical: play the violin, a violin concerto, a violin teacher, a violin string, a solo violin NOT for: violin for a larger instrument that stands on the floor (use cello) | countable",
-      [
-        "She has played the violin since she was six.",
-        "He bought an old violin at a market."
-      ]
-    ]
-  ],
-  "virginity": [
-    [
-      "noun",
-      "the condition of never having had sex",
-      "typical: lose your virginity, keep your virginity, her virginity, a vow of virginity, until marriage virginity NOT for: virginity for innocence in general (use innocence) | uncountable",
-      [
-        "In some cultures people value virginity before marriage.",
-        "He wrote about the time he lost his virginity."
-      ]
-    ]
-  ],
-  "virtue": [
-    [
-      "noun",
-      "moral goodness of character and behaviour (formal)",
-      "typical: a life of virtue, virtue and vice, a person of virtue, the path of virtue, reward virtue NOT for: virtue for being tidy and clean (use cleanliness) | uncountable (formal)",
-      [
-        "The story teaches children the value of virtue.",
-        "In the old film, virtue is rewarded in the end."
-      ]
-    ],
-    [
-      "noun",
-      "a particular good quality in a person's character",
-      "typical: a great virtue, the virtues of honesty, patience is a virtue, a rare virtue, cardinal virtues NOT for: virtue for a bad habit (use fault or habit) | countable",
-      [
-        "Patience is a virtue when you teach children.",
-        "Honesty is her greatest virtue."
-      ]
-    ],
-    [
-      "noun",
-      "an advantage that makes something better or more useful than something else",
-      "typical: the virtue of, the great virtue of the plan, the virtues of exercise, see the virtue in, a virtue of simplicity NOT for: virtue for a disadvantage or a weakness (use disadvantage) | both (countable, uncountable)",
-      [
-        "The virtue of this method is that it is cheap.",
-        "He pointed out the virtues of living in the country."
-      ]
-    ]
-  ],
-  "virus": [
-    [
-      "noun",
-      "a very small living thing that causes infectious illnesses",
-      "typical: a flu virus, a virus infection, catch a virus, the virus spreads, a stomach virus, the Aids virus NOT for: virus for a bigger living thing that causes disease (use bacteria) | both (countable and uncountable)",
-      [
-        "The virus spread quickly through the school.",
-        "She caught a stomach virus on holiday."
-      ]
-    ],
-    [
-      "noun",
-      "a set of instructions that is secretly put on a computer to damage it or destroy information",
-      "typical: a computer virus, an email virus, a virus scan, virus protection, remove a virus, a virus attack NOT for: virus for a normal helpful program (use software) | countable",
-      [
-        "A virus destroyed all the files on the computer.",
-        "I ran a scan to check for viruses."
-      ]
-    ]
-  ],
-  "visa": [
-    [
-      "noun",
-      "an official stamp or document that allows you to enter, stay in or leave a country",
-      "typical: apply for a visa, a tourist visa, a work visa, a student visa, a visa application NOT for: visa for the passport itself (use passport) | countable",
-      [
-        "You need a visa to visit that country.",
-        "She applied for a work visa three months ago."
-      ]
-    ]
-  ],
-  "visibility": [
-    [
-      "noun",
-      "the distance that you can see, especially when this is affected by weather such as fog or rain",
-      "typical: poor visibility, good visibility, zero visibility, reduce visibility, visibility on the road NOT for: visibility for how bright the light is (use brightness) | uncountable",
-      [
-        "Visibility on the road was down to twenty metres because of fog.",
-        "The search was stopped because of poor visibility."
-      ]
-    ],
-    [
-      "noun",
-      "the situation of being noticed by people in general",
-      "typical: increase visibility, raise visibility, public visibility, the visibility of women, greater visibility NOT for: visibility for fame or popularity alone (use fame or popularity) | uncountable",
-      [
-        "The festival increased the visibility of local artists.",
-        "The campaign aims to raise the visibility of the problem."
-      ]
-    ],
-    [
-      "noun",
-      "the fact of being easy to see",
-      "typical: high visibility clothing, visibility at night, improve visibility, a visibility vest, a visibility aid NOT for: visibility for the ability to see well (use eyesight) | uncountable",
-      [
-        "Cyclists should wear bright clothes to improve visibility.",
-        "The workers wore high-visibility jackets."
-      ]
-    ]
-  ],
-  "vision": [
-    [
-      "noun",
-      "the ability to see",
-      "typical: good vision, poor vision, blurred vision, night vision, 20-20 vision NOT for: vision for hearing or smell (use hearing or smell) | uncountable",
-      [
-        "Children with poor vision may need glasses.",
-        "Her vision became blurred after the accident."
-      ]
-    ],
-    [
-      "noun",
-      "an idea or picture of what something could or should be like in the future, or the imagination needed to plan for it",
-      "typical: a vision of, a vision for, a clear vision, a grand vision, share a vision NOT for: vision for a dream that you have while sleeping (use dream) | both (countable, uncountable)",
-      [
-        "The mayor has a clear vision for the city.",
-        "The company lacks vision and keeps making the same mistakes."
-      ]
-    ],
-    [
-      "noun",
-      "the area that you can see from where you are",
-      "typical: field of vision, line of vision, at the edge of vision, out of vision, within your vision NOT for: vision for a view from a window (use view) | uncountable",
-      [
-        "A tall man stood in my line of vision.",
-        "Something moved at the edge of her vision."
-      ]
-    ],
-    [
-      "noun",
-      "something that you seem to see as part of a strong religious experience",
-      "typical: have a vision, in a vision, a vision of an angel, see a vision, a religious vision NOT for: vision for a bad dream or a nightmare (use nightmare) | countable",
-      [
-        "The saint had a vision of an angel.",
-        "In a vision, he saw a bright light in the sky."
-      ]
-    ]
-  ],
-  "visionary": [
-    [
-      "noun",
-      "a person who has clear and imaginative ideas about what the future could or should be like",
-      "typical: a true visionary, a political visionary, a business visionary, a bold visionary, a visionary leader NOT for: visionary for a person who just guesses what will happen (use guesser) | countable",
-      [
-        "Many people called the inventor a visionary.",
-        "The company was built by a visionary who saw the future of the internet."
-      ]
-    ]
-  ],
-  "visit": [
-    [
-      "noun",
-      "an occasion when you go to a place or see a person and spend time there",
-      "typical: a visit to, a short visit, pay a visit, a flying visit, a state visit, on a visit NOT for: visit for living in a place for a long time (use stay) | countable",
-      [
-        "We paid a visit to my grandparents.",
-        "The president is on an official visit to Japan."
-      ]
-    ],
-    [
-      "noun",
-      "an occasion when you go to see a doctor, a lawyer or another expert for help",
-      "typical: a visit to the doctor, a visit to the dentist, a doctor's visit, a hospital visit, a home visit, a regular visit NOT for: visit for a long stay in hospital (use stay) | countable",
-      [
-        "I have a visit to the dentist on Tuesday.",
-        "The nurse makes a home visit every week."
-      ]
-    ]
-  ],
-  "visitor": [
-    [
-      "noun",
-      "a person who visits a place or a person, for example a tourist or a guest",
-      "typical: visitors from, a regular visitor, a visitor centre, a frequent visitor, welcome a visitor NOT for: visitor for a person who lives in the place (use resident) | countable",
-      [
-        "We had visitors from Canada last week.",
-        "The museum gets thousands of visitors every month."
-      ]
-    ]
-  ],
-  "vitality": [
-    [
-      "noun",
-      "great energy and enthusiasm for life and for doing things",
-      "typical: full of vitality, youthful vitality, a sense of vitality, boundless vitality, mental vitality NOT for: vitality for physical strength alone (use strength) | uncountable",
-      [
-        "Despite her eighty years, Elsie was full of vitality.",
-        "The young dancer was admired for her vitality."
-      ]
-    ],
-    [
-      "noun",
-      "the strength and ability of a place or an organization to continue and stay successful",
-      "typical: the economic vitality, the vitality of the region, restore vitality, the vitality of a company, inject vitality into NOT for: vitality for the size of a company (use size) | uncountable",
-      [
-        "The mayor promised to restore the economic vitality of the town.",
-        "New shops brought fresh vitality to the old market."
-      ]
-    ]
-  ],
-  "vitamin": [
-    [
-      "noun",
-      "a chemical substance in food that your body needs to stay healthy",
-      "typical: vitamin C, vitamin D, a lack of vitamins, rich in vitamins, take vitamins NOT for: vitamin for a mineral such as iron or calcium (use mineral) | countable",
-      [
-        "Oranges are full of vitamin C.",
-        "Children need enough vitamins to grow well."
-      ]
-    ],
-    [
-      "noun",
-      "a pill that contains vitamins",
-      "typical: take a vitamin, a vitamin pill, a daily vitamin, vitamin tablets, a vitamin supplement NOT for: vitamin for a medicine that treats a disease (use medicine) | countable",
-      [
-        "She takes a vitamin every morning with her breakfast.",
-        "The doctor told him to take vitamin tablets in winter."
-      ]
-    ]
-  ],
-  "vocabulary": [
-    [
-      "noun",
-      "all the words that a person knows or uses",
-      "typical: a wide vocabulary, a limited vocabulary, build your vocabulary, a child's vocabulary, increase your vocabulary NOT for: vocabulary for the way words are pronounced (use pronunciation) | both (countable, uncountable)",
-      [
-        "Reading books helps to increase your vocabulary.",
-        "The teachers were impressed by his wide vocabulary."
-      ]
-    ],
-    [
-      "noun",
-      "all the words in a particular language",
-      "typical: the English vocabulary, the vocabulary of a language, a rich vocabulary, the largest vocabulary, a growing vocabulary NOT for: vocabulary for the grammar rules of a language (use grammar) | countable",
-      [
-        "English has one of the largest vocabularies in the world.",
-        "New words are added to the vocabulary every year."
-      ]
-    ],
-    [
-      "noun",
-      "the words that are typically used when talking about a particular subject or job",
-      "typical: technical vocabulary, medical vocabulary, the vocabulary of politics, specialized vocabulary, business vocabulary NOT for: vocabulary for a short list of words in a dictionary (use word list) | both (countable, uncountable)",
-      [
-        "Most technical jobs use a specialized vocabulary.",
-        "The lesson teaches the vocabulary of shopping."
-      ]
-    ]
-  ],
-  "vodka": [
-    [
-      "noun",
-      "a strong clear alcoholic drink that comes originally from Russia, or a glass of this",
-      "typical: a glass of vodka, vodka and orange, a vodka tonic, a bottle of vodka, a shot of vodka NOT for: vodka for a clear soft drink (use lemonade or water) | both (countable, uncountable)",
-      [
-        "He ordered a vodka and tonic.",
-        "Vodka is often made from potatoes or grain."
-      ]
-    ]
-  ],
-  "vogue": [
-    [
-      "noun",
-      "a fashion or a style that is popular at a particular time",
-      "typical: in vogue, come into vogue, a vogue for, out of vogue, the latest vogue NOT for: vogue for a rule that must be followed (use rule or custom) | both (countable, uncountable; usually singular)",
-      [
-        "Short skirts are very much in vogue this year.",
-        "There was a vogue for large families before the war."
-      ]
-    ]
-  ],
-  "voice": [
-    [
-      "noun",
-      "the sound that you make when you speak or sing",
-      "typical: a loud voice, a quiet voice, a deep voice, a high voice, in a soft voice NOT for: voice for the words that you say (use words) | countable",
-      [
-        "She spoke in a quiet voice so she would not wake the baby.",
-        "I could hear his deep voice from the next room."
-      ]
-    ],
-    [
-      "noun",
-      "the right or chance to say what you think and to be heard",
-      "typical: have a voice, give someone a voice, a voice in, a strong voice, find your voice NOT for: voice for the power to decide alone | countable (usually singular)",
-      [
-        "Young people should have a voice in how the school is run.",
-        "The new radio station gives local people a voice."
-      ]
-    ],
-    [
-      "noun",
-      "a person, a group or a newspaper that expresses the opinions or wishes of a group of people",
-      "typical: the voice of, the voice of reason, the voice of the people, a leading voice, a new voice NOT for: voice for the sound of a person speaking | countable (usually singular)",
-      [
-        "The union is the voice of the workers.",
-        "She became a leading voice for women's rights."
-      ]
-    ],
-    [
-      "noun",
-      "in grammar, the form of a verb that shows whether the subject does the action or has the action done to it",
-      "typical: the active voice, the passive voice, in the passive voice, change the voice, active or passive voice NOT for: voice for the tense of a verb (use tense) | countable (usually singular)",
-      [
-        "'The ball was kicked' is written in the passive voice.",
-        "Use the active voice when you want to say who did the action."
-      ]
-    ]
-  ],
-  "volatility": [
-    [
-      "noun",
-      "the tendency to change quickly and in ways that are hard to predict, especially in prices or in a situation",
-      "typical: market volatility, price volatility, high volatility, the volatility of the market, political volatility NOT for: volatility for a steady, planned change (use change) | uncountable",
-      [
-        "Investors were worried by the volatility of the market.",
-        "Oil prices show high volatility."
-      ]
-    ]
-  ],
-  "volcano": [
-    [
-      "noun",
-      "a mountain with a large hole at the top, through which hot liquid rock and gas sometimes come out",
-      "typical: an active volcano, a dormant volcano, a volcano erupts, climb a volcano, the volcano exploded NOT for: volcano for a normal mountain without a crater (use mountain) | countable",
-      [
-        "The volcano erupted and covered the town with ash.",
-        "Tourists climbed the volcano to look into the crater."
-      ]
-    ]
-  ],
-  "volition": [
-    [
-      "noun",
-      "the power to decide or choose something yourself, without being forced",
-      "typical: of your own volition, free volition, exercise volition, lack volition, act by volition NOT for: volition for a wish that someone else gives you (use permission) | uncountable",
-      [
-        "Helena left the company of her own volition.",
-        "He signed the papers of his own volition."
-      ]
-    ]
-  ],
-  "volleyball": [
-    [
-      "noun",
-      "a game in which two teams use their hands to hit a ball over a high net",
-      "typical: play volleyball, beach volleyball, a volleyball match, a volleyball team, a volleyball net NOT for: volleyball for a game played with the feet (use football) | uncountable",
-      [
-        "We play volleyball on the beach every summer.",
-        "She joined the school volleyball team."
-      ]
-    ]
-  ],
-  "voltage": [
-    [
-      "noun",
-      "electrical force that is measured in volts",
-      "typical: high voltage, low voltage, the voltage of, a voltage drop, mains voltage NOT for: voltage for the electric current itself (use current) | both (countable, uncountable)",
-      [
-        "The machine needs a higher voltage than a normal socket gives.",
-        "Be careful with high voltage cables."
-      ]
-    ]
-  ],
-  "volume": [
-    [
-      "noun",
-      "the amount of sound that a radio, television or other machine makes",
-      "typical: turn up the volume, turn down the volume, the volume control, at full volume, low volume NOT for: volume for the pitch of a sound (use pitch) | uncountable",
-      [
-        "Please turn down the volume, the baby is asleep.",
-        "He played the music at full volume."
-      ]
-    ],
-    [
-      "noun",
-      "the total amount of something, especially when it is large or increasing",
-      "typical: the volume of, a large volume, the volume of traffic, the volume of trade, a high volume of work NOT for: volume for a small number of people (use number) | both (countable, uncountable)",
-      [
-        "The volume of traffic on the road has doubled.",
-        "The shop deals with a high volume of orders at Christmas."
-      ]
-    ],
-    [
-      "noun",
-      "the amount of space that a substance or an object fills, or the amount of space inside a container",
-      "typical: the volume of, measure the volume, the volume of a box, the volume of a liquid, calculate the volume NOT for: volume for the weight of an object (use weight) | countable",
-      [
-        "The teacher showed us how to measure the volume of water.",
-        "The volume of the tank is fifty litres."
-      ]
-    ],
-    [
-      "noun",
-      "a book that is one of a set, or a book in general (formal)",
-      "typical: volume two, a leather-bound volume, a thick volume, a volume of poetry, the first volume NOT for: volume for a magazine that you read once (use issue) | countable",
-      [
-        "I have read the first volume of the dictionary.",
-        "She keeps a rare volume of poems on her desk."
-      ]
-    ]
-  ],
-  "volunteer": [
-    [
-      "noun",
-      "a person who does a job willingly without being paid",
-      "typical: a volunteer at, a volunteer worker, a hospital volunteer, volunteers needed, a volunteer helper, a volunteer firefighter NOT for: volunteer for a person who is paid (use employee) | countable",
-      [
-        "Volunteers cleaned the beach on Saturday.",
-        "She works as a volunteer at the animal shelter."
-      ]
-    ],
-    [
-      "noun",
-      "a person who offers to help or to do something",
-      "typical: ask for volunteers, any volunteers, I need a volunteer, a volunteer for, a willing volunteer NOT for: volunteer for a person who is told to do it (use assistant) | countable",
-      [
-        "I need two volunteers to carry the boxes.",
-        "The teacher asked for a volunteer to read aloud."
-      ]
-    ],
-    [
-      "noun",
-      "a person who joins the army, navy or air force by choice",
-      "typical: an army volunteer, a volunteer soldier, a volunteer force, a young volunteer, volunteers and conscripts NOT for: volunteer for a person who is made to join (use conscript) | countable",
-      [
-        "The army was made up of volunteers.",
-        "He joined the navy as a volunteer in 1940."
-      ]
-    ]
-  ],
-  "vortex": [
-    [
-      "noun",
-      "a mass of wind or water that spins quickly and pulls things into its centre",
-      "typical: a swirling vortex, a vortex of water, a vortex of wind, the vortex of a whirlpool, pulled into a vortex NOT for: vortex for a calm circle of water (use ripple) | countable",
-      [
-        "The boat was pulled into a vortex of water.",
-        "A vortex of wind lifted the leaves into the air."
-      ]
-    ],
-    [
-      "noun",
-      "a situation that has a powerful effect on people's lives and influences their behaviour even if they do not want it to (written)",
-      "typical: a vortex of emotions, caught in a vortex, a vortex of violence, a vortex of events, drawn into the vortex NOT for: vortex for a small problem (use problem) | countable (usually singular)",
-      [
-        "She was drawn into a vortex of anger and fear.",
-        "The country was caught in a vortex of violence."
-      ]
-    ]
-  ],
-  "vote": [
-    [
-      "noun",
-      "a choice that you make by voting, or the act of voting",
-      "typical: cast a vote, a vote for, a vote against, win votes, count the votes, the number of votes NOT for: vote for a person who is chosen (use candidate) | countable",
-      [
-        "She cast her vote at the school.",
-        "The plan was passed by ten votes to three."
-      ]
-    ],
-    [
-      "noun",
-      "an occasion when a group of people vote to decide something",
-      "typical: take a vote, have a vote, put it to a vote, a vote on, the result of the vote, a free vote NOT for: vote for a talk without a decision (use discussion) | countable (usually singular)",
-      [
-        "We will take a vote on the new rules.",
-        "The vote was held on Friday."
-      ]
-    ],
-    [
-      "noun",
-      "the vote: the total number of votes in an election, or the right to vote",
-      "typical: a share of the vote, win the vote, women got the vote, the right to the vote, the youth vote, give someone the vote NOT for: vote for a single choice (use ballot) | countable (singular, with the)",
-      [
-        "The party won half of the vote.",
-        "Women in Switzerland got the vote in 1971."
-      ]
-    ]
-  ],
-  "voter": [
-    [
-      "noun",
-      "a person who has the right to vote in an election, or who votes in a particular election",
-      "typical: a young voter, undecided voters, registered voters, voter turnout, a first-time voter NOT for: voter for a person who stands in the election (use candidate) | countable",
-      [
-        "Many young voters did not go to the polls.",
-        "The candidate tried to win over undecided voters."
-      ]
-    ]
-  ],
-  "voyage": [
-    [
-      "noun",
-      "a long journey in a ship or spacecraft",
-      "typical: a long voyage, a sea voyage, set out on a voyage, the maiden voyage, a voyage to NOT for: voyage for a short trip by car or bus (use trip or journey) | countable",
-      [
-        "The voyage to the island took two weeks.",
-        "The ship sank on its first voyage."
-      ]
-    ]
-  ],
-  "vulnerability": [
-    [
-      "noun",
-      "the quality of being easy to hurt, attack or harm, in body, mind or system",
-      "typical: a sense of vulnerability, the vulnerability of, feel vulnerability, show vulnerability, a vulnerability to attack NOT for: vulnerability for physical weakness only (use weakness) | uncountable",
-      [
-        "The attack showed the vulnerability of the system.",
-        "He hid his vulnerability behind a smile."
-      ]
-    ]
+ "v": [
+  [
+   "noun",
+   "a unit of potential equal to the potential difference between two points on a conductor carrying a current of 1 ampere when the power dissipated between the two points is 1 watt; equivalent to the potential difference across a resistance of 1 ohm when 1 ampere of current flows through it"
+  ],
+  [
+   "noun",
+   "a soft silvery white toxic metallic element used in steel alloys; it occurs in several complex minerals including carnotite and vanadinite"
+  ],
+  [
+   "noun",
+   "the cardinal number that is the sum of four and one"
   ]
+ ],
+ "va": [
+  [
+   "noun",
+   "a state in the eastern United States; one of the original 13 colonies; one of the Confederate States in the American Civil War"
+  ],
+  [
+   "noun",
+   "the United States federal department responsible for the interests of military veterans; created in 1989"
+  ]
+ ],
+ "vacancy": [
+  [
+   "noun",
+   "a job that is available for someone to start doing",
+   "typical: fill a vacancy, a job vacancy, no vacancies, advertise a vacancy, a vacancy for a teacher NOT for: vacancy for an empty office with no job attached to it (use space) | countable",
+   [
+    "The firm has no vacancies at the moment.",
+    "There are two vacancies on the school board."
+   ]
+  ],
+  [
+   "noun",
+   "a room in a hotel or a building that is empty and available for someone to stay in",
+   "typical: no vacancies, a vacancy for tonight, a vacancy sign, check for vacancies, a vacancy at the hotel NOT for: vacancy for a free seat on a bus (use seat) | countable",
+   [
+    "The sign in the window read 'No Vacancies'.",
+    "Let me see if the hotel has a vacancy for tonight."
+   ]
+  ],
+  [
+   "noun",
+   "a look on someone's face that shows no interest or thought (written)",
+   "typical: a look of vacancy, vacancy in his eyes, the vacancy of his stare, a face full of vacancy, an expression of vacancy NOT for: vacancy for a free time in a diary (use gap) | uncountable",
+   [
+    "A look of vacancy returned to his face.",
+    "She stared at the wall with vacancy in her eyes."
+   ]
+  ]
+ ],
+ "vacation": [
+  [
+   "noun",
+   "a holiday, or a time when you are not working (mainly American English)",
+   "typical: go on vacation, on vacation, a summer vacation, take a vacation, a family vacation, a long vacation NOT for: vacation for a short rest in the day (use break) | both (countable and uncountable, AmE)",
+   [
+    "We are going on vacation in July.",
+    "They took a vacation in Florida."
+   ]
+  ],
+  [
+   "noun",
+   "the number of days or weeks of paid holiday that your employer gives you (mainly American English)",
+   "typical: vacation days, paid vacation, vacation time, how much vacation, annual vacation, vacation pay NOT for: vacation for the money you earn (use pay) | uncountable (AmE)",
+   [
+    "How much vacation do you get each year?",
+    "I have five vacation days left."
+   ]
+  ],
+  [
+   "noun",
+   "a time when a school or university is closed",
+   "typical: the summer vacation, the Christmas vacation, the long vacation, the Easter vacation, in the vacations, spring vacation NOT for: vacation for a day off for one person (use day off) | countable",
+   [
+    "The students go home for the summer vacation.",
+    "She got a job during the Easter vacation."
+   ]
+  ],
+  [
+   "verb",
+   "spend or take a vacation"
+  ]
+ ],
+ "vaccination": [
+  [
+   "noun",
+   "the act of giving someone a vaccine, usually by an injection, to protect them from a disease",
+   "typical: a flu vaccination, a vaccination against, get a vaccination, a vaccination programme, childhood vaccination NOT for: vaccination for the medicine itself (use vaccine) | both (countable, uncountable)",
+   [
+    "Children need a vaccination against measles.",
+    "She got her flu vaccination at the doctor's office."
+   ]
+  ]
+ ],
+ "vaccine": [
+  [
+   "noun",
+   "a substance that contains a weak form of a germ and is given to people to protect them from a disease",
+   "typical: a flu vaccine, a polio vaccine, develop a vaccine, receive a vaccine, a vaccine against measles NOT for: vaccine for a medicine that cures a disease you already have (use treatment or cure) | both (countable, uncountable)",
+   [
+    "Scientists are developing a new vaccine against the virus.",
+    "There was not enough vaccine for everyone."
+   ]
+  ]
+ ],
+ "vacuum": [
+  [
+   "noun",
+   "a space that is completely empty of air or other gas",
+   "typical: a perfect vacuum, in a vacuum, a vacuum pump, a vacuum flask, a vacuum seal NOT for: vacuum for any empty room or box (use empty space) | countable",
+   [
+    "Sound cannot travel through a vacuum.",
+    "The food was sealed in a vacuum pack."
+   ]
+  ],
+  [
+   "noun",
+   "a vacuum cleaner, a machine that cleans floors by sucking up dirt (informal)",
+   "typical: use the vacuum, a new vacuum, push the vacuum, a cordless vacuum, a robot vacuum NOT for: vacuum for a broom that you sweep with (use broom) | countable (informal)",
+   [
+    "I ran the vacuum over the carpet before the guests came.",
+    "Our old vacuum stopped working yesterday."
+   ]
+  ],
+  [
+   "noun",
+   "a situation in which something important is missing or lacking",
+   "typical: a power vacuum, a political vacuum, create a vacuum, leave a vacuum, fill the vacuum NOT for: vacuum for a small gap in a schedule (use gap) | countable (usually singular)",
+   [
+    "The leader's death left a political vacuum.",
+    "The closing of the factory created a vacuum in the town."
+   ]
+  ],
+  [
+   "verb",
+   "clean with a vacuum cleaner"
+  ]
+ ],
+ "valid": [
+  [
+   "adjective",
+   "well grounded in logic or truth or having legal force"
+  ],
+  [
+   "adjective",
+   "still legally acceptable"
+  ]
+ ],
+ "validate": [
+  [
+   "verb",
+   "to prove that something is true or correct, or to make a document or agreement officially acceptable (formal)",
+   "typical: validate a claim, a result, a theory, a ticket, a contract NOT for: rejecting a claim",
+   [
+    "Further research is needed to validate the results.",
+    "The court validated the will."
+   ]
+  ],
+  [
+   "verb",
+   "to make someone feel that their ideas and feelings are respected and taken seriously",
+   "typical: validate sb's feelings, concerns, experiences NOT for: criticising someone",
+   [
+    "A good friend will validate your feelings instead of ignoring them.",
+    "Many patients feel validated when someone listens."
+   ]
+  ],
+  [
+   "verb",
+   "in American English, to put a special mark on a parking ticket to show that the parking fee will be paid by a business",
+   "typical: validate a parking ticket, validate parking NOT for: checking a document is correct",
+   [
+    "The shop will validate your parking ticket if you spend $20.",
+    "Ask the cashier to validate your ticket before you leave."
+   ]
+  ]
+ ],
+ "validation": [
+  [
+   "noun",
+   "the act of proving that something is true or correct, or of making it officially accepted",
+   "typical: scientific validation, data validation, the validation of results, require validation, a validation process NOT for: validation for a simple check of spelling (use check) | uncountable (also countable)",
+   [
+    "The results need validation by other scientists.",
+    "The software checks the data before final validation."
+   ]
+  ],
+  [
+   "noun",
+   "a feeling that other people accept you and take your ideas and feelings seriously",
+   "typical: seek validation, need validation, emotional validation, social validation, receive validation NOT for: validation for praise or flattery (use praise) | uncountable",
+   [
+    "Teenagers often look for validation from their friends.",
+    "He wanted validation for his decision."
+   ]
+  ]
+ ],
+ "validity": [
+  [
+   "noun",
+   "the quality of being based on good reasons or facts, so that people can accept it",
+   "typical: question the validity of, the validity of the claim, the validity of the test, scientific validity, doubt its validity NOT for: validity for the truth of a statement alone (use truth) | uncountable",
+   [
+    "I would question the validity of that statement.",
+    "The court tested the validity of the evidence."
+   ]
+  ]
+ ],
+ "valley": [
+  [
+   "noun",
+   "a long depression in the surface of the land that usually contains a river"
+  ]
+ ],
+ "valuable": [
+  [
+   "noun",
+   "something of value"
+  ],
+  [
+   "adjective",
+   "having great material or monetary value especially for use or exchange"
+  ],
+  [
+   "adjective",
+   "having worth or merit or value"
+  ]
+ ],
+ "valuation": [
+  [
+   "noun",
+   "a professional judgment about how much something is worth",
+   "typical: a valuation of, the market valuation, a property valuation, get a valuation, a company valuation NOT for: valuation for the price you pay in a shop (use price) | both (countable, uncountable)",
+   [
+    "The house has a valuation of two million pounds.",
+    "The company's market valuation rose sharply."
+   ]
+  ],
+  [
+   "noun",
+   "a judgment about how good, effective or useful an idea or plan is",
+   "typical: a fair valuation, a critical valuation, an honest valuation, make a valuation of, a valuation of the plan NOT for: valuation for a school mark (use grade) | both (countable, uncountable)",
+   [
+    "The team made a careful valuation of the new plan.",
+    "His valuation of the project was too optimistic."
+   ]
+  ]
+ ],
+ "value": [
+  [
+   "noun",
+   "the amount of money that something is worth",
+   "typical: the value of, market value, rise in value, lose value, a high value, the value of the house NOT for: value for the price on a label (use price) | both (countable and uncountable)",
+   [
+    "The value of the house has doubled.",
+    "The painting lost value after the war."
+   ]
+  ],
+  [
+   "noun",
+   "the quality of being worth what you pay for something",
+   "typical: good value, value for money, poor value, great value, a good value, excellent value NOT for: value for a small cost (use cheap) | both (countable and uncountable)",
+   [
+    "The lunch menu is very good value.",
+    "The hotel offers great value for money."
+   ]
+  ],
+  [
+   "noun",
+   "the importance or usefulness of something",
+   "typical: the value of, of great value, of little value, practical value, nutritional value, sentimental value NOT for: value for the cost of something (use price) | uncountable",
+   [
+    "The teacher spoke about the value of reading.",
+    "The ring has great sentimental value."
+   ]
+  ],
+  [
+   "noun",
+   "values: the beliefs that people have about what is right and important",
+   "typical: family values, moral values, traditional values, shared values, core values, social values NOT for: values for numbers in an equation (use figures) | countable (plural)",
+   [
+    "She teaches her children good values.",
+    "The school is proud of its core values."
+   ]
+  ]
+ ],
+ "valued": [
+  [
+   "verb",
+   "fix or determine the value of; assign a value to"
+  ],
+  [
+   "verb",
+   "hold dear"
+  ],
+  [
+   "adjective",
+   "(usually used in combination) having value of a specified kind"
+  ]
+ ],
+ "values": [
+  [
+   "noun",
+   "beliefs of a person or social group in which they have an emotional investment (either for or against something)"
+  ],
+  [
+   "noun",
+   "a numerical quantity measured or assigned or computed"
+  ],
+  [
+   "noun",
+   "the quality (positive or negative) that renders something desirable or valuable"
+  ]
+ ],
+ "valve": [
+  [
+   "noun",
+   "a structure in a hollow organ (like the heart) with a flap to insure one-way flow of fluid through it"
+  ],
+  [
+   "noun",
+   "device in a brass wind instrument for varying the length of the air column to alter the pitch of a tone"
+  ],
+  [
+   "noun",
+   "control consisting of a mechanical device for controlling the flow of a fluid"
+  ]
+ ],
+ "vampire": [
+  [
+   "noun",
+   "(folklore) a corpse that rises at night to drink the blood of the living"
+  ]
+ ],
+ "van": [
+  [
+   "noun",
+   "any creative group active in the innovation and application of new concepts and techniques in a given field (especially in the arts)"
+  ],
+  [
+   "noun",
+   "the leading units moving at the head of an army"
+  ],
+  [
+   "noun",
+   "(Great Britain) a closed railroad car that carries baggage or freight"
+  ]
+ ],
+ "vancouver": [
+  [
+   "noun",
+   "English navigator remembered for his exploration of the Pacific coast of North America (1757-1798)"
+  ],
+  [
+   "noun",
+   "a town in southwestern Washington on the Columbia River across from Portland, Oregon"
+  ],
+  [
+   "noun",
+   "a port city in southwestern British Columbia on an arm of the Pacific Ocean opposite Vancouver Island; Canada's chief Pacific port and third largest city"
+  ]
+ ],
+ "vanilla": [
+  [
+   "noun",
+   "a substance made from the beans of a tropical plant that gives a sweet flavour to ice cream, cakes and drinks",
+   "typical: vanilla ice cream, vanilla essence, a vanilla pod, vanilla flavour, vanilla sauce NOT for: vanilla for the sweet taste of sugar (use sugar or sweetness) | uncountable",
+   [
+    "Add a teaspoon of vanilla to the cake mixture.",
+    "I prefer vanilla ice cream to chocolate."
+   ]
+  ]
+ ],
+ "vanity": [
+  [
+   "noun",
+   "too much pride in yourself, so that you think about your appearance or your qualities all the time",
+   "typical: pure vanity, out of vanity, hurt vanity, wounded vanity, driven by vanity NOT for: vanity for a proper pride in your work (use pride) | uncountable",
+   [
+    "Her vanity kept her from wearing glasses.",
+    "He bought the expensive car out of pure vanity."
+   ]
+  ],
+  [
+   "noun",
+   "in American English, a small table with a mirror that is used for putting on make-up, or a bathroom cabinet with a sink",
+   "typical: a bathroom vanity, a vanity table, a vanity mirror, a vanity with a sink, a vanity unit NOT for: vanity for a kitchen cupboard (use cupboard) | countable (American English)",
+   [
+    "She sat at the vanity and brushed her hair.",
+    "We installed a new vanity in the bathroom."
+   ]
+  ]
+ ],
+ "vapor": [
+  [
+   "noun",
+   "a mass of very small drops of a liquid that float in the air, for example because the liquid has been heated",
+   "typical: water vapor, a vapor trail, vapor in the air, fuel vapor, toxic vapor NOT for: vapor for thick smoke (use smoke) | both (countable, uncountable)",
+   [
+    "Water vapor rose from the hot pan.",
+    "The cold window was covered with vapor."
+   ]
+  ]
+ ],
+ "variability": [
+  [
+   "noun",
+   "the fact that something often changes or is different in different situations",
+   "typical: variability in, high variability, seasonal variability, the variability of the weather, wide variability NOT for: variability for one single change (use change) | uncountable",
+   [
+    "There is great variability in the weather here.",
+    "The study found a high variability in test results."
+   ]
+  ]
+ ],
+ "variable": [
+  [
+   "noun",
+   "something that can be different in different situations, so that you cannot be sure what will happen",
+   "typical: too many variables, an unknown variable, a key variable, control a variable, a variable in the experiment NOT for: variable for something that never changes (use constant) | countable",
+   [
+    "There are too many variables to predict who will win the game.",
+    "The scientist controlled each variable in the experiment."
+   ]
+  ],
+  [
+   "noun",
+   "in mathematics and computing, a symbol or a name that can stand for different values",
+   "typical: a variable x, declare a variable, a global variable, assign a value to a variable, a random variable NOT for: variable for a fixed number (use constant) | countable",
+   [
+    "In this equation, x is the variable.",
+    "The program stores the user's name in a variable."
+   ]
+  ],
+  [
+   "adjective",
+   "liable to or capable of change"
+  ]
+ ],
+ "variables": [
+  [
+   "noun",
+   "something that is likely to vary; something that is subject to variation"
+  ],
+  [
+   "noun",
+   "a quantity that can assume any of a set of values"
+  ],
+  [
+   "noun",
+   "a star that varies noticeably in brightness"
+  ]
+ ],
+ "variance": [
+  [
+   "noun",
+   "the amount by which two or more things are different or by which they change (formal)",
+   "typical: a variance of, price variance, a small variance, a budget variance, a variance in NOT for: variance for any small difference in taste (use difference) | both (countable, uncountable)",
+   [
+    "There was a price variance of five percent between the shops.",
+    "The report explained the variance in costs."
+   ]
+  ],
+  [
+   "noun",
+   "official permission to do something that is different from what is normally allowed (American English, law)",
+   "typical: request a variance, get a variance, a zoning variance, apply for a variance, grant a variance NOT for: variance for a general permit (use permit) | countable",
+   [
+    "The church asked for a variance to expand its parking lot.",
+    "The city granted a variance for the new building."
+   ]
+  ]
+ ],
+ "variation": [
+  [
+   "noun",
+   "a difference between similar things, or a change from the usual amount or form of something",
+   "typical: variation in, variation between, seasonal variation, wide variation, regional variation NOT for: variation for a complete change into something else (use change) | both (countable, uncountable)",
+   [
+    "There is a big variation in prices between the shops.",
+    "The temperature shows little seasonal variation."
+   ]
+  ],
+  [
+   "noun",
+   "something that is done in a way that is a little different from the usual way",
+   "typical: a variation on, a variation of, a simple variation, a new variation, a variation of the recipe NOT for: variation for an exact copy of something (use copy) | countable",
+   [
+    "This dish is a variation on a traditional recipe.",
+    "The game has several variations."
+   ]
+  ],
+  [
+   "noun",
+   "one of a set of short pieces of music, each of them based on the same simple tune",
+   "typical: variations on a theme, the Goldberg Variations, a set of variations, piano variations, a theme and variations NOT for: variation for a whole new song (use song) | countable",
+   [
+    "The composer wrote twelve variations on a folk tune.",
+    "She played Bach's variations on the piano."
+   ]
+  ]
+ ],
+ "variations": [
+  [
+   "noun",
+   "an instance of change; the rate or magnitude of change"
+  ],
+  [
+   "noun",
+   "an activity that varies from a norm or standard"
+  ],
+  [
+   "noun",
+   "a repetition of a musical theme in which it is modified or embellished"
+  ]
+ ],
+ "varied": [
+  [
+   "verb",
+   "become different in some particular way, without permanently losing one's or its former characteristics or essence"
+  ],
+  [
+   "verb",
+   "be at variance with; be out of line with"
+  ],
+  [
+   "adjective",
+   "characterized by variety"
+  ]
+ ],
+ "varies": [
+  [
+   "verb",
+   "become different in some particular way, without permanently losing one's or its former characteristics or essence"
+  ],
+  [
+   "verb",
+   "be at variance with; be out of line with"
+  ],
+  [
+   "verb",
+   "be subject to change in accordance with a variable"
+  ]
+ ],
+ "varieties": [
+  [
+   "noun",
+   "a collection containing a variety of sorts of things"
+  ],
+  [
+   "noun",
+   "noticeable heterogeneity"
+  ],
+  [
+   "noun",
+   "(biology) a taxonomic category consisting of members of a species that differ from others of the same species in minor but heritable characteristics"
+  ]
+ ],
+ "variety": [
+  [
+   "noun",
+   "a number of different things of the same general type",
+   "typical: a variety of, a wide variety, a great variety, in a variety of ways, a variety of colours NOT for: variety for a large number of the same thing (use many or a lot) | countable (singular, a variety of)",
+   [
+    "The shop sells a variety of cheeses.",
+    "Students can choose from a wide variety of courses."
+   ]
+  ],
+  [
+   "noun",
+   "the quality of being different and not the same all the time, which makes something interesting",
+   "typical: add variety, a lack of variety, give variety, for variety, variety in your diet NOT for: variety for a boring routine (use routine) | uncountable",
+   [
+    "Try a new recipe for a bit of variety.",
+    "Her job offers plenty of variety."
+   ]
+  ],
+  [
+   "noun",
+   "a type of thing, such as a plant or an animal, that is different from others in the same group",
+   "typical: a variety of, a new variety, a rare variety, a variety of apple, varieties of rice NOT for: variety for a completely different species (use species) | countable",
+   [
+    "This variety of apple has red skin.",
+    "Farmers grow several varieties of wheat."
+   ]
+  ]
+ ],
+ "various": [
+  [
+   "adjective",
+   "of many different kinds purposefully arranged but lacking any uniformity"
+  ],
+  [
+   "adjective",
+   "considered individually"
+  ],
+  [
+   "adjective",
+   "distinctly dissimilar or unlike"
+  ]
+ ],
+ "varsity": [
+  [
+   "noun",
+   "in American English, the main team that represents a school or a university in a sport",
+   "typical: the varsity team, a varsity athlete, make varsity, play varsity football, the varsity squad NOT for: varsity for a team of beginners (use junior team) | countable (American English)",
+   [
+    "She made the varsity basketball team in her first year.",
+    "The varsity plays its first game on Friday."
+   ]
+  ],
+  [
+   "noun",
+   "in British English, an old-fashioned word for a university, especially Oxford or Cambridge",
+   "typical: at varsity, a varsity man, a varsity town, a varsity sport, a varsity tradition NOT for: varsity for a school for young children (use school) | countable (British English, old-fashioned)",
+   [
+    "He studied at varsity before he became a lawyer.",
+    "Rowing is an old varsity tradition in England."
+   ]
+  ]
+ ],
+ "vary": [
+  [
+   "verb",
+   "if several things of the same type vary, they are all different from each other",
+   "typical: vary from sth to sth, vary in size, vary greatly, widely, vary according to NOT for: changing depending on a situation",
+   [
+    "Test scores vary from school to school.",
+    "The plants vary in size and colour."
+   ]
+  ],
+  [
+   "verb",
+   "if something varies, it changes depending on the situation",
+   "typical: vary according to, depending on, vary with the weather, it varies, vary slightly NOT for: being different from other things",
+   [
+    "His mood varies according to the weather.",
+    "'What do you wear?' 'It varies.'"
+   ]
+  ],
+  [
+   "verb",
+   "to change something to make it different",
+   "typical: vary your diet, the routine, the menu, vary sth by NOT for: being different from other things",
+   [
+    "You should vary your diet more.",
+    "The teacher varies the lessons to keep students interested."
+   ]
+  ]
+ ],
+ "varying": [
+  [
+   "verb",
+   "become different in some particular way, without permanently losing one's or its former characteristics or essence"
+  ],
+  [
+   "verb",
+   "be at variance with; be out of line with"
+  ],
+  [
+   "adjective",
+   "marked by diversity or difference"
+  ]
+ ],
+ "vase": [
+  [
+   "noun",
+   "a container used for putting flowers in or for decoration",
+   "typical: a flower vase, a glass vase, a vase of flowers, a china vase, fill a vase NOT for: vase for a pot that grows plants (use flowerpot) | countable",
+   [
+    "She put the roses in a glass vase.",
+    "The vase fell and broke on the floor."
+   ]
+  ]
+ ],
+ "vast": [
+  [
+   "adjective",
+   "unusually great in size or amount or degree or especially extent or scope; ; ; ; ; ; ; ; ; - W.R.Inge"
+  ]
+ ],
+ "vat": [
+  [
+   "noun",
+   "a tax added to the price of goods and services in Britain and the EU (short for value-added tax, usually written VAT)",
+   "typical: pay VAT, VAT included, add VAT, the VAT rate, prices exclude VAT NOT for: VAT for a tax on a person's income (use income tax) | uncountable",
+   [
+    "All prices on the list include VAT.",
+    "The government raised the rate of VAT."
+   ]
+  ],
+  [
+   "noun",
+   "a very large container for storing liquids",
+   "typical: a vat of wine, a large vat, a vat of oil, a brewing vat, a dye vat NOT for: vat for a small cup or jar (use cup or jar) | countable",
+   [
+    "The beer was stored in a huge vat.",
+    "He fell into a vat of paint."
+   ]
+  ]
+ ],
+ "vault": [
+  [
+   "noun",
+   "a room with thick walls and a strong door in which money, jewels or other valuable things are kept",
+   "typical: a bank vault, a safe vault, a vault door, locked in a vault, break into a vault NOT for: vault for a small box or a locker (use safe or locker) | countable",
+   [
+    "The robbers broke into the bank vault.",
+    "The jewels are kept in a secure vault."
+   ]
+  ],
+  [
+   "noun",
+   "a roof or ceiling made of several arches that are joined together, especially in a church",
+   "typical: a stone vault, a vaulted ceiling, the vault of the church, a high vault, an arched vault NOT for: vault for a flat ceiling (use ceiling) | countable",
+   [
+    "The vault of the old church is held up by stone columns.",
+    "Light fell through the high vault of the hall."
+   ]
+  ],
+  [
+   "noun",
+   "a room under a church or in a cemetery where members of the same family are buried",
+   "typical: a family vault, a burial vault, a church vault, a vault under the church, a stone vault NOT for: vault for a grave in the ground (use grave) | countable",
+   [
+    "The family vault is under the church floor.",
+    "He was buried in the vault beside his parents."
+   ]
+  ],
+  [
+   "noun",
+   "a jump over something, especially in sport, using your hands or a pole",
+   "typical: a pole vault, a vault over, a vault horse, a perfect vault, a high vault NOT for: vault for a long jump into sand (use long jump) | countable",
+   [
+    "The gymnast made a perfect vault.",
+    "Her vault over the fence surprised everyone."
+   ]
+  ]
+ ],
+ "vector": [
+  [
+   "noun",
+   "a quantity, such as force or speed, that has a direction as well as a size (technical)",
+   "typical: a force vector, a velocity vector, a unit vector, a vector in physics, a vector in mathematics NOT for: vector for a number that has size only (use scalar) | countable (technical)",
+   [
+    "Velocity is a vector because it has a direction.",
+    "The students drew a vector to show the direction of the force."
+   ]
+  ],
+  [
+   "noun",
+   "an insect or animal that carries a disease from one person or animal to another",
+   "typical: a disease vector, mosquitoes as vectors, a vector of malaria, a vector for infection, act as a vector NOT for: vector for the disease itself (use disease) | countable (technical)",
+   [
+    "Mosquitoes are vectors of malaria.",
+    "Ticks can be a vector for Lyme disease."
+   ]
+  ]
+ ],
+ "vegan": [
+  [
+   "noun",
+   "a strict vegetarian; someone who eats no animal or dairy products at all"
+  ]
+ ],
+ "vegas": [
+  [
+   "noun",
+   "prolific Spanish playwright (1562-1635)"
+  ],
+  [
+   "noun",
+   "the brightest star in the constellation Lyra"
+  ]
+ ],
+ "vegetable": [
+  [
+   "noun",
+   "a plant or part of a plant that you eat, such as a carrot, cabbage or potato",
+   "typical: fresh vegetables, grow vegetables, green vegetables, vegetable soup, a vegetable garden NOT for: vegetable for sweet fruits such as apples and oranges (use fruit) | countable",
+   [
+    "We grow our own vegetables in the back garden.",
+    "Children should eat more fresh vegetables."
+   ]
+  ]
+ ],
+ "vegetables": [
+  [
+   "noun",
+   "edible seeds or roots or stems or leaves or bulbs or tubers or nonsweet fruits of any of numerous herbaceous plant"
+  ],
+  [
+   "noun",
+   "any of various herbaceous plants cultivated for an edible part such as the fruit or the root of the beet or the leaf of spinach or the seeds of bean plants or the flower buds of broccoli or cauliflower"
+  ]
+ ],
+ "vegetation": [
+  [
+   "noun",
+   "plants in general, especially all the plants that grow in a particular place",
+   "typical: thick vegetation, dense vegetation, lush vegetation, natural vegetation, desert vegetation NOT for: vegetation for the vegetables you eat (use vegetables) | uncountable",
+   [
+    "They walked through the thick vegetation by the river.",
+    "The island has an abundance of green vegetation."
+   ]
+  ]
+ ],
+ "vehicle": [
+  [
+   "noun",
+   "a machine with an engine that is used to carry people or goods from one place to another, such as a car, a bus or a truck",
+   "typical: a motor vehicle, park a vehicle, a stolen vehicle, an electric vehicle, vehicle tax NOT for: vehicle for a bicycle or a boat | countable",
+   [
+    "The police found the stolen vehicle in a car park.",
+    "Electric vehicles are becoming more popular in Europe."
+   ]
+  ],
+  [
+   "noun",
+   "something that you use to express or spread your ideas, opinions or messages",
+   "typical: a vehicle for, a vehicle of expression, an important vehicle, use as a vehicle, a political vehicle NOT for: vehicle for a machine that moves (see sense 1) | countable (usually singular)",
+   [
+    "The magazine was used as a vehicle for his political ideas.",
+    "Music can be a powerful vehicle for change."
+   ]
+  ]
+ ],
+ "vehicles": [
+  [
+   "noun",
+   "a conveyance that transports people or objects"
+  ],
+  [
+   "noun",
+   "a medium for the expression or achievement of something"
+  ],
+  [
+   "noun",
+   "any substance that facilitates the use of a drug or pigment or other material that is mixed with it"
+  ]
+ ],
+ "veil": [
+  [
+   "noun",
+   "a thin piece of material that women wear over the face or head, for example at a wedding or for religious reasons",
+   "typical: a bridal veil, a wedding veil, wear a veil, lift her veil, a black veil NOT for: veil for a thick scarf that covers the hair (use scarf or headscarf) | countable",
+   [
+    "The bride lifted her veil and smiled.",
+    "She wore a thin black veil at the funeral."
+   ]
+  ],
+  [
+   "noun",
+   "a thin layer or something that hides or covers something so that you cannot see it clearly",
+   "typical: a veil of secrecy, a veil of mist, a veil of silence, a veil of clouds, a veil of smoke NOT for: veil for a thick wall that blocks everything (use wall or barrier) | countable (usually singular)",
+   [
+    "The moon was hidden behind a veil of clouds.",
+    "The company worked behind a veil of secrecy."
+   ]
+  ]
+ ],
+ "velocity": [
+  [
+   "noun",
+   "the speed of something that is moving in a particular direction (technical)",
+   "typical: the velocity of light, high velocity, wind velocity, escape velocity, terminal velocity NOT for: velocity for the distance that something has travelled (use distance) | both (countable, uncountable; technical)",
+   [
+    "The velocity of the car was measured by a radar.",
+    "Scientists measured the wind velocity during the storm."
+   ]
+  ],
+  [
+   "noun",
+   "a very high speed",
+   "typical: at great velocity, with great velocity, a ball at high velocity, a bullet's velocity, gain velocity NOT for: velocity for a slow movement (use slowness) | uncountable",
+   [
+    "The ball flew past him at great velocity.",
+    "The wind hit the house with great velocity."
+   ]
+  ]
+ ],
+ "vendetta": [
+  [
+   "noun",
+   "a situation in which a person or group tries for a long time to harm another person or group",
+   "typical: a vendetta against, a personal vendetta, a political vendetta, pursue a vendetta, the victim of a vendetta NOT for: vendetta for a short argument (use argument) | countable",
+   [
+    "He said the newspaper had a personal vendetta against him.",
+    "She felt she was the victim of a political vendetta."
+   ]
+  ],
+  [
+   "noun",
+   "a long violent argument between two groups or people, often about something that happened in the past (also feud)",
+   "typical: a bitter vendetta, a family vendetta, a vendetta between, an old vendetta, a gang vendetta NOT for: vendetta for a sports rivalry that is friendly (use rivalry) | both (countable, uncountable)",
+   [
+    "The two families were locked in a bitter vendetta.",
+    "The killing was the result of an old vendetta."
+   ]
+  ]
+ ],
+ "vendor": [
+  [
+   "noun",
+   "a person who sells things, especially on the street",
+   "typical: a street vendor, a newspaper vendor, a hot dog vendor, an ice cream vendor, a food vendor NOT for: vendor for a shop owner with a permanent shop (use shopkeeper) | countable",
+   [
+    "He bought a newspaper from a street vendor.",
+    "Vendors sold flags and drinks in the crowd."
+   ]
+  ],
+  [
+   "noun",
+   "a person or a company that sells something, especially in business or law",
+   "typical: a software vendor, a vendor of computers, choose a vendor, the vendor of the house, a leading vendor NOT for: vendor for the person who buys something (use buyer) | countable (formal)",
+   [
+    "The company chose a new software vendor.",
+    "The vendor agreed to lower the price of the house."
+   ]
+  ]
+ ],
+ "venezuela": [
+  [
+   "noun",
+   "a republic in northern South America on the Caribbean; achieved independence from Spain in 1811; rich in oil"
+  ]
+ ],
+ "vengeance": [
+  [
+   "noun",
+   "a violent or harmful action that someone does to punish another person who has hurt them or their family",
+   "typical: seek vengeance, a desire for vengeance, take vengeance, a vow of vengeance, an act of vengeance NOT for: vengeance for a fair punishment given by a court (use justice or punishment) | uncountable",
+   [
+    "He swore vengeance on the men who destroyed his home.",
+    "Her desire for vengeance led her to a terrible act."
+   ]
+  ]
+ ],
+ "venice": [
+  [
+   "noun",
+   "the provincial capital of Veneto; built on 118 islands within a lagoon in the Gulf of Venice; has canals instead of streets; one of Italy's major ports and a famous tourist attraction"
+  ]
+ ],
+ "ventilation": [
+  [
+   "noun",
+   "a system or process by which fresh air moves into and through a room, building or other space",
+   "typical: a ventilation system, poor ventilation, good ventilation, natural ventilation, a ventilation shaft NOT for: ventilation for the heating of a room (use heating) | uncountable",
+   [
+    "The room has very poor ventilation.",
+    "A ventilation system keeps the air in the tunnel fresh."
+   ]
+  ]
+ ],
+ "venture": [
+  [
+   "noun",
+   "a new business activity or project that involves taking risks, often with money",
+   "typical: a joint venture, a business venture, a new venture, a risky venture, launch a venture NOT for: venture for a normal job in a safe company (use job or career) | countable",
+   [
+    "The two companies started a joint venture to build engines.",
+    "His first business venture failed after a year."
+   ]
+  ],
+  [
+   "verb",
+   "proceed somewhere despite the risk of possible dangers"
+  ],
+  [
+   "verb",
+   "put forward, of a guess, in spite of possible refutation"
+  ]
+ ],
+ "venue": [
+  [
+   "noun",
+   "the scene of any event or action (especially the place of a meeting)"
+  ],
+  [
+   "noun",
+   "in law: the jurisdiction where a trial will be held"
+  ]
+ ],
+ "verb": [
+  [
+   "noun",
+   "a word or group of words that describes an action, an experience or a state, such as 'come', 'see' or 'put on'",
+   "typical: a regular verb, an irregular verb, a phrasal verb, a modal verb, the main verb NOT for: verb for a word that names a thing (use noun) | countable",
+   [
+    "'Run' is a verb, but 'runner' is a noun.",
+    "Many English verbs change their form in the past tense."
+   ]
+  ]
+ ],
+ "verdict": [
+  [
+   "noun",
+   "an official decision made in a court of law, especially about whether someone is guilty of a crime",
+   "typical: a guilty verdict, a not guilty verdict, reach a verdict, the jury's verdict, return a verdict NOT for: verdict for the punishment that a judge gives (use sentence) | countable",
+   [
+    "The jury reached a verdict after two days.",
+    "The verdict was 'not guilty'."
+   ]
+  ],
+  [
+   "noun",
+   "an official decision made by a person or a group with authority, such as an umpire or a committee",
+   "typical: the verdict of the umpire, await the verdict, the final verdict, a verdict of the committee, announce a verdict NOT for: verdict for a rule that is written in advance (use rule or law) | countable",
+   [
+    "The players waited anxiously for the umpire's verdict.",
+    "The committee will announce its verdict next week."
+   ]
+  ],
+  [
+   "noun",
+   "someone's opinion about something after thinking about it",
+   "typical: give your verdict, the final verdict, my verdict on the film, a verdict on the plan, the public's verdict NOT for: verdict for a feeling or a guess without thinking (use impression or hunch) | countable",
+   [
+    "What's your verdict on the new restaurant?",
+    "The critics' verdict on the film was very positive."
+   ]
+  ]
+ ],
+ "verified": [
+  [
+   "verb",
+   "confirm the truth of"
+  ],
+  [
+   "verb",
+   "check or regulate (a scientific experiment) by conducting a parallel experiment or comparing with another standard"
+  ],
+  [
+   "verb",
+   "attach or append a legal verification to (a pleading or petition)"
+  ]
+ ],
+ "verisimilitude": [
+  [
+   "noun",
+   "the quality of seeming true or real",
+   "typical: the verisimilitude of a story, a sense of verisimilitude, lack verisimilitude, give verisimilitude to, artistic verisimilitude NOT for: verisimilitude for a true fact (use truth) | uncountable",
+   [
+    "The details give the novel a strong sense of verisimilitude.",
+    "Critics questioned the verisimilitude of the film's battle scenes."
+   ]
+  ]
+ ],
+ "vernacular": [
+  [
+   "noun",
+   "the form of a language that ordinary people use, especially when it is not the official or written language",
+   "typical: in the vernacular, the local vernacular, the common vernacular, write in the vernacular, a street vernacular NOT for: vernacular for a formal style of writing (use formal language) | countable (usually singular)",
+   [
+    "Galileo wrote in the vernacular to reach more readers.",
+    "He slipped into the local vernacular when he spoke to his friends."
+   ]
+  ],
+  [
+   "noun",
+   "a style of building, music or art that is made for ordinary people and suits the place",
+   "typical: the local vernacular, vernacular architecture style, the vernacular of the region, a vernacular of building, the English vernacular NOT for: vernacular for a very modern design (use modern style) | countable (usually singular)",
+   [
+    "The house is built in the local vernacular.",
+    "The museum studies the vernacular of village buildings."
+   ]
+  ]
+ ],
+ "versatility": [
+  [
+   "noun",
+   "the ability to do many different things or to be used in many different ways",
+   "typical: great versatility, the versatility of, show versatility, remarkable versatility, the versatility of the tool NOT for: versatility for being unable to decide (use indecision) | uncountable",
+   [
+    "I admire the versatility of this simple recipe.",
+    "The actor showed great versatility in many different roles."
+   ]
+  ]
+ ],
+ "verse": [
+  [
+   "noun",
+   "a group of lines that forms one part of a song, a poem or a religious book such as the Bible",
+   "typical: the first verse, sing a verse, a verse of a poem, read a verse, the last verse NOT for: verse for the whole song or the chorus (use song or chorus) | countable",
+   [
+    "The children sang the first verse of the song.",
+    "She read a verse from the Bible."
+   ]
+  ],
+  [
+   "noun",
+   "words that are arranged in the form of poetry",
+   "typical: in verse, comic verse, a book of verse, write verse, blank verse NOT for: verse for plain writing that has no rhythm (use prose) | uncountable",
+   [
+    "He wrote his letters to her in verse.",
+    "The book is a collection of light verse."
+   ]
+  ]
+ ],
+ "version": [
+  [
+   "noun",
+   "a form of something that is slightly different from other forms or from earlier ones",
+   "typical: a new version, a final version, the original version, a version of, the English version, a film version NOT for: version for an exact copy (use copy) | countable",
+   [
+    "The new version of the app is faster.",
+    "I prefer the book to the film version."
+   ]
+  ],
+  [
+   "noun",
+   "someone's description of an event, especially when it is different from other people's",
+   "typical: his version of events, her version of the story, the official version, give your version, tell your version, a different version NOT for: version for the plain true facts (use fact) | countable",
+   [
+    "His version of the accident was different from hers.",
+    "The police asked her for her version of events."
+   ]
+  ]
+ ],
+ "versions": [
+  [
+   "noun",
+   "an interpretation of a matter from a particular viewpoint"
+  ],
+  [
+   "noun",
+   "something a little different from others of the same type"
+  ],
+  [
+   "noun",
+   "a written work (as a novel) that has been recast in a new form"
+  ]
+ ],
+ "vertical": [
+  [
+   "noun",
+   "something that is oriented vertically"
+  ],
+  [
+   "noun",
+   "a vertical structural member as a post or stake"
+  ],
+  [
+   "adjective",
+   "at right angles to the plane of the horizon or a base line"
+  ]
+ ],
+ "very": [
+  [
+   "adverb",
+   "used as intensifiers; `real' is sometimes used informally for `really'; `rattling' is informal"
+  ],
+  [
+   "adjective",
+   "precisely as stated"
+  ],
+  [
+   "adjective",
+   "being the exact same one; not any other:"
+  ]
+ ],
+ "vessel": [
+  [
+   "noun",
+   "a ship or large boat (formal)",
+   "typical: a fishing vessel, a naval vessel, a sailing vessel, a cargo vessel, a vessel at sea, an empty vessel NOT for: vessel for a small rowing boat (use boat) | countable (formal)",
+   [
+    "A fishing vessel was lost in the storm.",
+    "The vessel entered the port at dawn."
+   ]
+  ],
+  [
+   "noun",
+   "a tube in the body that carries blood",
+   "typical: a blood vessel, a burst vessel, a vessel in the brain, narrow vessels, damage a vessel NOT for: vessel for a tube in a machine (use pipe) | countable (technical)",
+   [
+    "A burst blood vessel caused the bruise.",
+    "Exercise keeps your blood vessels healthy."
+   ]
+  ]
+ ],
+ "vessels": [
+  [
+   "noun",
+   "a tube in which a body fluid circulates"
+  ],
+  [
+   "noun",
+   "a craft designed for water transportation"
+  ],
+  [
+   "noun",
+   "an object used as a container (especially for liquids)"
+  ]
+ ],
+ "vest": [
+  [
+   "noun",
+   "a piece of clothing without sleeves that you wear over your clothes, often for protection or for a job",
+   "typical: a bulletproof vest, a life vest, a safety vest, a reflective vest, wear a vest NOT for: vest for a long coat with sleeves (use coat or jacket) | countable",
+   [
+    "The police officers wore bulletproof vests.",
+    "Workers on the road must wear a bright safety vest."
+   ]
+  ],
+  [
+   "noun",
+   "in British English, a piece of underwear without sleeves that you wear on the top half of your body",
+   "typical: a cotton vest, a thermal vest, a vest and pants, wear a vest, a baby's vest NOT for: vest for a shirt with sleeves (use T-shirt or shirt) | countable (British English)",
+   [
+    "He wore a cotton vest under his shirt.",
+    "She bought a packet of vests for the baby."
+   ]
+  ],
+  [
+   "noun",
+   "in American English, a piece of clothing without sleeves and with buttons down the front that is worn as part of a suit",
+   "typical: a suit vest, a wool vest, a three-piece suit with a vest, button a vest, a vest and tie NOT for: vest for underwear (use undershirt in American English) | countable (American English)",
+   [
+    "He wore a grey suit with a matching vest.",
+    "The waiter wore a black vest and a white shirt."
+   ]
+  ]
+ ],
+ "vet": [
+  [
+   "noun",
+   "a doctor who treats sick or injured animals",
+   "typical: take the dog to the vet, call the vet, a vet's surgery, see the vet, a vet bill NOT for: vet for a doctor who treats people (use doctor) | countable",
+   [
+    "We took our cat to the vet because it was not eating.",
+    "The vet gave the dog an injection."
+   ]
+  ],
+  [
+   "noun",
+   "a person who used to serve in the army, navy or air force (informal, American English)",
+   "typical: a Vietnam vet, a war vet, a disabled vet, a vet from the war, a combat vet NOT for: vet for a soldier who is serving now (use soldier) | countable (informal, American English)",
+   [
+    "The old vet told us stories about the war.",
+    "The city has a parade for vets every year."
+   ]
+  ]
+ ],
+ "veteran": [
+  [
+   "noun",
+   "a person who has been a soldier, sailor or other member of the armed forces in a war",
+   "typical: a war veteran, a Vietnam veteran, a veteran of the war, a veteran's pension, veterans' day NOT for: veteran for a soldier who is serving now (use soldier or serving member) | countable",
+   [
+    "My grandfather is a veteran of the Second World War.",
+    "Veterans marched through the town on the anniversary."
+   ]
+  ],
+  [
+   "noun",
+   "a person who has a lot of experience in a particular activity",
+   "typical: a veteran of many campaigns, a veteran journalist, a veteran politician, a veteran actor, a veteran of the industry NOT for: veteran for a person who is only beginning an activity (use beginner) | countable",
+   [
+    "The team's goalkeeper is a veteran with fifteen years of experience.",
+    "She is a veteran of countless election campaigns."
+   ]
+  ],
+  [
+   "adjective",
+   "rendered competent through trial and experience"
+  ]
+ ],
+ "veterans": [
+  [
+   "noun",
+   "a serviceman who has seen considerable active service"
+  ],
+  [
+   "noun",
+   "a person who has served in the armed forces"
+  ],
+  [
+   "noun",
+   "an experienced person who has been through many battles; someone who has given long service"
+  ]
+ ],
+ "vi": [
+  [
+   "noun",
+   "the cardinal number that is the sum of five and one"
+  ],
+  [
+   "noun",
+   "more than 130 southeastern Virgin Islands; a dependent territory of the United States"
+  ],
+  [
+   "adjective",
+   "denoting a quantity consisting of six items or units"
+  ]
+ ],
+ "viability": [
+  [
+   "noun",
+   "the ability of a plan, business or idea to work well and succeed",
+   "typical: economic viability, financial viability, the viability of the plan, doubt the viability, test the viability NOT for: viability for a plain wish to live (use survival) | uncountable",
+   [
+    "The bank doubted the viability of the new business.",
+    "They tested the viability of the plan before spending any money."
+   ]
+  ]
+ ],
+ "viable": [
+  [
+   "adjective",
+   "capable of being done with means at hand and circumstances as they are"
+  ],
+  [
+   "adjective",
+   "capable of life or normal growth and development"
+  ]
+ ],
+ "vibe": [
+  [
+   "noun",
+   "a distinctive emotional aura experienced instinctively"
+  ]
+ ],
+ "vibration": [
+  [
+   "noun",
+   "a continuous, slight shaking movement",
+   "typical: the vibrations of, feel a vibration, a vibration from, reduce vibration, a slight vibration NOT for: vibration for a single hard shake (use jolt) | both (countable, uncountable)",
+   [
+    "We felt the vibrations from the earthquake.",
+    "The machine must be kept free from vibration."
+   ]
+  ]
+ ],
+ "vice": [
+  [
+   "noun",
+   "a bad habit that is not very serious",
+   "typical: a small vice, my only vice, a harmless vice, a vice of his, an expensive vice NOT for: vice for a very serious crime (use crime) | countable",
+   [
+    "Chocolate is my only vice.",
+    "His one vice is staying up late."
+   ]
+  ],
+  [
+   "noun",
+   "a bad or immoral quality in a person, or bad behaviour in general",
+   "typical: vice and virtue, a vice such as greed, a moral vice, punish vice, a human vice NOT for: vice for a good quality (use virtue) | both (countable and uncountable)",
+   [
+    "Greed is a common vice.",
+    "The preacher spoke against vice."
+   ]
+  ],
+  [
+   "noun",
+   "illegal activities connected with sex, drugs or gambling",
+   "typical: the vice squad, a vice officer, vice crime, vice in the city, a vice raid NOT for: vice for ordinary theft (use theft) | uncountable",
+   [
+    "A vice squad officer arrested the man.",
+    "The area is known for vice."
+   ]
+  ],
+  [
+   "noun",
+   "a tool with two metal parts that holds something firmly while you work on it (American English: vise)",
+   "typical: a bench vice, hold in a vice, a metal vice, clamp in a vice, tighten a vice, a vice grip NOT for: vice for a tool that cuts wood (use saw) | countable",
+   [
+    "He held the wood in a vice while he cut it.",
+    "The vice was fixed to the workbench."
+   ]
+  ]
+ ],
+ "vicinity": [
+  [
+   "noun",
+   "the area near a particular place",
+   "typical: in the vicinity of, in the immediate vicinity, in the vicinity of the station, nearby in the vicinity, somewhere in the vicinity NOT for: vicinity for a long distance away (use far away) | countable (usually singular, formal)",
+   [
+    "The stolen car was found in the vicinity of the station.",
+    "There are several good restaurants in the vicinity."
+   ]
+  ]
+ ],
+ "victim": [
+  [
+   "noun",
+   "a person who has been attacked, robbed or killed",
+   "typical: a murder victim, a crime victim, victims of crime, the victim of an attack, an accident victim NOT for: victim for a person who is guilty of the crime (use criminal) | countable",
+   [
+    "The police spoke to the victim of the robbery.",
+    "The victim was taken to the hospital."
+   ]
+  ],
+  [
+   "noun",
+   "a person who suffers because of something bad that happens, such as an illness, a disaster or an unfair rule",
+   "typical: a victim of, flood victims, famine victims, earthquake victims, victims of discrimination NOT for: victim for a person who chooses to take a risk (use volunteer) | countable",
+   [
+    "Many victims of the storm lost their homes.",
+    "She was a victim of unfair treatment at work."
+   ]
+  ]
+ ],
+ "victims": [
+  [
+   "noun",
+   "an unfortunate person who suffers from some adverse circumstance"
+  ],
+  [
+   "noun",
+   "a person who is tricked or swindled"
+  ]
+ ],
+ "victor": [
+  [
+   "noun",
+   "a combatant who is able to defeat rivals"
+  ],
+  [
+   "noun",
+   "the contestant who wins the contest"
+  ]
+ ],
+ "victoria": [
+  [
+   "noun",
+   "queen of Great Britain and Ireland and empress of India from 1837 to 1901; the last Hanoverian ruler of England (1819-1901)"
+  ],
+  [
+   "noun",
+   "(Roman mythology) goddess of victory; counterpart of Greek Nike"
+  ],
+  [
+   "noun",
+   "a waterfall in the Zambezi River on the border between Zimbabwe and Zambia; diminishes seasonally"
+  ]
+ ],
+ "victorian": [
+  [
+   "noun",
+   "a person who lived during the reign of Victoria"
+  ],
+  [
+   "adjective",
+   "of or relating to Queen Victoria of Great Britain or to the age in which she ruled"
+  ],
+  [
+   "adjective",
+   "exaggeratedly proper"
+  ]
+ ],
+ "victory": [
+  [
+   "noun",
+   "a win in a battle, a game, an election or an argument",
+   "typical: a victory over, win a victory, a great victory, an easy victory, celebrate a victory NOT for: victory for a draw or for a tie (use draw) | both",
+   [
+    "The team celebrated its victory over the champions.",
+    "The court's decision was a victory for local people."
+   ]
+  ]
+ ],
+ "video": [
+  [
+   "noun",
+   "a recording of moving pictures and sound, such as a film, a short clip or an event",
+   "typical: watch a video, make a video, a music video, a video clip, a video of NOT for: video for a still photograph (use photo) | countable",
+   [
+    "We watched a funny video of a dog on the internet.",
+    "She made a video of her brother's birthday party."
+   ]
+  ],
+  [
+   "noun",
+   "the process or business of recording and showing moving pictures",
+   "typical: on video, learn through video, video games, video call, video production NOT for: video for sound only (use audio) | uncountable",
+   [
+    "The course teaches students to work with video.",
+    "The film is not yet available on video."
+   ]
+  ]
+ ],
+ "videos": [
+  [
+   "noun",
+   "the visible part of a television transmission"
+  ],
+  [
+   "noun",
+   "a recording of both the visual and audible components (especially one containing a recording of a movie or television program)"
+  ],
+  [
+   "noun",
+   "(computer science) the appearance of text and graphics on a video display"
+  ]
+ ],
+ "vienna": [
+  [
+   "noun",
+   "the capital and largest city of Austria; located on the Danube in northeastern Austria; was the home of Beethoven and Brahms and Haydn and Mozart and Schubert and Strauss"
+  ]
+ ],
+ "vietnam": [
+  [
+   "noun",
+   "a communist state in Indochina on the South China Sea; achieved independence from France in 1945"
+  ],
+  [
+   "noun",
+   "a prolonged war (1954-1975) between the communist armies of North Vietnam who were supported by the Chinese and the armies of South Vietnam who were supported by the United States"
+  ]
+ ],
+ "view": [
+  [
+   "noun",
+   "what you think or believe about something",
+   "typical: my view, in my view, a view on, a strong view, express a view, different views NOT for: view for a fact that is true (use fact) | countable",
+   [
+    "What is your view on the new law?",
+    "In my view, the plan is too expensive."
+   ]
+  ],
+  [
+   "noun",
+   "what you can see from a place, especially nice scenery",
+   "typical: a view of, a sea view, a mountain view, a room with a view, a beautiful view, the view from NOT for: view for a photo of a place (use photo) | both (countable and uncountable)",
+   [
+    "The hotel room has a lovely view of the sea.",
+    "We stopped to enjoy the view from the hill."
+   ]
+  ],
+  [
+   "noun",
+   "a way of thinking about or understanding something",
+   "typical: a view of, a realistic view, a balanced view, a clear view, a traditional view, a dim view NOT for: view for a short look (use glance) | countable (usually singular)",
+   [
+    "She has a realistic view of her chances.",
+    "Mum's view of the problem was different from mine."
+   ]
+  ],
+  [
+   "verb",
+   "to think about something or someone in a particular way",
+   "typical: view sth as sth, with suspicion, caution, from a perspective, favourably NOT for: looking at something with your eyes",
+   [
+    "The law should be viewed as a way of meeting social goals.",
+    "Local people viewed newcomers with suspicion."
+   ]
+  ],
+  [
+   "verb",
+   "to look at something, especially because it is beautiful or you are interested in it (formal)",
+   "typical: view a painting, the gardens, the mountain, the exhibition, best viewed from NOT for: thinking about someone in a particular way",
+   [
+    "The mountain is best viewed from the north side.",
+    "Thousands of tourists come to view the gardens every year."
+   ]
+  ],
+  [
+   "verb",
+   "to go to see a house or property you are interested in buying or renting",
+   "typical: view a house, an apartment, a flat, a property, by appointment NOT for: watching a television programme",
+   [
+    "We viewed three flats on Saturday.",
+    "The house can be viewed by appointment."
+   ]
+  ],
+  [
+   "verb",
+   "to watch a television programme, film or similar (formal)",
+   "typical: view a film, a programme, a video, a clip, online, before its release NOT for: looking at a house",
+   [
+    "Viewers can view the film online.",
+    "Critics viewed the film before its general release."
+   ]
+  ]
+ ],
+ "viewed": [
+  [
+   "verb",
+   "deem to be"
+  ],
+  [
+   "verb",
+   "look at carefully; study mentally"
+  ],
+  [
+   "verb",
+   "see or watch"
+  ]
+ ],
+ "viewer": [
+  [
+   "noun",
+   "a person who watches television or a film",
+   "typical: television viewers, millions of viewers, attract viewers, young viewers, viewers at home NOT for: viewer for a person who listens to the radio (use listener) | countable",
+   [
+    "The new series has been popular with viewers.",
+    "Millions of viewers watched the president's speech."
+   ]
+  ],
+  [
+   "noun",
+   "a person who looks at something, for example a picture or an exhibition",
+   "typical: the viewer of a painting, a viewer of the exhibition, face the viewer, attract the viewer, the viewer's eye NOT for: viewer for a person who reads a text (use reader) | countable",
+   [
+    "In the painting, the woman has her back to the viewer.",
+    "The bright colours draw the viewer's eye."
+   ]
+  ]
+ ],
+ "viewers": [
+  [
+   "noun",
+   "the audience reached by television"
+  ],
+  [
+   "noun",
+   "a close observer; someone who looks at something (such as an exhibition of some kind)"
+  ],
+  [
+   "noun",
+   "an optical device for viewing photographic transparencies"
+  ]
+ ],
+ "viewing": [
+  [
+   "noun",
+   "the display of a motion picture"
+  ],
+  [
+   "noun",
+   "a vigil held over a corpse the night before burial"
+  ],
+  [
+   "verb",
+   "deem to be"
+  ]
+ ],
+ "viewpoint": [
+  [
+   "noun",
+   "a particular way of thinking about a subject or a problem",
+   "typical: from the viewpoint of, a different viewpoint, a political viewpoint, an economic viewpoint, see it from my viewpoint NOT for: viewpoint for a fixed rule of an organization (use policy) | countable",
+   [
+    "Try to look at the problem from the child's viewpoint.",
+    "The book shows the war from several different viewpoints."
+   ]
+  ],
+  [
+   "noun",
+   "a place from which you can see something, especially a beautiful view",
+   "typical: a mountain viewpoint, a scenic viewpoint, reach the viewpoint, a viewpoint over the valley, stop at a viewpoint NOT for: viewpoint for the view itself (use view) | countable",
+   [
+    "We stopped at a viewpoint to take photographs.",
+    "From this viewpoint you can see the whole valley."
+   ]
+  ]
+ ],
+ "views": [
+  [
+   "noun",
+   "a way of regarding situations or topics etc."
+  ],
+  [
+   "noun",
+   "the visual percept of a region"
+  ],
+  [
+   "noun",
+   "the act of looking or seeing or observing"
+  ]
+ ],
+ "vigilance": [
+  [
+   "noun",
+   "careful attention to what is happening, so that you notice any danger or illegal activity",
+   "typical: constant vigilance, increased vigilance, vigilance against, require vigilance, the need for vigilance NOT for: vigilance for keeping a secret (use discretion) | uncountable",
+   [
+    "The police asked the public for greater vigilance.",
+    "Constant vigilance is needed in a busy crowd."
+   ]
+  ]
+ ],
+ "vignette": [
+  [
+   "noun",
+   "a short description or scene in a book, film or play that shows the typical features of a person or a situation",
+   "typical: a short vignette, a vignette of village life, a series of vignettes, a charming vignette, a vignette from childhood NOT for: vignette for a whole story (use story) | countable",
+   [
+    "The film is a series of short vignettes about city life.",
+    "She wrote a charming vignette about her grandmother's kitchen."
+   ]
+  ],
+  [
+   "noun",
+   "a small picture or design at the beginning or end of a book or chapter",
+   "typical: a printed vignette, a decorative vignette, a vignette on the title page, a vignette at the end of the chapter, a small vignette NOT for: vignette for a large picture that fills a page (use illustration) | countable",
+   [
+    "A small vignette of a ship decorated the title page.",
+    "Each chapter ends with a tiny vignette of a flower."
+   ]
+  ]
+ ],
+ "villa": [
+  [
+   "noun",
+   "a house that you rent or use on holiday, usually in a warm country (British English)",
+   "typical: rent a villa, a holiday villa, a villa in Spain, a villa with a pool, a private villa, a luxury villa NOT for: villa for a hotel room (use room) | countable (BrE)",
+   [
+    "We rented a villa in Italy for two weeks.",
+    "The villa has its own swimming pool."
+   ]
+  ],
+  [
+   "noun",
+   "a big house in the country with a large garden",
+   "typical: a country villa, a grand villa, a villa with gardens, an old villa, a villa on the hill, a white villa NOT for: villa for a small cottage (use cottage) | countable",
+   [
+    "A rich family lives in the villa on the hill.",
+    "The old villa has a large garden."
+   ]
+  ],
+  [
+   "noun",
+   "a house or farm with land around it in ancient Rome",
+   "typical: a Roman villa, an ancient villa, the ruins of a villa, a villa near Rome, a villa mosaic NOT for: villa for a modern flat (use flat) | countable (historical)",
+   [
+    "We visited the ruins of a Roman villa.",
+    "The mosaic in the villa is nearly two thousand years old."
+   ]
+  ]
+ ],
+ "village": [
+  [
+   "noun",
+   "a small place with houses, shops and other buildings in the countryside, smaller than a town",
+   "typical: a small village, a fishing village, live in a village, a village shop, a village school NOT for: village for a large place with many streets and shops (use town) | countable",
+   [
+    "My grandparents live in a small village near the mountains.",
+    "The village has one shop and one church."
+   ]
+  ],
+  [
+   "noun",
+   "all the people who live in a village",
+   "typical: the whole village, the village voted, the village came out, the village was shocked, the people of the village NOT for: village for a group of people who work together (use team or group) | countable (singular, with a singular or plural verb in BrE)",
+   [
+    "The whole village came to see the parade.",
+    "The village was shocked by the news of the fire."
+   ]
+  ]
+ ],
+ "villages": [
+  [
+   "noun",
+   "a community of people smaller than a town"
+  ],
+  [
+   "noun",
+   "a settlement smaller than a town"
+  ],
+  [
+   "noun",
+   "a mainly residential district of Manhattan; `the Village' became a home for many writers and artists in the 20th century"
+  ]
+ ],
+ "vine": [
+  [
+   "noun",
+   "a plant that produces grapes",
+   "typical: grapes on a vine, a grape vine, prune the vine, vines in a vineyard, a young vine NOT for: vine for a large tree with fruit (use tree) | countable",
+   [
+    "The farmer picked grapes from the vine.",
+    "Old vines produce small but tasty grapes."
+   ]
+  ],
+  [
+   "noun",
+   "a plant with long thin stems that climb up trees, walls or other plants",
+   "typical: a climbing vine, a vine on the wall, a vine covered the house, a tropical vine, cut the vine NOT for: vine for a thick tree branch (use branch) | countable",
+   [
+    "A green vine grew up the side of the old house.",
+    "Thick vines hung from the trees in the jungle."
+   ]
+  ]
+ ],
+ "vinegar": [
+  [
+   "noun",
+   "a sour liquid made from wine or malt that is used for flavouring or preserving food",
+   "typical: wine vinegar, malt vinegar, vinegar and oil, balsamic vinegar, a bottle of vinegar NOT for: vinegar for a sweet sauce (use sauce or syrup) | uncountable",
+   [
+    "I put oil and vinegar on the salad.",
+    "He sprinkled malt vinegar on his chips."
+   ]
+  ]
+ ],
+ "vineyard": [
+  [
+   "noun",
+   "a piece of land where grapevines are grown to produce wine",
+   "typical: a vineyard in, visit a vineyard, a family vineyard, a vineyard tour, the vineyard's wine NOT for: vineyard for a place where wine is made (use winery) | countable",
+   [
+    "We visited a vineyard in the south of France.",
+    "The family owns a small vineyard on the hill."
+   ]
+  ]
+ ],
+ "vintage": [
+  [
+   "noun",
+   "wine that was made in a particular year, or the year when the grapes were picked",
+   "typical: a fine vintage, a good vintage, the 1990 vintage, a rare vintage, a vintage of wine NOT for: vintage for a cheap everyday wine (use table wine) | countable",
+   [
+    "The wine merchant recommended a fine vintage.",
+    "Nineteen ninety-five was a very good vintage for the region."
+   ]
+  ]
+ ],
+ "vinyl": [
+  [
+   "noun",
+   "a strong type of plastic that is used to make floors, bags and clothing",
+   "typical: a vinyl floor, vinyl wallpaper, a vinyl bag, vinyl flooring, a vinyl cover NOT for: vinyl for natural rubber (use rubber) | uncountable",
+   [
+    "The kitchen has a vinyl floor that is easy to clean.",
+    "She bought a red vinyl jacket."
+   ]
+  ],
+  [
+   "noun",
+   "records that you play on a record player, especially when compared with CDs",
+   "typical: on vinyl, a vinyl record, vinyl collectors, buy vinyl, a vinyl revival NOT for: vinyl for a CD or a digital music file (use CD or download) | uncountable",
+   [
+    "My dad prefers the sound of vinyl.",
+    "The band released the album on vinyl."
+   ]
+  ]
+ ],
+ "violation": [
+  [
+   "noun",
+   "an action that breaks a law, an agreement or a rule",
+   "typical: a violation of the law, human rights violations, in violation of, a traffic violation, a flagrant violation NOT for: violation for the punishment given for breaking a rule (use penalty or fine) | both (countable, uncountable)",
+   [
+    "Troops crossed the border in violation of the agreement.",
+    "He received a fine for a parking violation."
+   ]
+  ],
+  [
+   "noun",
+   "an action that harms someone or something by treating them without respect",
+   "typical: a violation of privacy, a violation of trust, a violation of rights, a serious violation, a violation of someone's space NOT for: violation for a small mistake that harms no one (use mistake) | both (countable, uncountable)",
+   [
+    "Reading her private letters was a violation of her privacy.",
+    "The photographs were a serious violation of his trust."
+   ]
+  ]
+ ],
+ "violations": [
+  [
+   "noun",
+   "a crime less serious than a felony"
+  ],
+  [
+   "noun",
+   "an act that disregards an agreement or a right"
+  ],
+  [
+   "noun",
+   "entry to another's property without right or permission"
+  ]
+ ],
+ "violence": [
+  [
+   "noun",
+   "behaviour that is intended to hurt other people physically",
+   "typical: violence against, domestic violence, an act of violence, outbreaks of violence, street violence NOT for: violence for a strong argument without physical harm (use quarrel) | uncountable",
+   [
+    "The film contains scenes of extreme violence.",
+    "Violence against women is a serious problem."
+   ]
+  ],
+  [
+   "noun",
+   "extreme force that can cause a lot of damage",
+   "typical: the violence of the storm, the violence of the explosion, great violence, with violence, the violence of the waves NOT for: violence for a mild force (use gentle force) | uncountable",
+   [
+    "The violence of the wind broke the windows.",
+    "The waves hit the rocks with great violence."
+   ]
+  ]
+ ],
+ "violent": [
+  [
+   "adjective",
+   "acting with or marked by or resulting from great force or energy or emotional intensity"
+  ],
+  [
+   "adjective",
+   "effected by force or injury rather than natural causes"
+  ],
+  [
+   "adjective",
+   "(of colors or sounds) intensely vivid or loud"
+  ]
+ ],
+ "violin": [
+  [
+   "noun",
+   "a small wooden musical instrument that you hold under your chin and play with a bow",
+   "typical: play the violin, a violin concerto, a violin teacher, a violin string, a solo violin NOT for: violin for a larger instrument that stands on the floor (use cello) | countable",
+   [
+    "She has played the violin since she was six.",
+    "He bought an old violin at a market."
+   ]
+  ]
+ ],
+ "viral": [
+  [
+   "adjective",
+   "relating to or caused by a virus"
+  ]
+ ],
+ "virgin": [
+  [
+   "noun",
+   "a person who has never had sex"
+  ],
+  [
+   "noun",
+   "(astrology) a person who is born while the sun is in Virgo"
+  ],
+  [
+   "adjective",
+   "being used or worked for the first time"
+  ]
+ ],
+ "virginia": [
+  [
+   "noun",
+   "a state in the eastern United States; one of the original 13 colonies; one of the Confederate States in the American Civil War"
+  ],
+  [
+   "noun",
+   "one of the British colonies that formed the United States"
+  ],
+  [
+   "noun",
+   "a town in northeastern Minnesota in the heart of the Mesabi Range"
+  ]
+ ],
+ "virginity": [
+  [
+   "noun",
+   "the condition of never having had sex",
+   "typical: lose your virginity, keep your virginity, her virginity, a vow of virginity, until marriage virginity NOT for: virginity for innocence in general (use innocence) | uncountable",
+   [
+    "In some cultures people value virginity before marriage.",
+    "He wrote about the time he lost his virginity."
+   ]
+  ]
+ ],
+ "virtual": [
+  [
+   "adjective",
+   "being actually such in almost every respect"
+  ],
+  [
+   "adjective",
+   "existing in essence or effect though not in actual fact"
+  ]
+ ],
+ "virtually": [
+  [
+   "adverb",
+   "in essence or effect but not in fact"
+  ],
+  [
+   "adverb",
+   "(of actions or states) slightly short of or not quite accomplished; all but"
+  ]
+ ],
+ "virtue": [
+  [
+   "noun",
+   "moral goodness of character and behaviour (formal)",
+   "typical: a life of virtue, virtue and vice, a person of virtue, the path of virtue, reward virtue NOT for: virtue for being tidy and clean (use cleanliness) | uncountable (formal)",
+   [
+    "The story teaches children the value of virtue.",
+    "In the old film, virtue is rewarded in the end."
+   ]
+  ],
+  [
+   "noun",
+   "a particular good quality in a person's character",
+   "typical: a great virtue, the virtues of honesty, patience is a virtue, a rare virtue, cardinal virtues NOT for: virtue for a bad habit (use fault or habit) | countable",
+   [
+    "Patience is a virtue when you teach children.",
+    "Honesty is her greatest virtue."
+   ]
+  ],
+  [
+   "noun",
+   "an advantage that makes something better or more useful than something else",
+   "typical: the virtue of, the great virtue of the plan, the virtues of exercise, see the virtue in, a virtue of simplicity NOT for: virtue for a disadvantage or a weakness (use disadvantage) | both (countable, uncountable)",
+   [
+    "The virtue of this method is that it is cheap.",
+    "He pointed out the virtues of living in the country."
+   ]
+  ]
+ ],
+ "virus": [
+  [
+   "noun",
+   "a very small living thing that causes infectious illnesses",
+   "typical: a flu virus, a virus infection, catch a virus, the virus spreads, a stomach virus, the Aids virus NOT for: virus for a bigger living thing that causes disease (use bacteria) | both (countable and uncountable)",
+   [
+    "The virus spread quickly through the school.",
+    "She caught a stomach virus on holiday."
+   ]
+  ],
+  [
+   "noun",
+   "a set of instructions that is secretly put on a computer to damage it or destroy information",
+   "typical: a computer virus, an email virus, a virus scan, virus protection, remove a virus, a virus attack NOT for: virus for a normal helpful program (use software) | countable",
+   [
+    "A virus destroyed all the files on the computer.",
+    "I ran a scan to check for viruses."
+   ]
+  ]
+ ],
+ "visa": [
+  [
+   "noun",
+   "an official stamp or document that allows you to enter, stay in or leave a country",
+   "typical: apply for a visa, a tourist visa, a work visa, a student visa, a visa application NOT for: visa for the passport itself (use passport) | countable",
+   [
+    "You need a visa to visit that country.",
+    "She applied for a work visa three months ago."
+   ]
+  ],
+  [
+   "verb",
+   "provide (a passport) with a visa"
+  ],
+  [
+   "verb",
+   "approve officially"
+  ]
+ ],
+ "visibility": [
+  [
+   "noun",
+   "the distance that you can see, especially when this is affected by weather such as fog or rain",
+   "typical: poor visibility, good visibility, zero visibility, reduce visibility, visibility on the road NOT for: visibility for how bright the light is (use brightness) | uncountable",
+   [
+    "Visibility on the road was down to twenty metres because of fog.",
+    "The search was stopped because of poor visibility."
+   ]
+  ],
+  [
+   "noun",
+   "the situation of being noticed by people in general",
+   "typical: increase visibility, raise visibility, public visibility, the visibility of women, greater visibility NOT for: visibility for fame or popularity alone (use fame or popularity) | uncountable",
+   [
+    "The festival increased the visibility of local artists.",
+    "The campaign aims to raise the visibility of the problem."
+   ]
+  ],
+  [
+   "noun",
+   "the fact of being easy to see",
+   "typical: high visibility clothing, visibility at night, improve visibility, a visibility vest, a visibility aid NOT for: visibility for the ability to see well (use eyesight) | uncountable",
+   [
+    "Cyclists should wear bright clothes to improve visibility.",
+    "The workers wore high-visibility jackets."
+   ]
+  ]
+ ],
+ "visible": [
+  [
+   "adjective",
+   "capable of being seen; or open to easy view"
+  ],
+  [
+   "adjective",
+   "obvious to the eye"
+  ],
+  [
+   "adjective",
+   "present and easily available"
+  ]
+ ],
+ "vision": [
+  [
+   "noun",
+   "the ability to see",
+   "typical: good vision, poor vision, blurred vision, night vision, 20-20 vision NOT for: vision for hearing or smell (use hearing or smell) | uncountable",
+   [
+    "Children with poor vision may need glasses.",
+    "Her vision became blurred after the accident."
+   ]
+  ],
+  [
+   "noun",
+   "an idea or picture of what something could or should be like in the future, or the imagination needed to plan for it",
+   "typical: a vision of, a vision for, a clear vision, a grand vision, share a vision NOT for: vision for a dream that you have while sleeping (use dream) | both (countable, uncountable)",
+   [
+    "The mayor has a clear vision for the city.",
+    "The company lacks vision and keeps making the same mistakes."
+   ]
+  ],
+  [
+   "noun",
+   "the area that you can see from where you are",
+   "typical: field of vision, line of vision, at the edge of vision, out of vision, within your vision NOT for: vision for a view from a window (use view) | uncountable",
+   [
+    "A tall man stood in my line of vision.",
+    "Something moved at the edge of her vision."
+   ]
+  ],
+  [
+   "noun",
+   "something that you seem to see as part of a strong religious experience",
+   "typical: have a vision, in a vision, a vision of an angel, see a vision, a religious vision NOT for: vision for a bad dream or a nightmare (use nightmare) | countable",
+   [
+    "The saint had a vision of an angel.",
+    "In a vision, he saw a bright light in the sky."
+   ]
+  ]
+ ],
+ "visionary": [
+  [
+   "noun",
+   "a person who has clear and imaginative ideas about what the future could or should be like",
+   "typical: a true visionary, a political visionary, a business visionary, a bold visionary, a visionary leader NOT for: visionary for a person who just guesses what will happen (use guesser) | countable",
+   [
+    "Many people called the inventor a visionary.",
+    "The company was built by a visionary who saw the future of the internet."
+   ]
+  ]
+ ],
+ "visit": [
+  [
+   "noun",
+   "an occasion when you go to a place or see a person and spend time there",
+   "typical: a visit to, a short visit, pay a visit, a flying visit, a state visit, on a visit NOT for: visit for living in a place for a long time (use stay) | countable",
+   [
+    "We paid a visit to my grandparents.",
+    "The president is on an official visit to Japan."
+   ]
+  ],
+  [
+   "noun",
+   "an occasion when you go to see a doctor, a lawyer or another expert for help",
+   "typical: a visit to the doctor, a visit to the dentist, a doctor's visit, a hospital visit, a home visit, a regular visit NOT for: visit for a long stay in hospital (use stay) | countable",
+   [
+    "I have a visit to the dentist on Tuesday.",
+    "The nurse makes a home visit every week."
+   ]
+  ],
+  [
+   "verb",
+   "to go and spend time in a place or with someone, especially for pleasure or interest",
+   "typical: visit friends, a city, a museum NOT for: officially inspecting something",
+   [
+    "Eric went to Seattle to visit his cousins.",
+    "Which cities did you visit in Spain?"
+   ]
+  ],
+  [
+   "verb",
+   "to go to a place as part of your official job, especially to examine it",
+   "typical: visit a school, a site, troops NOT for: visiting for pleasure",
+   [
+    "The building inspector is visiting the new housing project.",
+    "The Prime Minister visited the flooded area."
+   ]
+  ],
+  [
+   "verb",
+   "to go to see a doctor, lawyer or other professional for treatment or advice (formal)",
+   "typical: visit a doctor, a dentist NOT for: visiting friends",
+   [
+    "You should visit your doctor if the pain continues.",
+    "She visits a lawyer once a month."
+   ]
+  ],
+  [
+   "verb",
+   "to look at a website on the internet",
+   "typical: visit a site, a page NOT for: visiting a place",
+   [
+    "Over 7,000 people visit our site every week.",
+    "Please visit our website for more information."
+   ]
+  ],
+  [
+   "verb",
+   "to talk socially with someone (American)",
+   "typical: visit with someone NOT for: travelling to see them",
+   [
+    "Why don't you kids play outside while we visit with each other?",
+    "The neighbours stopped by to visit for a while."
+   ]
+  ]
+ ],
+ "visited": [
+  [
+   "verb",
+   "go to see a place, as for entertainment"
+  ],
+  [
+   "verb",
+   "go to certain places as for sightseeing"
+  ],
+  [
+   "verb",
+   "pay a brief visit"
+  ]
+ ],
+ "visiting": [
+  [
+   "noun",
+   "the activity of making visits"
+  ],
+  [
+   "verb",
+   "go to see a place, as for entertainment"
+  ],
+  [
+   "verb",
+   "go to certain places as for sightseeing"
+  ]
+ ],
+ "visitor": [
+  [
+   "noun",
+   "a person who visits a place or a person, for example a tourist or a guest",
+   "typical: visitors from, a regular visitor, a visitor centre, a frequent visitor, welcome a visitor NOT for: visitor for a person who lives in the place (use resident) | countable",
+   [
+    "We had visitors from Canada last week.",
+    "The museum gets thousands of visitors every month."
+   ]
+  ]
+ ],
+ "visitors": [
+  [
+   "noun",
+   "someone who visits"
+  ]
+ ],
+ "visits": [
+  [
+   "noun",
+   "the act of going to see some person or place or thing for a short time"
+  ],
+  [
+   "noun",
+   "a meeting arranged by the visitor to see someone (such as a doctor or lawyer) for treatment or advice"
+  ],
+  [
+   "noun",
+   "the act of visiting in an official capacity (as for an inspection)"
+  ]
+ ],
+ "visual": [
+  [
+   "adjective",
+   "relating to or using sight"
+  ],
+  [
+   "adjective",
+   "visible; - Shakespeare"
+  ]
+ ],
+ "vital": [
+  [
+   "adjective",
+   "urgently needed; absolutely necessary"
+  ],
+  [
+   "adjective",
+   "performing an essential function in the living body"
+  ],
+  [
+   "adjective",
+   "full of spirit"
+  ]
+ ],
+ "vitality": [
+  [
+   "noun",
+   "great energy and enthusiasm for life and for doing things",
+   "typical: full of vitality, youthful vitality, a sense of vitality, boundless vitality, mental vitality NOT for: vitality for physical strength alone (use strength) | uncountable",
+   [
+    "Despite her eighty years, Elsie was full of vitality.",
+    "The young dancer was admired for her vitality."
+   ]
+  ],
+  [
+   "noun",
+   "the strength and ability of a place or an organization to continue and stay successful",
+   "typical: the economic vitality, the vitality of the region, restore vitality, the vitality of a company, inject vitality into NOT for: vitality for the size of a company (use size) | uncountable",
+   [
+    "The mayor promised to restore the economic vitality of the town.",
+    "New shops brought fresh vitality to the old market."
+   ]
+  ]
+ ],
+ "vitamin": [
+  [
+   "noun",
+   "a chemical substance in food that your body needs to stay healthy",
+   "typical: vitamin C, vitamin D, a lack of vitamins, rich in vitamins, take vitamins NOT for: vitamin for a mineral such as iron or calcium (use mineral) | countable",
+   [
+    "Oranges are full of vitamin C.",
+    "Children need enough vitamins to grow well."
+   ]
+  ],
+  [
+   "noun",
+   "a pill that contains vitamins",
+   "typical: take a vitamin, a vitamin pill, a daily vitamin, vitamin tablets, a vitamin supplement NOT for: vitamin for a medicine that treats a disease (use medicine) | countable",
+   [
+    "She takes a vitamin every morning with her breakfast.",
+    "The doctor told him to take vitamin tablets in winter."
+   ]
+  ]
+ ],
+ "vocabulary": [
+  [
+   "noun",
+   "all the words that a person knows or uses",
+   "typical: a wide vocabulary, a limited vocabulary, build your vocabulary, a child's vocabulary, increase your vocabulary NOT for: vocabulary for the way words are pronounced (use pronunciation) | both (countable, uncountable)",
+   [
+    "Reading books helps to increase your vocabulary.",
+    "The teachers were impressed by his wide vocabulary."
+   ]
+  ],
+  [
+   "noun",
+   "all the words in a particular language",
+   "typical: the English vocabulary, the vocabulary of a language, a rich vocabulary, the largest vocabulary, a growing vocabulary NOT for: vocabulary for the grammar rules of a language (use grammar) | countable",
+   [
+    "English has one of the largest vocabularies in the world.",
+    "New words are added to the vocabulary every year."
+   ]
+  ],
+  [
+   "noun",
+   "the words that are typically used when talking about a particular subject or job",
+   "typical: technical vocabulary, medical vocabulary, the vocabulary of politics, specialized vocabulary, business vocabulary NOT for: vocabulary for a short list of words in a dictionary (use word list) | both (countable, uncountable)",
+   [
+    "Most technical jobs use a specialized vocabulary.",
+    "The lesson teaches the vocabulary of shopping."
+   ]
+  ]
+ ],
+ "vocal": [
+  [
+   "adjective",
+   "relating to or designed for or using the singing voice"
+  ],
+  [
+   "adjective",
+   "having or using the power to produce speech or sound"
+  ],
+  [
+   "adjective",
+   "given to expressing yourself freely or insistently"
+  ]
+ ],
+ "vodka": [
+  [
+   "noun",
+   "a strong clear alcoholic drink that comes originally from Russia, or a glass of this",
+   "typical: a glass of vodka, vodka and orange, a vodka tonic, a bottle of vodka, a shot of vodka NOT for: vodka for a clear soft drink (use lemonade or water) | both (countable, uncountable)",
+   [
+    "He ordered a vodka and tonic.",
+    "Vodka is often made from potatoes or grain."
+   ]
+  ]
+ ],
+ "vogue": [
+  [
+   "noun",
+   "a fashion or a style that is popular at a particular time",
+   "typical: in vogue, come into vogue, a vogue for, out of vogue, the latest vogue NOT for: vogue for a rule that must be followed (use rule or custom) | both (countable, uncountable; usually singular)",
+   [
+    "Short skirts are very much in vogue this year.",
+    "There was a vogue for large families before the war."
+   ]
+  ]
+ ],
+ "voice": [
+  [
+   "noun",
+   "the sound that you make when you speak or sing",
+   "typical: a loud voice, a quiet voice, a deep voice, a high voice, in a soft voice NOT for: voice for the words that you say (use words) | countable",
+   [
+    "She spoke in a quiet voice so she would not wake the baby.",
+    "I could hear his deep voice from the next room."
+   ]
+  ],
+  [
+   "noun",
+   "the right or chance to say what you think and to be heard",
+   "typical: have a voice, give someone a voice, a voice in, a strong voice, find your voice NOT for: voice for the power to decide alone | countable (usually singular)",
+   [
+    "Young people should have a voice in how the school is run.",
+    "The new radio station gives local people a voice."
+   ]
+  ],
+  [
+   "noun",
+   "a person, a group or a newspaper that expresses the opinions or wishes of a group of people",
+   "typical: the voice of, the voice of reason, the voice of the people, a leading voice, a new voice NOT for: voice for the sound of a person speaking | countable (usually singular)",
+   [
+    "The union is the voice of the workers.",
+    "She became a leading voice for women's rights."
+   ]
+  ],
+  [
+   "noun",
+   "in grammar, the form of a verb that shows whether the subject does the action or has the action done to it",
+   "typical: the active voice, the passive voice, in the passive voice, change the voice, active or passive voice NOT for: voice for the tense of a verb (use tense) | countable (usually singular)",
+   [
+    "'The ball was kicked' is written in the passive voice.",
+    "Use the active voice when you want to say who did the action."
+   ]
+  ]
+ ],
+ "voices": [
+  [
+   "noun",
+   "the distinctive quality or pitch or condition of a person's speech"
+  ],
+  [
+   "noun",
+   "the sound made by the vibration of vocal folds modified by the resonance of the vocal tract"
+  ],
+  [
+   "noun",
+   "a sound suggestive of a vocal utterance"
+  ]
+ ],
+ "void": [
+  [
+   "noun",
+   "the state of nonexistence"
+  ],
+  [
+   "noun",
+   "an empty area or space"
+  ],
+  [
+   "adjective",
+   "lacking any legal or binding force"
+  ]
+ ],
+ "volatility": [
+  [
+   "noun",
+   "the tendency to change quickly and in ways that are hard to predict, especially in prices or in a situation",
+   "typical: market volatility, price volatility, high volatility, the volatility of the market, political volatility NOT for: volatility for a steady, planned change (use change) | uncountable",
+   [
+    "Investors were worried by the volatility of the market.",
+    "Oil prices show high volatility."
+   ]
+  ]
+ ],
+ "volcano": [
+  [
+   "noun",
+   "a mountain with a large hole at the top, through which hot liquid rock and gas sometimes come out",
+   "typical: an active volcano, a dormant volcano, a volcano erupts, climb a volcano, the volcano exploded NOT for: volcano for a normal mountain without a crater (use mountain) | countable",
+   [
+    "The volcano erupted and covered the town with ash.",
+    "Tourists climbed the volcano to look into the crater."
+   ]
+  ]
+ ],
+ "volition": [
+  [
+   "noun",
+   "the power to decide or choose something yourself, without being forced",
+   "typical: of your own volition, free volition, exercise volition, lack volition, act by volition NOT for: volition for a wish that someone else gives you (use permission) | uncountable",
+   [
+    "Helena left the company of her own volition.",
+    "He signed the papers of his own volition."
+   ]
+  ]
+ ],
+ "volleyball": [
+  [
+   "noun",
+   "a game in which two teams use their hands to hit a ball over a high net",
+   "typical: play volleyball, beach volleyball, a volleyball match, a volleyball team, a volleyball net NOT for: volleyball for a game played with the feet (use football) | uncountable",
+   [
+    "We play volleyball on the beach every summer.",
+    "She joined the school volleyball team."
+   ]
+  ]
+ ],
+ "voltage": [
+  [
+   "noun",
+   "electrical force that is measured in volts",
+   "typical: high voltage, low voltage, the voltage of, a voltage drop, mains voltage NOT for: voltage for the electric current itself (use current) | both (countable, uncountable)",
+   [
+    "The machine needs a higher voltage than a normal socket gives.",
+    "Be careful with high voltage cables."
+   ]
+  ]
+ ],
+ "volume": [
+  [
+   "noun",
+   "the amount of sound that a radio, television or other machine makes",
+   "typical: turn up the volume, turn down the volume, the volume control, at full volume, low volume NOT for: volume for the pitch of a sound (use pitch) | uncountable",
+   [
+    "Please turn down the volume, the baby is asleep.",
+    "He played the music at full volume."
+   ]
+  ],
+  [
+   "noun",
+   "the total amount of something, especially when it is large or increasing",
+   "typical: the volume of, a large volume, the volume of traffic, the volume of trade, a high volume of work NOT for: volume for a small number of people (use number) | both (countable, uncountable)",
+   [
+    "The volume of traffic on the road has doubled.",
+    "The shop deals with a high volume of orders at Christmas."
+   ]
+  ],
+  [
+   "noun",
+   "the amount of space that a substance or an object fills, or the amount of space inside a container",
+   "typical: the volume of, measure the volume, the volume of a box, the volume of a liquid, calculate the volume NOT for: volume for the weight of an object (use weight) | countable",
+   [
+    "The teacher showed us how to measure the volume of water.",
+    "The volume of the tank is fifty litres."
+   ]
+  ],
+  [
+   "noun",
+   "a book that is one of a set, or a book in general (formal)",
+   "typical: volume two, a leather-bound volume, a thick volume, a volume of poetry, the first volume NOT for: volume for a magazine that you read once (use issue) | countable",
+   [
+    "I have read the first volume of the dictionary.",
+    "She keeps a rare volume of poems on her desk."
+   ]
+  ]
+ ],
+ "volumes": [
+  [
+   "noun",
+   "the amount of 3-dimensional space occupied by an object"
+  ],
+  [
+   "noun",
+   "the property of something that is great in magnitude"
+  ],
+  [
+   "noun",
+   "physical objects consisting of a number of pages bound together"
+  ]
+ ],
+ "voluntary": [
+  [
+   "noun",
+   "(military) a person who freely enlists for service"
+  ],
+  [
+   "noun",
+   "composition (often improvised) for a solo instrument (especially solo organ) and not a regular part of a religious service or musical performance"
+  ],
+  [
+   "adjective",
+   "of your own free will or design; done by choice; not forced or compelled"
+  ]
+ ],
+ "volunteer": [
+  [
+   "noun",
+   "a person who does a job willingly without being paid",
+   "typical: a volunteer at, a volunteer worker, a hospital volunteer, volunteers needed, a volunteer helper, a volunteer firefighter NOT for: volunteer for a person who is paid (use employee) | countable",
+   [
+    "Volunteers cleaned the beach on Saturday.",
+    "She works as a volunteer at the animal shelter."
+   ]
+  ],
+  [
+   "noun",
+   "a person who offers to help or to do something",
+   "typical: ask for volunteers, any volunteers, I need a volunteer, a volunteer for, a willing volunteer NOT for: volunteer for a person who is told to do it (use assistant) | countable",
+   [
+    "I need two volunteers to carry the boxes.",
+    "The teacher asked for a volunteer to read aloud."
+   ]
+  ],
+  [
+   "noun",
+   "a person who joins the army, navy or air force by choice",
+   "typical: an army volunteer, a volunteer soldier, a volunteer force, a young volunteer, volunteers and conscripts NOT for: volunteer for a person who is made to join (use conscript) | countable",
+   [
+    "The army was made up of volunteers.",
+    "He joined the navy as a volunteer in 1940."
+   ]
+  ],
+  [
+   "verb",
+   "tell voluntarily"
+  ],
+  [
+   "verb",
+   "agree freely"
+  ]
+ ],
+ "volunteers": [
+  [
+   "noun",
+   "(military) a person who freely enlists for service"
+  ],
+  [
+   "noun",
+   "a person who performs voluntary work"
+  ],
+  [
+   "noun",
+   "a native or resident of Tennessee"
+  ]
+ ],
+ "vortex": [
+  [
+   "noun",
+   "a mass of wind or water that spins quickly and pulls things into its centre",
+   "typical: a swirling vortex, a vortex of water, a vortex of wind, the vortex of a whirlpool, pulled into a vortex NOT for: vortex for a calm circle of water (use ripple) | countable",
+   [
+    "The boat was pulled into a vortex of water.",
+    "A vortex of wind lifted the leaves into the air."
+   ]
+  ],
+  [
+   "noun",
+   "a situation that has a powerful effect on people's lives and influences their behaviour even if they do not want it to (written)",
+   "typical: a vortex of emotions, caught in a vortex, a vortex of violence, a vortex of events, drawn into the vortex NOT for: vortex for a small problem (use problem) | countable (usually singular)",
+   [
+    "She was drawn into a vortex of anger and fear.",
+    "The country was caught in a vortex of violence."
+   ]
+  ]
+ ],
+ "vote": [
+  [
+   "noun",
+   "a choice that you make by voting, or the act of voting",
+   "typical: cast a vote, a vote for, a vote against, win votes, count the votes, the number of votes NOT for: vote for a person who is chosen (use candidate) | countable",
+   [
+    "She cast her vote at the school.",
+    "The plan was passed by ten votes to three."
+   ]
+  ],
+  [
+   "noun",
+   "an occasion when a group of people vote to decide something",
+   "typical: take a vote, have a vote, put it to a vote, a vote on, the result of the vote, a free vote NOT for: vote for a talk without a decision (use discussion) | countable (usually singular)",
+   [
+    "We will take a vote on the new rules.",
+    "The vote was held on Friday."
+   ]
+  ],
+  [
+   "noun",
+   "the vote: the total number of votes in an election, or the right to vote",
+   "typical: a share of the vote, win the vote, women got the vote, the right to the vote, the youth vote, give someone the vote NOT for: vote for a single choice (use ballot) | countable (singular, with the)",
+   [
+    "The party won half of the vote.",
+    "Women in Switzerland got the vote in 1971."
+   ]
+  ],
+  [
+   "verb",
+   "to show your choice in an election or decision by marking a ballot, raising a hand or a similar action",
+   "typical: voting for a person, party or proposal. NOT for: choosing something informally, such as a restaurant.",
+   [
+    "Citizens over eighteen are allowed to vote in the national election.",
+    "The members voted to postpone the meeting until spring."
+   ]
+  ],
+  [
+   "verb",
+   "to put someone in or remove them from a position of power by means of votes",
+   "typical: voted into or out of office or parliament. NOT for: hiring or firing someone by a manager's decision.",
+   [
+    "The mayor was voted out of office after only one term.",
+    "Voters have voted a new government into power."
+   ]
+  ]
+ ],
+ "vote down": [
+  [
+   "verb",
+   "thwart the passage of"
+  ],
+  [
+   "verb",
+   "vote against"
+  ]
+ ],
+ "vote in": [
+  [
+   "verb",
+   "elect in a voting process"
+  ]
+ ],
+ "vote out": [
+  [
+   "verb",
+   "remove someone from office by voting"
+  ]
+ ],
+ "voted": [
+  [
+   "verb",
+   "express one's preference for a candidate or for a measure or resolution; cast a vote"
+  ],
+  [
+   "verb",
+   "express one's choice or preference by vote"
+  ],
+  [
+   "verb",
+   "express a choice or opinion"
+  ]
+ ],
+ "voter": [
+  [
+   "noun",
+   "a person who has the right to vote in an election, or who votes in a particular election",
+   "typical: a young voter, undecided voters, registered voters, voter turnout, a first-time voter NOT for: voter for a person who stands in the election (use candidate) | countable",
+   [
+    "Many young voters did not go to the polls.",
+    "The candidate tried to win over undecided voters."
+   ]
+  ]
+ ],
+ "voters": [
+  [
+   "noun",
+   "a citizen who has a legal right to vote"
+  ]
+ ],
+ "votes": [
+  [
+   "noun",
+   "a choice that is made by counting the number of people in favor of each alternative"
+  ],
+  [
+   "noun",
+   "the opinion of a group as determined by voting"
+  ],
+  [
+   "noun",
+   "a legal right guaranteed by the 15th amendment to the US Constitution; guaranteed to women by the 19th amendment"
+  ]
+ ],
+ "voting": [
+  [
+   "noun",
+   "a choice that is made by counting the number of people in favor of each alternative"
+  ],
+  [
+   "verb",
+   "express one's preference for a candidate or for a measure or resolution; cast a vote"
+  ],
+  [
+   "verb",
+   "express one's choice or preference by vote"
+  ]
+ ],
+ "voyage": [
+  [
+   "noun",
+   "a long journey in a ship or spacecraft",
+   "typical: a long voyage, a sea voyage, set out on a voyage, the maiden voyage, a voyage to NOT for: voyage for a short trip by car or bus (use trip or journey) | countable",
+   [
+    "The voyage to the island took two weeks.",
+    "The ship sank on its first voyage."
+   ]
+  ]
+ ],
+ "vs": [
+  [
+   "noun",
+   "a unit of potential equal to the potential difference between two points on a conductor carrying a current of 1 ampere when the power dissipated between the two points is 1 watt; equivalent to the potential difference across a resistance of 1 ohm when 1 ampere of current flows through it"
+  ],
+  [
+   "noun",
+   "a soft silvery white toxic metallic element used in steel alloys; it occurs in several complex minerals including carnotite and vanadinite"
+  ],
+  [
+   "noun",
+   "the cardinal number that is the sum of four and one"
+  ]
+ ],
+ "vulnerability": [
+  [
+   "noun",
+   "the quality of being easy to hurt, attack or harm, in body, mind or system",
+   "typical: a sense of vulnerability, the vulnerability of, feel vulnerability, show vulnerability, a vulnerability to attack NOT for: vulnerability for physical weakness only (use weakness) | uncountable",
+   [
+    "The attack showed the vulnerability of the system.",
+    "He hid his vulnerability behind a smile."
+   ]
+  ]
+ ],
+ "vulnerable": [
+  [
+   "adjective",
+   "susceptible to attack"
+  ],
+  [
+   "adjective",
+   "susceptible to criticism or persuasion or temptation"
+  ],
+  [
+   "adjective",
+   "capable of being wounded or hurt"
+  ]
+ ]
 }

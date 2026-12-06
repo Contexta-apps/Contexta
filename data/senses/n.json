@@ -1,1504 +1,2982 @@
 {
-  "nail": [
-    [
-      "noun",
-      "a thin pointed piece of metal that you hit with a hammer to join things together",
-      "typical: hammer a nail, a rusty nail, drive a nail, a nail in the wall, a box of nails NOT for: nail for a screw, which is turned | countable",
-      [
-        "He hammered a nail into the wall to hang the picture.",
-        "There was a rusty nail in the old board."
-      ]
-    ],
-    [
-      "noun",
-      "the hard smooth layer on the end of a finger or toe",
-      "typical: bite your nails, cut your nails, long nails, paint your nails, nail polish NOT for: nail for the claw of an animal (use claw) | countable",
-      [
-        "She paints her nails red every Saturday.",
-        "Stop biting your nails; it is a bad habit."
-      ]
-    ]
-  ],
-  "name": [
-    [
-      "noun",
-      "the word or words that someone is called",
-      "typical: my name, first name, last name, what's your name, a common name NOT for: name for a number or a title | countable",
-      [
-        "My name is Alessandro, after my grandfather.",
-        "Please write your name at the top of the page."
-      ]
-    ],
-    [
-      "noun",
-      "what a thing, a place or an organization is called",
-      "typical: the name of the street, the name of the company, change the name, a new name, the name for NOT for: name for a description of something | countable",
-      [
-        "What is the name of this street?",
-        "The name of the company has changed."
-      ]
-    ],
-    [
-      "noun",
-      "the opinion that people have about a person or an organization (its reputation)",
-      "typical: a good name, a bad name, make a name for yourself, clear your name, a name for quality NOT for: name for a title of a job | countable (singular)",
-      [
-        "The restaurant got a bad name for slow service.",
-        "He quickly made a name for himself as a painter."
-      ]
-    ],
-    [
-      "noun",
-      "a person, a company or a product that is very famous",
-      "typical: a big name, a famous name, a household name, the biggest names in music, a well-known name NOT for: name for any ordinary person | countable",
-      [
-        "Some of the biggest names in show business were at the party.",
-        "The little shop became a household name."
-      ]
-    ]
-  ],
-  "nanotechnology": [
-    [
-      "noun",
-      "the science of making and using extremely small machines and materials",
-      "typical: nanotechnology research, advances in nanotechnology, medical nanotechnology, a nanotechnology company, develop nanotechnology NOT for: nanotechnology for any normal computer or phone (use electronics or technology) | uncountable",
-      [
-        "Scientists hope nanotechnology will bring new ways to treat cancer.",
-        "She is studying nanotechnology at university."
-      ]
-    ]
-  ],
-  "nap": [
-    [
-      "noun",
-      "a short sleep, especially during the day",
-      "typical: take a nap, have a nap, an afternoon nap, a short nap, a power nap NOT for: nap for a full night's sleep (use sleep) | countable",
-      [
-        "The baby usually takes a nap after lunch.",
-        "I had a quick nap before the evening meeting."
-      ]
-    ]
-  ],
-  "narrative": [
-    [
-      "noun",
-      "a description of events in a story, or the story itself, especially in a book",
-      "typical: the narrative of, a first-person narrative, a historical narrative, a clear narrative, follow the narrative NOT for: narrative for a short everyday message (use message or note) | countable",
-      [
-        "The narrative follows a young woman across Africa.",
-        "Her book is a personal narrative of life during the war."
-      ]
-    ],
-    [
-      "noun",
-      "the process or skill of telling a story",
-      "typical: narrative skill, a gift for narrative, narrative structure, narrative technique, strong narrative NOT for: narrative for the person who tells the story (use narrator) | uncountable",
-      [
-        "The writer's gift for narrative kept readers turning the pages.",
-        "The film is weak in narrative but beautiful to look at."
-      ]
-    ]
-  ],
-  "narrator": [
-    [
-      "noun",
-      "the person who tells the story in a book, a play or a poem",
-      "typical: the narrator of the story, a first-person narrator, an unreliable narrator, the narrator says, a young narrator NOT for: narrator for the author of the book (use author or writer) | countable",
-      [
-        "The narrator of the novel is a young girl.",
-        "In the first chapter, the narrator describes her childhood home."
-      ]
-    ],
-    [
-      "noun",
-      "the person who describes or explains what is happening in a film or television programme, usually without being seen",
-      "typical: the voice of the narrator, a TV narrator, a documentary narrator, a deep voice narrator, the narrator explains NOT for: narrator for an actor who is seen on the screen (use actor or presenter) | countable",
-      [
-        "The narrator of the nature film has a calm, deep voice.",
-        "A famous actor was the narrator of the documentary."
-      ]
-    ]
-  ],
-  "nation": [
-    [
-      "noun",
-      "a country, especially when you think of its people and its social or economic life",
-      "typical: the whole nation, an independent nation, a leading nation, address the nation, a democratic nation NOT for: nation for a small town or a region | countable",
-      [
-        "The president spoke to the nation on the radio.",
-        "Japan is one of the world's leading industrial nations."
-      ]
-    ],
-    [
-      "noun",
-      "a large group of people of the same race, language and history who live in one area",
-      "typical: the Cherokee nation, a proud nation, a nation without a state, an ancient nation, the Navajo Nation NOT for: nation for any small group of friends | countable",
-      [
-        "The Cherokee nation has its own history and traditions.",
-        "They fought to build a nation for their people."
-      ]
-    ]
-  ],
-  "nationalism": [
-    [
-      "noun",
-      "a strong feeling of love for your own country, often with the belief that it is better than other countries",
-      "typical: growing nationalism, extreme nationalism, a sense of nationalism, rise of nationalism, economic nationalism NOT for: nationalism for simple pride in a sports team (use pride or support) | uncountable",
-      [
-        "Strong nationalism grew in the country after the war.",
-        "Some people fear that nationalism can lead to conflict."
-      ]
-    ],
-    [
-      "noun",
-      "the desire of a group of people with the same history or language to have their own independent country",
-      "typical: Scottish nationalism, Irish nationalism, Catalan nationalism, regional nationalism, a nationalism movement NOT for: nationalism for the wish to move to another country (use emigration) | uncountable",
-      [
-        "Scottish nationalism has been an important part of the politics of Britain.",
-        "The region's nationalism led to calls for a vote on independence."
-      ]
-    ]
-  ],
-  "nationality": [
-    [
-      "noun",
-      "the legal fact of belonging to a particular country as a citizen",
-      "typical: have British nationality, dual nationality, a person of French nationality, change nationality, apply for nationality NOT for: nationality for the country where you were born (use place of birth) | both (countable, uncountable)",
-      [
-        "She has Brazilian nationality, although she lives in Spain.",
-        "You must show your passport to prove your nationality."
-      ]
-    ],
-    [
-      "noun",
-      "a group of people who share the same origin, history or language, often within a larger country",
-      "typical: different nationalities, many nationalities, people of all nationalities, students of mixed nationalities, a minority nationality NOT for: nationality for a religion or a job (use religion or profession) | countable",
-      [
-        "Over thirty nationalities are represented at our university.",
-        "The country is home to several nationalities, each with its own language."
-      ]
-    ]
-  ],
-  "nature": [
-    [
-      "noun",
-      "everything in the physical world that people do not control, such as wild plants and animals, earth and the weather",
-      "typical: the beauty of nature, the forces of nature, in nature, love of nature, protect nature NOT for: nature for a garden or a park made by people | uncountable",
-      [
-        "We grew up in the countryside, surrounded by the beauty of nature.",
-        "These materials are found in nature."
-      ]
-    ],
-    [
-      "noun",
-      "someone's character, the way they usually behave",
-      "typical: a happy nature, a kind nature, by nature, human nature, a gentle nature NOT for: nature for someone's mood on one day | both",
-      [
-        "She has a very friendly nature.",
-        "It is not in Jane's nature to lie."
-      ]
-    ],
-    [
-      "noun",
-      "the qualities or features that something has",
-      "typical: the nature of the problem, the exact nature of, the true nature, the changing nature of, temporary in nature NOT for: nature for the weather or the natural world | countable (singular)",
-      [
-        "They asked a lot of questions about the nature of our work.",
-        "The exact nature of the problem is not yet clear."
-      ]
-    ],
-    [
-      "noun",
-      "a particular kind of thing (of this nature, of a certain nature)",
-      "typical: of a personal nature, of a political nature, of this nature, of that nature, of a practical nature NOT for: nature for the character of a person | countable (singular)",
-      [
-        "I never trouble myself with questions of that nature.",
-        "The questions were of a personal nature."
-      ]
-    ]
-  ],
-  "nausea": [
-    [
-      "noun",
-      "the unpleasant feeling in your stomach that makes you think you are going to be sick",
-      "typical: feel nausea, a feeling of nausea, nausea and vomiting, a wave of nausea, cause nausea NOT for: nausea for feeling afraid or very tired (use fear or exhaustion) | uncountable",
-      [
-        "The smell of the fish made her feel a wave of nausea.",
-        "Some medicines can cause headaches and nausea."
-      ]
-    ]
-  ],
-  "navigation": [
-    [
-      "noun",
-      "the science or job of finding the way when you travel from one place to another, for example by ship or plane",
-      "typical: satellite navigation, a navigation system, navigation skills, an instrument of navigation, air navigation NOT for: navigation for the driver's skill in only driving a car (use driving) | uncountable",
-      [
-        "The pilot used a computer for navigation across the sea.",
-        "Many cars now have a satellite navigation system."
-      ]
-    ],
-    [
-      "noun",
-      "the act of sailing a ship along a river or other area of water",
-      "typical: navigation on the river, safe navigation, open to navigation, a navigation channel, difficult navigation NOT for: navigation for swimming across water (use swimming) | uncountable",
-      [
-        "Navigation is hard on the river when the water is low.",
-        "The canal was built to improve navigation inland."
-      ]
-    ],
-    [
-      "noun",
-      "the way in which you move between pages or parts of a website or app",
-      "typical: easy navigation, website navigation, a navigation bar, a navigation menu, simple navigation NOT for: navigation for the design of the page (use layout) | uncountable",
-      [
-        "The new app has very simple navigation.",
-        "Good navigation helps visitors find what they need on the site."
-      ]
-    ]
-  ],
-  "necessity": [
-    [
-      "noun",
-      "something that you must have in order to live or to do something",
-      "typical: a basic necessity, the bare necessities, an absolute necessity, daily necessities, necessities of life NOT for: necessity for something nice but not needed (use luxury or extra) | countable",
-      [
-        "Water is a basic necessity of life.",
-        "For many people today a phone is a necessity, not a luxury."
-      ]
-    ],
-    [
-      "noun",
-      "the fact that something is needed or has to be done",
-      "typical: the necessity of, the necessity for, out of necessity, no necessity, economic necessity NOT for: necessity for a wish or a desire (use wish) | uncountable",
-      [
-        "She explained the necessity of wearing a helmet.",
-        "We moved to the city out of necessity, not choice."
-      ]
-    ],
-    [
-      "noun",
-      "something that has to happen, even if you do not like it",
-      "typical: a necessity, a sad necessity, an unpleasant necessity, a regrettable necessity, a harsh necessity NOT for: necessity for something that is nice to do (use pleasure) | countable (usually singular)",
-      [
-        "Cutting costs was a painful necessity for the company.",
-        "Long meetings are a necessity in this job."
-      ]
-    ]
-  ],
-  "neck": [
-    [
-      "noun",
-      "the part of your body that joins your head to your shoulders",
-      "typical: a long neck, a stiff neck, a sore neck, break your neck, put your arms around his neck NOT for: neck for the inside of the throat (use throat) | countable",
-      [
-        "She wore a gold chain around her neck.",
-        "I have a stiff neck after sleeping on the sofa."
-      ]
-    ],
-    [
-      "noun",
-      "the part of a piece of clothing that goes around your neck",
-      "typical: a V-neck sweater, a round neck, a polo neck, a high neck, the neck of the shirt NOT for: neck for the body part (use sense 1) | countable",
-      [
-        "I like sweaters with a round neck.",
-        "The neck of this shirt is too tight."
-      ]
-    ],
-    [
-      "noun",
-      "the narrow part of something, usually at the top",
-      "typical: the neck of a bottle, the neck of a guitar, the neck of a vase, hold it by the neck, a long neck NOT for: neck for the body part (use sense 1) | countable",
-      [
-        "He held the bottle by the neck.",
-        "The neck of the guitar is made of wood."
-      ]
-    ]
-  ],
-  "necklace": [
-    [
-      "noun",
-      "a piece of jewellery that you wear around your neck, such as a chain or a string of beads",
-      "typical: a gold necklace, a pearl necklace, wear a necklace, a silver necklace, a beaded necklace NOT for: necklace for a scarf or tie worn around the neck (use scarf) | countable",
-      [
-        "She wore a thin silver necklace with a small heart.",
-        "He gave his wife a pearl necklace for her birthday."
-      ]
-    ]
-  ],
-  "negativity": [
-    [
-      "noun",
-      "a way of thinking in which you see only the bad side of things and expect bad results",
-      "typical: a lot of negativity, spread negativity, avoid negativity, a culture of negativity, full of negativity NOT for: negativity for a negative number or result in maths or a test (use negative) | uncountable",
-      [
-        "I try to stay away from people who bring so much negativity into the room.",
-        "Online comments are often full of negativity."
-      ]
-    ]
-  ],
-  "negligence": [
-    [
-      "noun",
-      "failure to take enough care over something that you are responsible for, so that damage or harm happens",
-      "typical: medical negligence, criminal negligence, gross negligence, guilty of negligence, sue for negligence NOT for: negligence for a small mistake that harms nobody (use carelessness or mistake) | uncountable",
-      [
-        "The hospital was sued for negligence after the operation.",
-        "The fire was caused by the owner's negligence."
-      ]
-    ]
-  ],
-  "negotiation": [
-    [
-      "noun",
-      "official discussions in which people try to reach an agreement, for example about a contract, a price or a peace deal",
-      "typical: peace negotiations, pay negotiations, enter into negotiations, break down negotiations, by negotiation NOT for: negotiation for an ordinary friendly chat (use conversation or talk) | both (often plural)",
-      [
-        "The two companies are in negotiations about a new contract.",
-        "The strike ended after long negotiations between the union and the bosses."
-      ]
-    ]
-  ],
-  "negro": [
-    [
-      "noun",
-      "an old-fashioned word for a black person, now usually considered offensive",
-      "typical: the word Negro, old books, history texts, the Negro leagues (a historical name), a historical term NOT for: negro for describing a person today (use Black or African American; this word is offensive) | countable",
-      [
-        "Old history books sometimes use the word Negro, but it is not acceptable today.",
-        "My teacher explained why the word Negro is now considered offensive."
-      ]
-    ]
-  ],
-  "neighbor": [
-    [
-      "noun",
-      "someone who lives next to you or near you",
-      "typical: my next-door neighbor, a friendly neighbor, noisy neighbors, an elderly neighbor, a good neighbor NOT for: neighbor for a friend who lives far away | countable",
-      [
-        "One of the neighbors complained about the noise.",
-        "Our next-door neighbors will look after our cat while we're away."
-      ]
-    ],
-    [
-      "noun",
-      "a country that is next to another country",
-      "typical: a neighbor of, a neighboring country, Israel and its neighbors, our northern neighbor, close neighbors NOT for: neighbor for a country across the sea | countable",
-      [
-        "Canada is the closest neighbor of the United States.",
-        "The country has good relations with its neighbors."
-      ]
-    ],
-    [
-      "noun",
-      "someone or something that is next to another person or thing of the same type",
-      "typical: your neighbor in class, pass it to your neighbor, its neighbor, its nearest neighbor, turn to your neighbor NOT for: neighbor for a person who lives near | countable",
-      [
-        "Phil passed a note to his neighbor in class.",
-        "The old house stands beside its modern neighbor."
-      ]
-    ]
-  ],
-  "neighborhood": [
-    [
-      "noun",
-      "an area of a town or city, especially one where people live",
-      "typical: a quiet neighborhood, a safe neighborhood, a wealthy neighborhood, a residential neighborhood, grow up in a neighborhood NOT for: neighborhood for a whole city (use city) | countable",
-      [
-        "She grew up in a quiet neighborhood of Boston.",
-        "The restaurant is in a nice neighborhood near the park."
-      ]
-    ],
-    [
-      "noun",
-      "the area around where you are, or the people who live there (usually the neighborhood)",
-      "typical: in the neighborhood, around the neighborhood, the whole neighborhood, a shop in the neighborhood, near the neighborhood NOT for: neighborhood for a large region | countable",
-      [
-        "Is there a bank in the neighborhood?",
-        "The noise woke up the whole neighborhood."
-      ]
-    ]
-  ],
-  "nemesis": [
-    [
-      "noun",
-      "an enemy or rival who is very difficult or impossible to beat",
-      "typical: meet your nemesis, face your nemesis, an old nemesis, his greatest nemesis, a sporting nemesis NOT for: nemesis for a friendly competitor or a small rival (use rival) | countable (singular)",
-      [
-        "The young boxer finally faced his old nemesis in the final.",
-        "Maths has always been her nemesis at school."
-      ]
-    ],
-    [
-      "noun",
-      "a punishment that you deserve and cannot avoid (literary)",
-      "typical: face nemesis, nemesis arrives, divine nemesis, nemesis at last, a story of nemesis NOT for: nemesis for a small punishment such as a fine (use penalty) | uncountable (singular)",
-      [
-        "In the old play, the proud king meets his nemesis at the end.",
-        "The writer sees the war as a nemesis for the country's greed."
-      ]
-    ]
-  ],
-  "neon": [
-    [
-      "noun",
-      "a colourless gas found in small amounts in the air, used in glass tubes to make bright coloured lights for signs",
-      "typical: a neon sign, neon lights, neon light, a neon glow, the neon of the city NOT for: neon for the light of an ordinary bulb or a torch (use light or lamp) | uncountable",
-      [
-        "A pink neon sign flashed above the door of the cafe.",
-        "The street was full of neon at night."
-      ]
-    ]
-  ],
-  "nephew": [
-    [
-      "noun",
-      "the son of your brother or sister, or the son of your husband's or wife's brother or sister",
-      "typical: my nephew, her nephew, a young nephew, uncle and nephew, favourite nephew NOT for: nephew for a cousin (the child of your aunt or uncle) | countable",
-      [
-        "My nephew is five years old and loves trains.",
-        "She bought a toy for her nephew's birthday."
-      ]
-    ]
-  ],
-  "nerve": [
-    [
-      "noun",
-      "a thin fibre in the body that carries messages between the brain and other parts of the body",
-      "typical: a nerve in the leg, nerve damage, a trapped nerve, the optic nerve, nerve pain NOT for: nerve for courage (use sense 3) | countable",
-      [
-        "The doctor said a trapped nerve was causing the pain.",
-        "The accident caused serious nerve damage in his arm."
-      ]
-    ],
-    [
-      "noun",
-      "nerves: feelings of worry or fear before something important",
-      "typical: calm your nerves, a bundle of nerves, bad nerves, steady your nerves, nerves before an exam NOT for: nerves for the body fibres (use sense 1) | countable (plural only)",
-      [
-        "I always get nerves before a test.",
-        "A cup of tea calmed her nerves."
-      ]
-    ],
-    [
-      "noun",
-      "courage and confidence in a difficult or frightening situation",
-      "typical: lose your nerve, hold your nerve, have the nerve to, it takes nerve, a test of nerve NOT for: nerve for a body part (use sense 1) | uncountable",
-      [
-        "It takes nerve to speak to a large crowd.",
-        "He lost his nerve at the last moment."
-      ]
-    ],
-    [
-      "noun",
-      "a rude or too confident attitude (spoken)",
-      "typical: what a nerve, have a nerve, such a nerve, the nerve of him, of all the nerve NOT for: nerve for bravery in a good sense (use sense 3) | countable (singular)",
-      [
-        "He has a nerve, asking me for money again!",
-        "What a nerve! She never even said thank you."
-      ]
-    ]
-  ],
-  "nest": [
-    [
-      "noun",
-      "a place that a bird makes or chooses to lay its eggs and live in",
-      "typical: a bird's nest, build a nest, leave the nest, an eagle's nest, an empty nest NOT for: nest for a cage in which a pet bird lives (use cage) | countable",
-      [
-        "The swallows built a nest under the roof.",
-        "We saw a nest with three small eggs in the tree."
-      ]
-    ],
-    [
-      "noun",
-      "a place where insects or small animals live and look after their young",
-      "typical: an ants' nest, a wasps' nest, a mouse's nest, a hornets' nest, a rabbit's nest NOT for: nest for the home of a large animal such as a bear (use den) | countable",
-      [
-        "A wasps' nest hung under the roof of the garage.",
-        "The mouse made a warm nest of paper in the cupboard."
-      ]
-    ]
-  ],
-  "net": [
-    [
-      "noun",
-      "the Net: the system that lets millions of computer users all over the world share information (the Internet)",
-      "typical: surf the Net, on the Net, search the Net, find it on the Net, the Net is down NOT for: net for a single website | uncountable (usually 'the Net')",
-      [
-        "Bruce spends most evenings surfing the Net.",
-        "You can find the answer on the Net."
-      ]
-    ],
-    [
-      "noun",
-      "something made of threads or wires woven across each other with spaces between them, used for catching fish, insects or animals, or for keeping insects out",
-      "typical: a fishing net, a butterfly net, a mosquito net, cast a net, a net full of fish NOT for: net for a rope | countable",
-      [
-        "The fishermen pulled in their nets.",
-        "We slept under a mosquito net."
-      ]
-    ],
-    [
-      "noun",
-      "in games such as tennis, football or hockey: the thing that players hit the ball over, or the thing behind the goal posts",
-      "typical: over the net, into the net, hit the net, the back of the net, a tennis net NOT for: net for the whole field | countable",
-      [
-        "The ball hit the top of the net.",
-        "Henry kicked the ball into the back of the net."
-      ]
-    ]
-  ],
-  "network": [
-    [
-      "noun",
-      "a system of lines, tubes, wires or roads that cross each other and are connected",
-      "typical: a rail network, a road network, a telephone network, a network of canals, a transport network NOT for: network for a single road | countable",
-      [
-        "The city has a good bus network.",
-        "Hungary's railway network is very old."
-      ]
-    ],
-    [
-      "noun",
-      "a set of computers that are connected so that they can share information",
-      "typical: a computer network, a wireless network, join a network, a home network, a network connection NOT for: network for a single computer | countable",
-      [
-        "All the office computers are on the same network.",
-        "I can't connect to the wireless network."
-      ]
-    ],
-    [
-      "noun",
-      "a group of people or organizations that are connected or work together",
-      "typical: a network of friends, a network of contacts, a support network, a social network, build a network NOT for: network for a single person | countable",
-      [
-        "It is important to build a network of professional contacts.",
-        "Her family is her main support network."
-      ]
-    ],
-    [
-      "noun",
-      "a group of radio or television stations that broadcast many of the same programmes in different places",
-      "typical: a TV network, a radio network, the big networks, a network programme, a national network NOT for: network for one single channel | countable",
-      [
-        "The four biggest TV networks showed the game.",
-        "The story was broadcast on the national radio network."
-      ]
-    ]
-  ],
-  "neurology": [
-    [
-      "noun",
-      "the scientific study of the nervous system and the diseases that affect it",
-      "typical: a neurology department, study neurology, a professor of neurology, clinical neurology, a neurology clinic NOT for: neurology for the study of the mind and behaviour (use psychology) | uncountable",
-      [
-        "She is training to be a doctor in neurology.",
-        "The hospital has a special neurology department for patients with brain problems."
-      ]
-    ]
-  ],
-  "neutrality": [
-    [
-      "noun",
-      "the state of not supporting either side in an argument, a war or a competition",
-      "typical: political neutrality, armed neutrality, strict neutrality, declare neutrality, maintain neutrality NOT for: neutrality for the lack of any feeling or interest at all (use indifference) | uncountable",
-      [
-        "Switzerland has kept its neutrality in wars for a long time.",
-        "A judge must show neutrality in every case."
-      ]
-    ]
-  ],
-  "neutron": [
-    [
-      "noun",
-      "a part of an atom that has no electric charge",
-      "typical: protons and neutrons, a neutron star, a free neutron, a beam of neutrons, neutron radiation NOT for: neutron for a part of an atom with a positive charge (use proton) | countable",
-      [
-        "The nucleus of the atom contains protons and neutrons.",
-        "A neutron has no electric charge."
-      ]
-    ]
-  ],
-  "newcomer": [
-    [
-      "noun",
-      "someone who has only recently arrived in a place or only recently started an activity",
-      "typical: a newcomer to the village, a relative newcomer, a political newcomer, a newcomer to the sport, welcome a newcomer NOT for: newcomer for a visitor who stays only a few days (use visitor) | countable",
-      [
-        "I am a newcomer to this town and do not know many people yet.",
-        "The prize for the best newcomer went to a young singer."
-      ]
-    ],
-    [
-      "noun",
-      "something that did not exist before, especially a new product or model",
-      "typical: the latest newcomer, a newcomer to the market, a newcomer to the range, a newcomer among cars, a promising newcomer NOT for: newcomer for any new object that you have just bought (use new thing) | countable",
-      [
-        "The smallest car in the range is the newest newcomer to the market.",
-        "A new shop is the latest newcomer to the street."
-      ]
-    ]
-  ],
-  "news": [
-    [
-      "noun",
-      "information about something that has happened recently",
-      "typical: good news, bad news, the latest news, news of, hear the news NOT for: news for a single message or a letter | uncountable",
-      [
-        "I hope to have some good news for you soon.",
-        "Everyone is shocked by the news."
-      ]
-    ],
-    [
-      "noun",
-      "reports of recent events in newspapers or on the radio or television",
-      "typical: local news, national news, the evening news, make the news, a news story NOT for: news for a newspaper | uncountable",
-      [
-        "The news from the capital is not good.",
-        "The strike was front-page news."
-      ]
-    ],
-    [
-      "noun",
-      "the news: a regular television or radio programme that gives you reports of recent events",
-      "typical: watch the news, listen to the news, on the news, the ten o'clock news, turn on the news NOT for: news for a film or a series | uncountable (always 'the news')",
-      [
-        "Let's watch the news before dinner.",
-        "I heard it on the news last night."
-      ]
-    ]
-  ],
-  "newsletter": [
-    [
-      "noun",
-      "a short report of news about a club, a company or another group, sent regularly to people who are interested",
-      "typical: a monthly newsletter, an email newsletter, subscribe to a newsletter, the school newsletter, publish a newsletter NOT for: newsletter for a daily newspaper sold in shops (use newspaper) | countable",
-      [
-        "The school sends a newsletter to parents every month.",
-        "I subscribed to a weekly newsletter about gardening."
-      ]
-    ]
-  ],
-  "newspaper": [
-    [
-      "noun",
-      "a set of large folded sheets of paper with news, articles, pictures and advertisements, sold every day or every week",
-      "typical: read a newspaper, buy a newspaper, a daily newspaper, a local newspaper, a newspaper article NOT for: newspaper for a magazine | countable",
-      [
-        "Which newspaper do you read?",
-        "I saw the story in the newspaper."
-      ]
-    ],
-    [
-      "noun",
-      "sheets of paper from old newspapers that you use for wrapping or covering things",
-      "typical: wrap in newspaper, a sheet of newspaper, old newspaper, cover the floor with newspaper, a pile of newspaper NOT for: newspaper for a new paper that you read | uncountable",
-      [
-        "Wrap the plates in newspaper so they don't break.",
-        "She put old newspaper on the table before she painted."
-      ]
-    ]
-  ],
-  "nexus": [
-    [
-      "noun",
-      "a connection or a network of connections between a number of people, things or ideas",
-      "typical: a nexus of, the nexus between, a social nexus, a complex nexus, at the nexus of NOT for: nexus for a single simple link between two things (use link or connection) | countable (singular, formal)",
-      [
-        "The city is the nexus of trade between the two regions.",
-        "The report studies the nexus between poverty and poor health."
-      ]
-    ]
-  ],
-  "niche": [
-    [
-      "noun",
-      "a job or activity that is just right for you, or a position where you feel comfortable",
-      "typical: find your niche, carve out a niche, have a niche, your own niche, a niche for yourself NOT for: niche for a position that is just a way to earn money (use job) | countable (singular)",
-      [
-        "After years of trying different jobs, she found her niche in teaching.",
-        "He soon found his niche in the company."
-      ]
-    ],
-    [
-      "noun",
-      "a part of the market where there is a chance to sell a particular product or service to a certain group of people",
-      "typical: a niche in the market, fill a niche, a niche market, spot a niche, a small niche NOT for: niche for the whole market (use market) | countable (singular)",
-      [
-        "The shop fills a niche by selling only organic baby clothes.",
-        "They found a niche in the market for cheap electric bikes."
-      ]
-    ],
-    [
-      "noun",
-      "a small hollow place in a wall, often made to hold a statue or an ornament",
-      "typical: a niche in the wall, a stone niche, a small niche, a niche for a statue, a niche above the door NOT for: niche for a large hole in the wall (use hole) | countable",
-      [
-        "A small statue stood in a niche above the door.",
-        "The church wall had several niches for candles."
-      ]
-    ]
-  ],
-  "nickel": [
-    [
-      "noun",
-      "a hard silver-white metal that is often mixed with other metals; it is a chemical element with the symbol Ni",
-      "typical: a nickel alloy, nickel plating, nickel and iron, a nickel mine, nickel ore NOT for: nickel for the metal silver (use silver) | uncountable",
-      [
-        "The pipes are made of steel with a thin layer of nickel.",
-        "Nickel is often mixed with other metals to make them stronger."
-      ]
-    ],
-    [
-      "noun",
-      "a coin in the United States or Canada that is worth five cents",
-      "typical: a nickel and a dime, pay a nickel, a shiny nickel, flip a nickel, five nickels NOT for: nickel for a coin of another country (use coin) | countable",
-      [
-        "He put a nickel in the machine.",
-        "A nickel is worth five cents."
-      ]
-    ]
-  ],
-  "nicotine": [
-    [
-      "noun",
-      "a substance in tobacco that makes it very hard for people to stop smoking",
-      "typical: nicotine addiction, a nicotine patch, nicotine gum, nicotine levels, a nicotine craving NOT for: nicotine for the whole tobacco plant or a cigarette (use tobacco or cigarette) | uncountable",
-      [
-        "Nicotine is the reason why many smokers find it hard to quit.",
-        "He chews nicotine gum when he wants a cigarette."
-      ]
-    ]
-  ],
-  "niece": [
-    [
-      "noun",
-      "the daughter of your brother or sister, or the daughter of your husband's or wife's brother or sister",
-      "typical: my niece, her niece, a young niece, nephew and niece, favourite niece NOT for: niece for a cousin (the child of your aunt or uncle) | countable",
-      [
-        "My niece is learning to play the piano.",
-        "He took his niece to the zoo on Saturday."
-      ]
-    ]
-  ],
-  "night": [
-    [
-      "noun",
-      "the part of the day when it is dark and most people sleep",
-      "typical: at night, late at night, during the night, all night, last night NOT for: night for the evening before dinner | both",
-      [
-        "It rained all night.",
-        "She heard a strange noise in the night."
-      ]
-    ],
-    [
-      "noun",
-      "the time from the evening until you go to bed",
-      "typical: last night, tomorrow night, Saturday night, a night out, the night before NOT for: night for the whole day | countable",
-      [
-        "We had a really good meal last night.",
-        "There is a party at Ben's place on Saturday night."
-      ]
-    ],
-    [
-      "noun",
-      "nights: during the night, regularly or often",
-      "typical: work nights, nights only, work the night shift, sleep days, do nights NOT for: nights for the evenings of one week | countable (plural)",
-      [
-        "I work nights, so I am usually asleep during the day.",
-        "She studies nights and works days."
-      ]
-    ]
-  ],
-  "nitrogen": [
-    [
-      "noun",
-      "a gas with no colour or smell that makes up most of the air around the Earth; it is a chemical element (symbol N)",
-      "typical: liquid nitrogen, nitrogen gas, nitrogen in the air, nitrogen and oxygen, a nitrogen fertilizer NOT for: nitrogen for the gas we breathe in to stay alive (use oxygen) | uncountable",
-      [
-        "Air is made mostly of nitrogen and oxygen.",
-        "Farmers add nitrogen to the soil to help plants grow."
-      ]
-    ]
-  ],
-  "nobility": [
-    [
-      "noun",
-      "the group of people in some countries who belong to the highest social class and have titles such as Duke or Countess",
-      "typical: the nobility, a member of the nobility, the landed nobility, the French nobility, the lesser nobility NOT for: nobility for rich people who have no title (use the rich or the elite) | countable (singular, used with 'the')",
-      [
-        "Many members of the nobility lost their land during the revolution.",
-        "He was born into the nobility but chose to work as a doctor."
-      ]
-    ],
-    [
-      "noun",
-      "the quality of being noble, that is, having high moral values and behaving in an honest and unselfish way",
-      "typical: nobility of spirit, nobility of purpose, moral nobility, quiet nobility, a sense of nobility NOT for: nobility for being only polite (use politeness) | uncountable",
-      [
-        "People admired the nobility of her decision to give up the money.",
-        "There was a quiet nobility in the way he accepted defeat."
-      ]
-    ]
-  ],
-  "nobody": [
-    [
-      "noun",
-      "no person; not anyone (the same as no one; always written as one word)",
-      "typical: nobody knows, nobody answered, nobody else, nobody came, nobody at home NOT for: nobody for a group of people | uncountable (pronoun; takes a singular verb)",
-      [
-        "I knocked on the door, but nobody answered.",
-        "Nobody knows where she went."
-      ]
-    ],
-    [
-      "noun",
-      "a nobody: someone who is not important and has no influence",
-      "typical: a nobody, just a nobody, nobodies, feel like a nobody, a complete nobody NOT for: nobody for someone with no name | countable",
-      [
-        "He felt like a nobody in the big city.",
-        "Don't treat me like a nobody."
-      ]
-    ]
-  ],
-  "nod": [
-    [
-      "noun",
-      "a short movement of your head up and down, to say yes, to greet someone or to show that you agree",
-      "typical: a nod of the head, give a nod, a friendly nod, a slight nod, answer with a nod NOT for: nod for shaking your head from side to side (use shake) | countable",
-      [
-        "She answered my question with a quick nod.",
-        "The doorman gave us a friendly nod as we walked in."
-      ]
-    ]
-  ],
-  "noise": [
-    [
-      "noun",
-      "a sound, especially one that is loud, unpleasant or frightening",
-      "typical: make a noise, a loud noise, a strange noise, noise from the street, hear a noise NOT for: noise for a pleasant sound or music (use sound) | both",
-      [
-        "I heard a strange noise in the kitchen.",
-        "Please don't make so much noise; the baby is asleep."
-      ]
-    ],
-    [
-      "noun",
-      "unwanted signals or information that make it harder to hear or understand something (technical)",
-      "typical: background noise, noise in the data, reduce noise, a noise filter, radio noise NOT for: noise for an ordinary loud sound (use sense 1) | uncountable",
-      [
-        "The photo has a lot of noise because it was taken in the dark.",
-        "Engineers try to remove noise from the signal."
-      ]
-    ]
-  ],
-  "nomination": [
-    [
-      "noun",
-      "the act of officially suggesting someone for a job, a position or a prize, or the fact of being suggested for it",
-      "typical: win the nomination, a nomination for, seek the nomination, accept a nomination, the party's nomination NOT for: nomination for an election itself (use election) | both (countable, uncountable)",
-      [
-        "Who will win the party's nomination for president?",
-        "Her nomination as team captain was a surprise."
-      ]
-    ],
-    [
-      "noun",
-      "the name of a person or work that has been suggested for a prize",
-      "typical: an Oscar nomination, a Grammy nomination, receive a nomination, announce the nominations, a nomination for Best Film NOT for: nomination for the prize itself (use award) | countable",
-      [
-        "The film received five nominations this year.",
-        "The list of nominations will be published on Friday."
-      ]
-    ]
-  ],
-  "nominee": [
-    [
-      "noun",
-      "a person who has been officially suggested for a position, a job or a prize",
-      "typical: a presidential nominee, a nominee for, the party nominee, an Oscar nominee, the final nominee NOT for: nominee for the person who wins (use winner) | countable",
-      [
-        "The party will choose its nominee next month.",
-        "She is one of five nominees for the best actress award."
-      ]
-    ]
-  ],
-  "none": [
-    [
-      "noun",
-      "not any; not one of a group or not a part of something",
-      "typical: none of them, none at all, none left, none of us, none of the money NOT for: none for a single person | uncountable (pronoun; singular or plural verb)",
-      [
-        "There is none left in the fridge.",
-        "None of my friends phones me any more."
-      ]
-    ]
-  ],
-  "nonsense": [
-    [
-      "noun",
-      "ideas or statements that are not true or are very silly",
-      "typical: talk nonsense, utter nonsense, absolute nonsense, complete nonsense, that's nonsense NOT for: nonsense for a funny story (use joke) | uncountable",
-      [
-        "Don't talk nonsense; of course I'm not angry.",
-        "It's nonsense to say that cats can't swim."
-      ]
-    ],
-    [
-      "noun",
-      "silly behaviour that annoys people",
-      "typical: take no nonsense, put up with nonsense, stop this nonsense, any more nonsense, a no-nonsense manager NOT for: nonsense for dangerous behaviour | uncountable",
-      [
-        "The teacher won't take any nonsense from the class.",
-        "Enough of this nonsense! Get to work."
-      ]
-    ],
-    [
-      "noun",
-      "words or writing that have no meaning and cannot be understood",
-      "typical: pure nonsense, write nonsense, a nonsense word, speak nonsense, sounds like nonsense NOT for: nonsense for a foreign language you do not know | uncountable",
-      [
-        "The baby spoke happy nonsense all afternoon.",
-        "The letter was just a page of nonsense."
-      ]
-    ]
-  ],
-  "noon": [
-    [
-      "noun",
-      "twelve o'clock in the middle of the day",
-      "typical: at noon, before noon, until noon, around noon, from noon to six NOT for: noon for midnight (use midnight) | uncountable",
-      [
-        "We usually have lunch at noon.",
-        "The shop opens at noon on Sundays."
-      ]
-    ]
-  ],
-  "north": [
-    [
-      "noun",
-      "the direction that is on the left if you face the rising sun, usually at the top of a map",
-      "typical: to the north, in the north, face north, north of, the north wind NOT for: north for the direction on the right | uncountable",
-      [
-        "Which way is north?",
-        "The village is a few miles to the north of London."
-      ]
-    ],
-    [
-      "noun",
-      "the north: the northern part of a country or a region",
-      "typical: in the north of, the north of England, the cold north, live in the north, up in the north NOT for: north for the direction itself | uncountable (usually 'the north')",
-      [
-        "The winters are colder in the north of the country.",
-        "Many people from the north work in the city."
-      ]
-    ]
-  ],
-  "northwest": [
-    [
-      "noun",
-      "the direction that is exactly between north and west",
-      "typical: to the northwest, in the northwest, head northwest, the northwest wind, northwest of the city NOT for: northwest for the direction between south and west (use southwest) | uncountable",
-      [
-        "The storm is moving towards the northwest.",
-        "The village lies ten kilometres to the northwest."
-      ]
-    ],
-    [
-      "noun",
-      "the northwest: the part of a country or area that lies in the northwest",
-      "typical: the northwest of England, the Pacific Northwest, live in the northwest, the northwest coast, the northwest region NOT for: the northwest for a small area inside a town (use district) | uncountable (singular, with 'the')",
-      [
-        "Heavy rain is forecast for the northwest of the country.",
-        "She grew up in the northwest and moved south for work."
-      ]
-    ]
-  ],
-  "nose": [
-    [
-      "noun",
-      "the part of a person's or animal's face that is used for smelling and breathing",
-      "typical: a runny nose, a blocked nose, blow your nose, a broken nose, punch him on the nose NOT for: nose for the mouth | countable",
-      [
-        "She wiped her nose with a tissue.",
-        "My nose is blocked and I can't smell anything."
-      ]
-    ],
-    [
-      "noun",
-      "the pointed front end of a plane or a rocket",
-      "typical: the nose of the plane, the nose cone, the nose of a rocket, the nose of the aircraft, nose first NOT for: nose for the wing | countable",
-      [
-        "The nose of the plane pointed upwards.",
-        "The rocket's nose was painted red."
-      ]
-    ],
-    [
-      "noun",
-      "the ability to smell something, or to find and recognise it (a good nose for sth)",
-      "typical: a good nose for, a nose for news, a nose for trouble, have a nose for, a good nose for wine NOT for: nose for a person's face | countable (singular)",
-      [
-        "She has a good nose for a bargain.",
-        "He is a reporter with a good nose for news."
-      ]
-    ]
-  ],
-  "nostalgia": [
-    [
-      "noun",
-      "a happy but slightly sad feeling when you think about things from the past",
-      "typical: nostalgia for, a wave of nostalgia, feel nostalgia, with nostalgia, a sense of nostalgia NOT for: nostalgia for feeling homesick in a new place (use homesickness) | uncountable",
-      [
-        "He looked at the old photos with nostalgia.",
-        "A wave of nostalgia came over her when she heard the song."
-      ]
-    ]
-  ],
-  "notation": [
-    [
-      "noun",
-      "a system of written signs or marks that is used to represent music, mathematics or scientific ideas",
-      "typical: musical notation, mathematical notation, chemical notation, a system of notation, written in notation NOT for: notation for a short written note or message (use note) | both (countable, uncountable)",
-      [
-        "She learned to read musical notation when she was six.",
-        "The scientist used a special notation to write down the formula."
-      ]
-    ]
-  ],
-  "note": [
-    [
-      "noun",
-      "something you write down to remind you of something, or notes that you write when you listen or study",
-      "typical: make a note of, take notes, lecture notes, a mental note, write a note NOT for: note for a full letter | countable",
-      [
-        "Dave made a note of her phone number.",
-        "I took notes during the lecture."
-      ]
-    ],
-    [
-      "noun",
-      "a short message or letter",
-      "typical: write a note, leave a note, a thank-you note, a note from your teacher, pass a note NOT for: note for a long letter | countable",
-      [
-        "She left me a note on the kitchen table.",
-        "I wrote a quick note to say thank you."
-      ]
-    ],
-    [
-      "noun",
-      "a musical sound, or the symbol that shows it",
-      "typical: a high note, a low note, hit a note, play a note, a wrong note NOT for: note for a whole song | countable",
-      [
-        "She has a good voice but can't reach the high notes.",
-        "The pianist played the last note very softly."
-      ]
-    ],
-    [
-      "noun",
-      "a piece of paper money (British English; American English says bill)",
-      "typical: a ten-pound note, a five-pound note, a bank note, a fake note, a crisp note NOT for: note for a coin | countable (BrE)",
-      [
-        "He gave me a ten-pound note.",
-        "The shop does not accept fifty-pound notes."
-      ]
-    ],
-    [
-      "noun",
-      "a type of feeling or quality in what someone says or does (a note of sth)",
-      "typical: a note of doubt, a note of caution, a note of warning, on a positive note, on a serious note NOT for: note for a written message | countable (singular)",
-      [
-        "There was a note of doubt in her voice.",
-        "She ended her speech on a happy note."
-      ]
-    ]
-  ],
-  "notebook": [
-    [
-      "noun",
-      "a book of plain paper in which you write notes",
-      "typical: buy a notebook, write in a notebook, a notebook and a pen, a school notebook, a small notebook NOT for: notebook for a printed book | countable",
-      [
-        "She wrote the address in her notebook.",
-        "I always carry a small notebook in my bag."
-      ]
-    ],
-    [
-      "noun",
-      "a small computer that you can carry with you (also notebook computer or laptop)",
-      "typical: a notebook computer, a new notebook, a light notebook, turn on the notebook, work on a notebook NOT for: notebook for a tablet or a phone | countable",
-      [
-        "He took his notebook to the meeting.",
-        "My notebook is very light, so I carry it everywhere."
-      ]
-    ]
-  ],
-  "nothing": [
-    [
-      "noun",
-      "not anything; no thing",
-      "typical: nothing happens, nothing else, nothing to do, know nothing, nothing at all NOT for: nothing for a small amount | uncountable (pronoun; takes a singular verb)",
-      [
-        "Nothing ever happens in this town.",
-        "There's nothing in this box."
-      ]
-    ],
-    [
-      "noun",
-      "nothing but: only",
-      "typical: nothing but trouble, nothing but bad luck, nothing but the truth, nothing but water, think of nothing but NOT for: nothing but for 'nothing' alone | uncountable (pronoun; in the phrase nothing but)",
-      [
-        "She'd had nothing but bad luck all year.",
-        "He ate nothing but bread for a week."
-      ]
-    ],
-    [
-      "noun",
-      "something that is not important, not interesting or not worth worrying about",
-      "typical: it's nothing, nothing special, nothing much, mean nothing to, it was nothing NOT for: nothing for a big problem | uncountable (pronoun)",
-      [
-        "'What are you doing?' 'Nothing, just sitting here.'",
-        "The meal was nothing special."
-      ]
-    ],
-    [
-      "noun",
-      "zero in a score (American English; British English says nil)",
-      "typical: ten to nothing, win by two to nothing, three to nothing, a score of nothing, nothing to nothing NOT for: nothing for a draw such as 1-1 | uncountable (AmE)",
-      [
-        "We beat them ten to nothing.",
-        "The game ended two to nothing."
-      ]
-    ]
-  ],
-  "notification": [
-    [
-      "noun",
-      "official or formal information that tells you that something has happened or will happen",
-      "typical: written notification, advance notification, receive notification, official notification, notification of NOT for: notification for a short friendly message (use message) | both (countable, uncountable)",
-      [
-        "You will receive written notification of the exam results.",
-        "The bank sent me a notification about the change in fees."
-      ]
-    ]
-  ],
-  "notion": [
-    [
-      "noun",
-      "an idea, belief or opinion about something",
-      "typical: the notion of, the notion that, a vague notion, a romantic notion, reject the notion NOT for: notion for a plan that you will carry out (use plan) | countable",
-      [
-        "He has a strange notion that he can learn English in a week.",
-        "She had only a vague notion of how the machine works."
-      ]
-    ]
-  ],
-  "novel": [
-    [
-      "noun",
-      "a long written story about imaginary people and events, published as a book",
-      "typical: write a novel, a historical novel, a crime novel, read a novel, a best-selling novel NOT for: novel for a short story or a true story (use short story or biography) | countable",
-      [
-        "She wrote her first novel when she was only twenty.",
-        "I read a long novel on the train."
-      ]
-    ]
-  ],
-  "novelist": [
-    [
-      "noun",
-      "a person who writes novels (long stories about imaginary people and events)",
-      "typical: a famous novelist, a best-selling novelist, a crime novelist, a young novelist, a 19th-century novelist NOT for: novelist for someone who writes news reports (use journalist) | countable",
-      [
-        "Charles Dickens was one of the greatest novelists of the 19th century.",
-        "The novelist is working on her third book."
-      ]
-    ]
-  ],
-  "novelty": [
-    [
-      "noun",
-      "the quality of being new, unusual and interesting",
-      "typical: the novelty of, the novelty wears off, a sense of novelty, novelty value, lose its novelty NOT for: novelty for something that is only recent (use newness) | uncountable",
-      [
-        "The novelty of living abroad soon wore off.",
-        "Children enjoy the novelty of a new toy for a few days."
-      ]
-    ],
-    [
-      "noun",
-      "something new and unusual that attracts people's attention and interest",
-      "typical: something of a novelty, a real novelty, quite a novelty, a novelty for me, still a novelty NOT for: novelty for a very important discovery (use breakthrough) | countable",
-      [
-        "Electric cars were still a novelty ten years ago.",
-        "Snow is a novelty for people from hot countries."
-      ]
-    ],
-    [
-      "noun",
-      "a small, cheap and unusual object, often given as a present or sold as a toy",
-      "typical: a novelty item, a novelty gift, a novelty key ring, a novelty shop, novelty toys NOT for: novelty for an expensive piece of jewellery (use jewellery) | countable",
-      [
-        "The shop sells cheap novelties for tourists.",
-        "He gave her a novelty mug in the shape of a cat."
-      ]
-    ]
-  ],
-  "novice": [
-    [
-      "noun",
-      "someone who has no experience in a skill, subject or activity",
-      "typical: a complete novice, a novice at something, novice drivers, a novice skier, ideal for novices NOT for: novice for someone with a lot of experience (use expert or veteran) | countable",
-      [
-        "I am a complete novice at cooking, so please keep it simple.",
-        "The course is made for novices who have never used a computer."
-      ]
-    ],
-    [
-      "noun",
-      "someone who has recently joined a religious group to become a monk or a nun",
-      "typical: a novice monk, a novice nun, become a novice, the novice master, a young novice NOT for: novice for a fully trained priest (use priest) | countable",
-      [
-        "The young novice spent most of the day in prayer.",
-        "She was a novice for two years before she became a nun."
-      ]
-    ]
-  ],
-  "nuance": [
-    [
-      "noun",
-      "a very small difference in meaning, feeling, colour or sound that is not easy to notice",
-      "typical: subtle nuances, a nuance of meaning, nuances of colour, a shade of nuance, miss the nuance NOT for: nuance for a big and obvious difference (use difference) | countable",
-      [
-        "It is hard to translate every nuance of the poem into another language.",
-        "She heard a nuance of sadness in his voice."
-      ]
-    ]
-  ],
-  "nuisance": [
-    [
-      "noun",
-      "a person, thing or situation that annoys you or causes you small problems",
-      "typical: a real nuisance, a bit of a nuisance, an awful nuisance, a public nuisance, such a nuisance NOT for: nuisance for something very serious or dangerous (use serious problem or danger) | countable (usually singular)",
-      [
-        "The noisy neighbours are a real nuisance.",
-        "It is a nuisance having to change trains twice."
-      ]
-    ],
-    [
-      "noun",
-      "an action or use of property that causes public annoyance and is against the law",
-      "typical: a public nuisance, declared a nuisance, a noise nuisance, a legal nuisance, nuisance behaviour NOT for: nuisance for any crime that causes physical harm (use crime or assault) | both (countable, uncountable)",
-      [
-        "The council said the loud club was a public nuisance.",
-        "The court ruled that the smoke from the factory was a nuisance."
-      ]
-    ]
-  ],
-  "number": [
-    [
-      "noun",
-      "a word or sign that shows an exact amount, such as 1, 7 or 200",
-      "typical: an even number, an odd number, add the numbers, a round number, a high number NOT for: number for a letter of the alphabet | countable",
-      [
-        "Seven is my lucky number.",
-        "Add these three numbers together and tell me the answer."
-      ]
-    ],
-    [
-      "noun",
-      "a set of numbers that identifies a phone, a bus, a house, an account or a person",
-      "typical: a phone number, a house number, the wrong number, a bus number, an account number NOT for: number for a name | countable",
-      [
-        "Can I have your phone number, please?",
-        "You need to take the number 12 bus to the station."
-      ]
-    ],
-    [
-      "noun",
-      "how many people or things there are, an amount that you can count",
-      "typical: a large number of, the number of, a number of, a small number, in number NOT for: number for an amount you cannot count, such as water or time | countable (the number of + singular verb; a number of + plural verb)",
-      [
-        "A large number of people came to the meeting.",
-        "The number of students in our class has grown this year."
-      ]
-    ],
-    [
-      "noun",
-      "numbers: how many people there are in a group, especially visitors, members or customers",
-      "typical: visitor numbers, student numbers, falling numbers, growing numbers, in large numbers NOT for: numbers for the figures you write in maths | countable (plural only)",
-      [
-        "Visitor numbers go up every summer.",
-        "Birds come to the lake in large numbers in autumn."
-      ]
-    ],
-    [
-      "noun",
-      "a piece of music or a song that is sung or played in a show",
-      "typical: a dance number, a musical number, a popular number, sing a number, the opening number NOT for: number for a whole album | countable",
-      [
-        "The band played three numbers before the break.",
-        "Her best number in the show was a slow love song."
-      ]
-    ]
-  ],
-  "nun": [
-    [
-      "noun",
-      "a woman who is a member of a religious group and lives with other women in a convent",
-      "typical: become a nun, a Catholic nun, a nun's habit, a convent of nuns, a retired nun NOT for: nun for a woman priest (use priest or minister) | countable",
-      [
-        "She decided to become a nun when she was twenty.",
-        "The nuns run a small school next to the convent."
-      ]
-    ]
-  ],
-  "nurse": [
-    [
-      "noun",
-      "a person whose job is to look after people who are ill or hurt, usually in a hospital",
-      "typical: a school nurse, a night nurse, a male nurse, a trained nurse, call the nurse NOT for: nurse for a doctor | countable",
-      [
-        "The nurse took my temperature and checked my blood pressure.",
-        "My sister works as a nurse in a children's hospital."
-      ]
-    ],
-    [
-      "noun",
-      "an old-fashioned word for a woman who is paid to look after a young child",
-      "typical: a children's nurse, the baby's nurse, hire a nurse, a family nurse, an old nurse NOT for: nurse for a modern babysitter or nanny | countable (old-fashioned)",
-      [
-        "In the old story, the baby was left with the nurse.",
-        "The family kept a nurse for the children until they started school."
-      ]
-    ]
-  ],
-  "nursery": [
-    [
-      "noun",
-      "a place where young children are looked after during the day while their parents are at work",
-      "typical: send a child to nursery, a nursery teacher, a day nursery, a nursery place, a nursery worker NOT for: nursery for a school for older children (use school) | countable",
-      [
-        "Their daughter goes to nursery three days a week.",
-        "The nursery opens at seven in the morning."
-      ]
-    ],
-    [
-      "noun",
-      "a place where young plants and trees are grown and sold",
-      "typical: a plant nursery, a garden nursery, a tree nursery, buy roses at a nursery, a nursery owner NOT for: nursery for a large farm that grows food (use farm) | countable",
-      [
-        "We bought two apple trees at the nursery near our village.",
-        "The nursery sells flowers, herbs and young bushes."
-      ]
-    ],
-    [
-      "noun",
-      "a room in a house for a baby (old-fashioned)",
-      "typical: paint the nursery, a baby's nursery, the nursery wall, a nursery with toys, get the nursery ready NOT for: nursery for any child's bedroom (use bedroom) | countable",
-      [
-        "They painted the nursery yellow before the baby was born.",
-        "The nursery was full of soft toys and books."
-      ]
-    ]
-  ],
-  "nursing": [
-    [
-      "noun",
-      "the job or skill of looking after people who are ill, injured or old",
-      "typical: study nursing, a nursing career, the nursing profession, nursing staff, a nursing degree NOT for: nursing for feeding a baby (use breastfeeding) | uncountable",
-      [
-        "She is studying nursing at university.",
-        "Nursing is a hard job, but it is also rewarding."
-      ]
-    ]
-  ],
-  "nut": [
-    [
-      "noun",
-      "a dry fruit with a hard shell that grows on a tree and that you can eat",
-      "typical: crack a nut, roasted nuts, a handful of nuts, a brazil nut, a nut allergy NOT for: nut for soft fruit or a vegetable (use fruit or vegetable) | countable",
-      [
-        "The squirrel carried a nut up the tree.",
-        "My brother has a nut allergy, so he cannot eat this cake."
-      ]
-    ],
-    [
-      "noun",
-      "a small piece of metal with a hole in the middle that is screwed onto a bolt",
-      "typical: tighten a nut, loosen a nut, a nut and bolt, a wheel nut, a rusty nut NOT for: nut for a long metal pin with a point (use nail or screw) | countable",
-      [
-        "He tightened the nut with a spanner.",
-        "One nut was missing from the wheel."
-      ]
-    ],
-    [
-      "noun",
-      "someone who is extremely interested in a particular subject or activity (informal)",
-      "typical: a fitness nut, a football nut, a health nut, a film nut, a computer nut NOT for: nut for a person who studies a subject at university (use student or scholar) | countable",
-      [
-        "My uncle is a real football nut and never misses a match.",
-        "She is a health nut who only eats organic food."
-      ]
-    ],
-    [
-      "noun",
-      "a person who is crazy or behaves in a strange way (informal)",
-      "typical: a complete nut, some kind of nut, a dangerous nut, call someone a nut, a nut on the road NOT for: nut for a person who is ill and needs help (use patient); it can be rude | countable",
-      [
-        "Some nut drove through the red light at top speed.",
-        "Everyone thought he was a nut because he talked to the trees."
-      ]
-    ]
-  ],
-  "nutrient": [
-    [
-      "noun",
-      "a chemical or food that plants, animals or people need to live and grow",
-      "typical: essential nutrients, rich in nutrients, absorb nutrients, soil nutrients, a source of nutrients NOT for: nutrient for a medicine that cures an illness (use drug or medicine) | countable",
-      [
-        "Green vegetables are rich in nutrients.",
-        "The roots take nutrients from the soil."
-      ]
-    ]
-  ],
-  "nutrition": [
-    [
-      "noun",
-      "the food that you eat and how it helps your body to stay healthy and grow",
-      "typical: good nutrition, poor nutrition, proper nutrition, a lack of nutrition, nutrition for children NOT for: nutrition for the food itself (use food) | uncountable",
-      [
-        "Good nutrition is important for growing children.",
-        "The nurse gave us advice about nutrition during pregnancy."
-      ]
-    ],
-    [
-      "noun",
-      "the study of food and how it affects people's health",
-      "typical: study nutrition, a nutrition expert, a nutrition course, a nutrition label, a nutrition degree NOT for: nutrition for a healthy diet plan only (use diet) | uncountable",
-      [
-        "She is studying nutrition at university.",
-        "A nutrition expert spoke to the class about sugar."
-      ]
-    ]
-  ],
-  "nylon": [
-    [
-      "noun",
-      "a strong artificial material that is used to make clothes, rope, bags and plastic things",
-      "typical: nylon fabric, a nylon rope, a nylon jacket, made of nylon, nylon thread NOT for: nylon for a natural material such as cotton or wool (use cotton or wool) | uncountable",
-      [
-        "The tent is made of strong nylon.",
-        "He wore a thin nylon jacket in the rain."
-      ]
-    ],
-    [
-      "noun",
-      "nylons: women's thin stockings that are made of nylon; old-fashioned",
-      "typical: a pair of nylons, put on nylons, a hole in her nylons, black nylons, wear nylons NOT for: nylons for modern thick socks (use socks) | countable (plural only)",
-      [
-        "She put on her best nylons for the party.",
-        "My grandmother kept a pair of nylons in her bag."
-      ]
-    ]
+ "n": [
+  [
+   "noun",
+   "a common nonmetallic element that is normally a colorless odorless tasteless inert diatomic gas; constitutes 78 percent of the atmosphere by volume; a constituent of all living tissues"
+  ],
+  [
+   "noun",
+   "the cardinal compass point that is at 0 or 360 degrees"
+  ],
+  [
+   "noun",
+   "a unit of force equal to the force that imparts an acceleration of 1 m/sec/sec to a mass of 1 kilogram; equal to 100,000 dynes"
   ]
+ ],
+ "na": [
+  [
+   "noun",
+   "a silvery soft waxy metallic element of the alkali metal group; occurs abundantly in natural compounds (especially in salt water); burns with a yellow flame and reacts violently in water; occurs in sea water and in the mineral halite (rock salt)"
+  ]
+ ],
+ "nail": [
+  [
+   "noun",
+   "a thin pointed piece of metal that you hit with a hammer to join things together",
+   "typical: hammer a nail, a rusty nail, drive a nail, a nail in the wall, a box of nails NOT for: nail for a screw, which is turned | countable",
+   [
+    "He hammered a nail into the wall to hang the picture.",
+    "There was a rusty nail in the old board."
+   ]
+  ],
+  [
+   "noun",
+   "the hard smooth layer on the end of a finger or toe",
+   "typical: bite your nails, cut your nails, long nails, paint your nails, nail polish NOT for: nail for the claw of an animal (use claw) | countable",
+   [
+    "She paints her nails red every Saturday.",
+    "Stop biting your nails; it is a bad habit."
+   ]
+  ],
+  [
+   "verb",
+   "attach something somewhere by means of nails"
+  ]
+ ],
+ "nails": [
+  [
+   "noun",
+   "horny plate covering and protecting part of the dorsal surface of the digits"
+  ],
+  [
+   "noun",
+   "a thin pointed piece of metal that is hammered into materials as a fastener"
+  ],
+  [
+   "noun",
+   "a former unit of length for cloth equal to 1/16 of a yard"
+  ]
+ ],
+ "naked": [
+  [
+   "adjective",
+   "completely unclothed"
+  ],
+  [
+   "adjective",
+   "having no protecting or concealing cover; - Shakespeare"
+  ],
+  [
+   "adjective",
+   "(of the eye or ear e.g.) without the aid of an optical or acoustical device or instrument"
+  ]
+ ],
+ "name": [
+  [
+   "noun",
+   "the word or words that someone is called",
+   "typical: my name, first name, last name, what's your name, a common name NOT for: name for a number or a title | countable",
+   [
+    "My name is Alessandro, after my grandfather.",
+    "Please write your name at the top of the page."
+   ]
+  ],
+  [
+   "noun",
+   "what a thing, a place or an organization is called",
+   "typical: the name of the street, the name of the company, change the name, a new name, the name for NOT for: name for a description of something | countable",
+   [
+    "What is the name of this street?",
+    "The name of the company has changed."
+   ]
+  ],
+  [
+   "noun",
+   "the opinion that people have about a person or an organization (its reputation)",
+   "typical: a good name, a bad name, make a name for yourself, clear your name, a name for quality NOT for: name for a title of a job | countable (singular)",
+   [
+    "The restaurant got a bad name for slow service.",
+    "He quickly made a name for himself as a painter."
+   ]
+  ],
+  [
+   "noun",
+   "a person, a company or a product that is very famous",
+   "typical: a big name, a famous name, a household name, the biggest names in music, a well-known name NOT for: name for any ordinary person | countable",
+   [
+    "Some of the biggest names in show business were at the party.",
+    "The little shop became a household name."
+   ]
+  ],
+  [
+   "verb",
+   "to give someone or something a particular name",
+   "typical: name a baby, a street, name someone after NOT for: officially choosing someone",
+   [
+    "We named our daughter Sarah.",
+    "He was named after his father."
+   ]
+  ],
+  [
+   "verb",
+   "to say what the name of someone or something is, especially officially",
+   "typical: name a suspect, a victim NOT for: giving a name to a baby",
+   [
+    "The two victims have not yet been named.",
+    "She refused to name the people involved."
+   ]
+  ],
+  [
+   "verb",
+   "to officially choose someone or something, especially for an important job or prize",
+   "typical: name someone captain, as manager NOT for: giving a baby a name",
+   [
+    "Quinn has been named as the new team manager.",
+    "The film was named best foreign film."
+   ]
+  ]
+ ],
+ "named": [
+  [
+   "verb",
+   "assign a specified (usually proper) proper name to"
+  ],
+  [
+   "verb",
+   "give the name or identifying characteristics of; refer to by name or some other identifying characteristic property"
+  ],
+  [
+   "verb",
+   "charge with a function; charge to be"
+  ]
+ ],
+ "namely": [
+  [
+   "adverb",
+   "as follows"
+  ]
+ ],
+ "names": [
+  [
+   "noun",
+   "verbal abuse; a crude substitute for argument"
+  ],
+  [
+   "noun",
+   "a language unit by which a person or thing is known"
+  ],
+  [
+   "noun",
+   "a person's reputation"
+  ]
+ ],
+ "nancy": [
+  [
+   "noun",
+   "a city in northeastern France in Lorraine"
+  ]
+ ],
+ "nanotechnology": [
+  [
+   "noun",
+   "the science of making and using extremely small machines and materials",
+   "typical: nanotechnology research, advances in nanotechnology, medical nanotechnology, a nanotechnology company, develop nanotechnology NOT for: nanotechnology for any normal computer or phone (use electronics or technology) | uncountable",
+   [
+    "Scientists hope nanotechnology will bring new ways to treat cancer.",
+    "She is studying nanotechnology at university."
+   ]
+  ]
+ ],
+ "nap": [
+  [
+   "noun",
+   "a short sleep, especially during the day",
+   "typical: take a nap, have a nap, an afternoon nap, a short nap, a power nap NOT for: nap for a full night's sleep (use sleep) | countable",
+   [
+    "The baby usually takes a nap after lunch.",
+    "I had a quick nap before the evening meeting."
+   ]
+  ]
+ ],
+ "narrative": [
+  [
+   "noun",
+   "a description of events in a story, or the story itself, especially in a book",
+   "typical: the narrative of, a first-person narrative, a historical narrative, a clear narrative, follow the narrative NOT for: narrative for a short everyday message (use message or note) | countable",
+   [
+    "The narrative follows a young woman across Africa.",
+    "Her book is a personal narrative of life during the war."
+   ]
+  ],
+  [
+   "noun",
+   "the process or skill of telling a story",
+   "typical: narrative skill, a gift for narrative, narrative structure, narrative technique, strong narrative NOT for: narrative for the person who tells the story (use narrator) | uncountable",
+   [
+    "The writer's gift for narrative kept readers turning the pages.",
+    "The film is weak in narrative but beautiful to look at."
+   ]
+  ],
+  [
+   "adjective",
+   "consisting of or characterized by the telling of a story"
+  ]
+ ],
+ "narrator": [
+  [
+   "noun",
+   "the person who tells the story in a book, a play or a poem",
+   "typical: the narrator of the story, a first-person narrator, an unreliable narrator, the narrator says, a young narrator NOT for: narrator for the author of the book (use author or writer) | countable",
+   [
+    "The narrator of the novel is a young girl.",
+    "In the first chapter, the narrator describes her childhood home."
+   ]
+  ],
+  [
+   "noun",
+   "the person who describes or explains what is happening in a film or television programme, usually without being seen",
+   "typical: the voice of the narrator, a TV narrator, a documentary narrator, a deep voice narrator, the narrator explains NOT for: narrator for an actor who is seen on the screen (use actor or presenter) | countable",
+   [
+    "The narrator of the nature film has a calm, deep voice.",
+    "A famous actor was the narrator of the documentary."
+   ]
+  ]
+ ],
+ "narrow": [
+  [
+   "verb",
+   "to make something narrower, or to become narrower",
+   "typical: narrow your eyes, a road, river, path, gap narrows NOT for: making something shorter in length",
+   [
+    "He narrowed his eyes and looked at the sign.",
+    "The path narrows near the top of the hill."
+   ]
+  ],
+  [
+   "verb",
+   "if a range, difference or gap narrows, or if something narrows it, it becomes smaller",
+   "typical: narrow a gap, lead, choice, range, field, margin NOT for: physical width",
+   [
+    "The gap between rich and poor has started to narrow.",
+    "Choices narrowed once the deadline passed."
+   ]
+  ],
+  [
+   "adjective",
+   "not wide"
+  ],
+  [
+   "adjective",
+   "limited in size or scope"
+  ]
+ ],
+ "nasa": [
+  [
+   "noun",
+   "an independent agency of the United States government responsible for aviation and spaceflight"
+  ]
+ ],
+ "nashville": [
+  [
+   "noun",
+   "capital of the state of Tennessee; located in the north central part of the state on the Cumberland River; known for country music"
+  ]
+ ],
+ "nasty": [
+  [
+   "adjective",
+   "offensive or even (of persons) malicious; ; ; ; ; ; - Ezra Pound"
+  ],
+  [
+   "adjective",
+   "exasperatingly difficult to handle or circumvent"
+  ],
+  [
+   "adjective",
+   "characterized by obscenity"
+  ]
+ ],
+ "nation": [
+  [
+   "noun",
+   "a country, especially when you think of its people and its social or economic life",
+   "typical: the whole nation, an independent nation, a leading nation, address the nation, a democratic nation NOT for: nation for a small town or a region | countable",
+   [
+    "The president spoke to the nation on the radio.",
+    "Japan is one of the world's leading industrial nations."
+   ]
+  ],
+  [
+   "noun",
+   "a large group of people of the same race, language and history who live in one area",
+   "typical: the Cherokee nation, a proud nation, a nation without a state, an ancient nation, the Navajo Nation NOT for: nation for any small group of friends | countable",
+   [
+    "The Cherokee nation has its own history and traditions.",
+    "They fought to build a nation for their people."
+   ]
+  ]
+ ],
+ "national": [
+  [
+   "adjective",
+   "of or relating to or belonging to a nation or country"
+  ],
+  [
+   "adjective",
+   "limited to or in the interests of a particular nation"
+  ],
+  [
+   "adjective",
+   "concerned with or applicable to or belonging to an entire nation or country"
+  ]
+ ],
+ "nationalism": [
+  [
+   "noun",
+   "a strong feeling of love for your own country, often with the belief that it is better than other countries",
+   "typical: growing nationalism, extreme nationalism, a sense of nationalism, rise of nationalism, economic nationalism NOT for: nationalism for simple pride in a sports team (use pride or support) | uncountable",
+   [
+    "Strong nationalism grew in the country after the war.",
+    "Some people fear that nationalism can lead to conflict."
+   ]
+  ],
+  [
+   "noun",
+   "the desire of a group of people with the same history or language to have their own independent country",
+   "typical: Scottish nationalism, Irish nationalism, Catalan nationalism, regional nationalism, a nationalism movement NOT for: nationalism for the wish to move to another country (use emigration) | uncountable",
+   [
+    "Scottish nationalism has been an important part of the politics of Britain.",
+    "The region's nationalism led to calls for a vote on independence."
+   ]
+  ]
+ ],
+ "nationality": [
+  [
+   "noun",
+   "the legal fact of belonging to a particular country as a citizen",
+   "typical: have British nationality, dual nationality, a person of French nationality, change nationality, apply for nationality NOT for: nationality for the country where you were born (use place of birth) | both (countable, uncountable)",
+   [
+    "She has Brazilian nationality, although she lives in Spain.",
+    "You must show your passport to prove your nationality."
+   ]
+  ],
+  [
+   "noun",
+   "a group of people who share the same origin, history or language, often within a larger country",
+   "typical: different nationalities, many nationalities, people of all nationalities, students of mixed nationalities, a minority nationality NOT for: nationality for a religion or a job (use religion or profession) | countable",
+   [
+    "Over thirty nationalities are represented at our university.",
+    "The country is home to several nationalities, each with its own language."
+   ]
+  ]
+ ],
+ "nations": [
+  [
+   "noun",
+   "a politically organized body of people under a single government"
+  ],
+  [
+   "noun",
+   "the people who live in a nation or country"
+  ],
+  [
+   "noun",
+   "United States prohibitionist who raided saloons and destroyed bottles of liquor with a hatchet (1846-1911)"
+  ]
+ ],
+ "nationwide": [
+  [
+   "adjective",
+   "occurring or extending throughout a country or nation"
+  ],
+  [
+   "adverb",
+   "extending throughout an entire nation"
+  ]
+ ],
+ "native": [
+  [
+   "noun",
+   "an indigenous person who was born in a particular place"
+  ],
+  [
+   "adjective",
+   "characteristic of or existing by virtue of geographic origin"
+  ],
+  [
+   "adjective",
+   "belonging to one by birth"
+  ]
+ ],
+ "nato": [
+  [
+   "noun",
+   "an international organization created in 1949 by the North Atlantic Treaty for purposes of collective security"
+  ]
+ ],
+ "natural": [
+  [
+   "adjective",
+   "in accordance with nature; relating to or concerning nature"
+  ],
+  [
+   "adjective",
+   "existing in or produced by nature; not artificial or imitation"
+  ],
+  [
+   "adjective",
+   "existing in or in conformity with nature or the observable world; neither supernatural nor magical"
+  ]
+ ],
+ "naturally": [
+  [
+   "adverb",
+   "as might be expected"
+  ],
+  [
+   "adverb",
+   "according to nature; by natural means; without artificial help"
+  ],
+  [
+   "adverb",
+   "through inherent nature"
+  ]
+ ],
+ "nature": [
+  [
+   "noun",
+   "everything in the physical world that people do not control, such as wild plants and animals, earth and the weather",
+   "typical: the beauty of nature, the forces of nature, in nature, love of nature, protect nature NOT for: nature for a garden or a park made by people | uncountable",
+   [
+    "We grew up in the countryside, surrounded by the beauty of nature.",
+    "These materials are found in nature."
+   ]
+  ],
+  [
+   "noun",
+   "someone's character, the way they usually behave",
+   "typical: a happy nature, a kind nature, by nature, human nature, a gentle nature NOT for: nature for someone's mood on one day | both",
+   [
+    "She has a very friendly nature.",
+    "It is not in Jane's nature to lie."
+   ]
+  ],
+  [
+   "noun",
+   "the qualities or features that something has",
+   "typical: the nature of the problem, the exact nature of, the true nature, the changing nature of, temporary in nature NOT for: nature for the weather or the natural world | countable (singular)",
+   [
+    "They asked a lot of questions about the nature of our work.",
+    "The exact nature of the problem is not yet clear."
+   ]
+  ],
+  [
+   "noun",
+   "a particular kind of thing (of this nature, of a certain nature)",
+   "typical: of a personal nature, of a political nature, of this nature, of that nature, of a practical nature NOT for: nature for the character of a person | countable (singular)",
+   [
+    "I never trouble myself with questions of that nature.",
+    "The questions were of a personal nature."
+   ]
+  ]
+ ],
+ "nausea": [
+  [
+   "noun",
+   "the unpleasant feeling in your stomach that makes you think you are going to be sick",
+   "typical: feel nausea, a feeling of nausea, nausea and vomiting, a wave of nausea, cause nausea NOT for: nausea for feeling afraid or very tired (use fear or exhaustion) | uncountable",
+   [
+    "The smell of the fish made her feel a wave of nausea.",
+    "Some medicines can cause headaches and nausea."
+   ]
+  ]
+ ],
+ "naval": [
+  [
+   "adjective",
+   "connected with or belonging to or used in a navy"
+  ]
+ ],
+ "navigation": [
+  [
+   "noun",
+   "the science or job of finding the way when you travel from one place to another, for example by ship or plane",
+   "typical: satellite navigation, a navigation system, navigation skills, an instrument of navigation, air navigation NOT for: navigation for the driver's skill in only driving a car (use driving) | uncountable",
+   [
+    "The pilot used a computer for navigation across the sea.",
+    "Many cars now have a satellite navigation system."
+   ]
+  ],
+  [
+   "noun",
+   "the act of sailing a ship along a river or other area of water",
+   "typical: navigation on the river, safe navigation, open to navigation, a navigation channel, difficult navigation NOT for: navigation for swimming across water (use swimming) | uncountable",
+   [
+    "Navigation is hard on the river when the water is low.",
+    "The canal was built to improve navigation inland."
+   ]
+  ],
+  [
+   "noun",
+   "the way in which you move between pages or parts of a website or app",
+   "typical: easy navigation, website navigation, a navigation bar, a navigation menu, simple navigation NOT for: navigation for the design of the page (use layout) | uncountable",
+   [
+    "The new app has very simple navigation.",
+    "Good navigation helps visitors find what they need on the site."
+   ]
+  ]
+ ],
+ "navy": [
+  [
+   "noun",
+   "an organization of military vessels belonging to a country and available for sea warfare"
+  ],
+  [
+   "noun",
+   "a dark shade of blue"
+  ],
+  [
+   "noun",
+   "the navy of the United States of America; the agency that maintains and trains and equips combat-ready naval forces"
+  ]
+ ],
+ "nazi": [
+  [
+   "noun",
+   "a German member of Adolf Hitler's political party"
+  ],
+  [
+   "adjective",
+   "relating to or consistent with or typical of the ideology and practice of Nazism or the Nazis"
+  ],
+  [
+   "adjective",
+   "relating to a form of socialism"
+  ]
+ ],
+ "nazis": [
+  [
+   "noun",
+   "a German member of Adolf Hitler's political party"
+  ],
+  [
+   "noun",
+   "derogatory term for a person who is fanatically dedicated to, or seeks to control, some activity, practice, etc."
+  ]
+ ],
+ "nc": [
+  [
+   "noun",
+   "a state in southeastern United States; one of the original 13 colonies"
+  ]
+ ],
+ "ne": [
+  [
+   "noun",
+   "a colorless odorless gaseous element that give a red glow in a vacuum tube; one of the six inert gasses; occurs in the air in small amounts"
+  ],
+  [
+   "noun",
+   "the compass point midway between north and east; at 45 degrees"
+  ],
+  [
+   "noun",
+   "a midwestern state on the Great Plains"
+  ]
+ ],
+ "near": [
+  [
+   "verb",
+   "move towards"
+  ],
+  [
+   "adjective",
+   "not far distant in time or space or degree or circumstances"
+  ],
+  [
+   "adverb",
+   "near in time or place or relationship"
+  ]
+ ],
+ "nearby": [
+  [
+   "adjective",
+   "close at hand"
+  ],
+  [
+   "adverb",
+   "not far away in relative terms"
+  ]
+ ],
+ "nearest": [
+  [
+   "adjective",
+   "not far distant in time or space or degree or circumstances"
+  ],
+  [
+   "adjective",
+   "being on the left side"
+  ],
+  [
+   "adjective",
+   "closely resembling the genuine article"
+  ]
+ ],
+ "nearly": [
+  [
+   "adverb",
+   "(of actions or states) slightly short of or not quite accomplished; all but"
+  ],
+  [
+   "adverb",
+   "in a close manner"
+  ]
+ ],
+ "neat": [
+  [
+   "adjective",
+   "clean or organized"
+  ],
+  [
+   "adjective",
+   "showing care in execution"
+  ],
+  [
+   "adjective",
+   "free from what is tawdry or unbecoming"
+  ]
+ ],
+ "nebraska": [
+  [
+   "noun",
+   "a midwestern state on the Great Plains"
+  ]
+ ],
+ "necessarily": [
+  [
+   "adverb",
+   "in an essential manner"
+  ],
+  [
+   "adverb",
+   "in such a manner as could not be otherwise"
+  ],
+  [
+   "adverb",
+   "as a highly likely consequence"
+  ]
+ ],
+ "necessary": [
+  [
+   "noun",
+   "anything indispensable"
+  ],
+  [
+   "adjective",
+   "absolutely essential"
+  ],
+  [
+   "adjective",
+   "unavoidably determined by prior circumstances"
+  ]
+ ],
+ "necessity": [
+  [
+   "noun",
+   "something that you must have in order to live or to do something",
+   "typical: a basic necessity, the bare necessities, an absolute necessity, daily necessities, necessities of life NOT for: necessity for something nice but not needed (use luxury or extra) | countable",
+   [
+    "Water is a basic necessity of life.",
+    "For many people today a phone is a necessity, not a luxury."
+   ]
+  ],
+  [
+   "noun",
+   "the fact that something is needed or has to be done",
+   "typical: the necessity of, the necessity for, out of necessity, no necessity, economic necessity NOT for: necessity for a wish or a desire (use wish) | uncountable",
+   [
+    "She explained the necessity of wearing a helmet.",
+    "We moved to the city out of necessity, not choice."
+   ]
+  ],
+  [
+   "noun",
+   "something that has to happen, even if you do not like it",
+   "typical: a necessity, a sad necessity, an unpleasant necessity, a regrettable necessity, a harsh necessity NOT for: necessity for something that is nice to do (use pleasure) | countable (usually singular)",
+   [
+    "Cutting costs was a painful necessity for the company.",
+    "Long meetings are a necessity in this job."
+   ]
+  ]
+ ],
+ "neck": [
+  [
+   "noun",
+   "the part of your body that joins your head to your shoulders",
+   "typical: a long neck, a stiff neck, a sore neck, break your neck, put your arms around his neck NOT for: neck for the inside of the throat (use throat) | countable",
+   [
+    "She wore a gold chain around her neck.",
+    "I have a stiff neck after sleeping on the sofa."
+   ]
+  ],
+  [
+   "noun",
+   "the part of a piece of clothing that goes around your neck",
+   "typical: a V-neck sweater, a round neck, a polo neck, a high neck, the neck of the shirt NOT for: neck for the body part (use sense 1) | countable",
+   [
+    "I like sweaters with a round neck.",
+    "The neck of this shirt is too tight."
+   ]
+  ],
+  [
+   "noun",
+   "the narrow part of something, usually at the top",
+   "typical: the neck of a bottle, the neck of a guitar, the neck of a vase, hold it by the neck, a long neck NOT for: neck for the body part (use sense 1) | countable",
+   [
+    "He held the bottle by the neck.",
+    "The neck of the guitar is made of wood."
+   ]
+  ]
+ ],
+ "necklace": [
+  [
+   "noun",
+   "a piece of jewellery that you wear around your neck, such as a chain or a string of beads",
+   "typical: a gold necklace, a pearl necklace, wear a necklace, a silver necklace, a beaded necklace NOT for: necklace for a scarf or tie worn around the neck (use scarf) | countable",
+   [
+    "She wore a thin silver necklace with a small heart.",
+    "He gave his wife a pearl necklace for her birthday."
+   ]
+  ]
+ ],
+ "need": [
+  [
+   "noun",
+   "a condition requiring relief"
+  ],
+  [
+   "verb",
+   "to have to have something or someone because you cannot do something, continue or exist without them",
+   "typical: need money, help, a car NOT for: wanting something",
+   [
+    "Plants need light in order to survive.",
+    "You don't really need a car."
+   ]
+  ],
+  [
+   "verb",
+   "to feel that you want something very much",
+   "typical: I need a drink, a break NOT for: objects required to live",
+   [
+    "I need a drink.",
+    "If you need anything, just say."
+   ]
+  ],
+  [
+   "verb",
+   "used to say that someone should or has to do something",
+   "typical: need to do something NOT for: needing an object",
+   [
+    "He needs to see a doctor straight away.",
+    "You need to let me know by Monday."
+   ]
+  ]
+ ],
+ "needed": [
+  [
+   "verb",
+   "require as useful, just, or proper"
+  ],
+  [
+   "verb",
+   "have need of"
+  ],
+  [
+   "adjective",
+   "necessary for relief or supply"
+  ]
+ ],
+ "needing": [
+  [
+   "verb",
+   "require as useful, just, or proper"
+  ],
+  [
+   "verb",
+   "have need of"
+  ],
+  [
+   "verb",
+   "have or feel a need for"
+  ]
+ ],
+ "needle": [
+  [
+   "noun",
+   "the leaf of a conifer"
+  ],
+  [
+   "noun",
+   "a slender pointer for indicating the reading on the scale of a measuring instrument"
+  ],
+  [
+   "noun",
+   "a sharp pointed implement (usually steel)"
+  ]
+ ],
+ "needs": [
+  [
+   "noun",
+   "a condition requiring relief"
+  ],
+  [
+   "noun",
+   "anything that is necessary but lacking"
+  ],
+  [
+   "noun",
+   "the psychological feature that arouses an organism to action toward a desired goal; the reason for the action; that which gives purpose and direction to behavior"
+  ]
+ ],
+ "negative": [
+  [
+   "noun",
+   "a reply of denial"
+  ],
+  [
+   "adjective",
+   "characterized by or displaying negation or denial or opposition or resistance; having no positive features"
+  ],
+  [
+   "adjective",
+   "expressing or consisting of a negation or refusal or denial"
+  ]
+ ],
+ "negativity": [
+  [
+   "noun",
+   "a way of thinking in which you see only the bad side of things and expect bad results",
+   "typical: a lot of negativity, spread negativity, avoid negativity, a culture of negativity, full of negativity NOT for: negativity for a negative number or result in maths or a test (use negative) | uncountable",
+   [
+    "I try to stay away from people who bring so much negativity into the room.",
+    "Online comments are often full of negativity."
+   ]
+  ]
+ ],
+ "neglect": [
+  [
+   "verb",
+   "to fail to look after someone or something properly",
+   "typical: neglect a child/garden/building (often passive) NOT for: deliberately destroying something",
+   [
+    "He neglected his garden for years.",
+    "The old house has been badly neglected."
+   ]
+  ],
+  [
+   "verb",
+   "to pay too little attention to something",
+   "typical: neglect your duty/responsibilities/studies NOT for: paying careful attention",
+   [
+    "Historians have neglected this period of history.",
+    "She was accused of neglecting her duties."
+   ]
+  ],
+  [
+   "verb",
+   "to fail to do something, usually because you forgot or did not think it important",
+   "typical: neglect to do sth (formal) NOT for: refusing loudly to do something",
+   [
+    "He neglected to mention that he was leaving.",
+    "They neglected to lock the door."
+   ]
+  ]
+ ],
+ "negligence": [
+  [
+   "noun",
+   "failure to take enough care over something that you are responsible for, so that damage or harm happens",
+   "typical: medical negligence, criminal negligence, gross negligence, guilty of negligence, sue for negligence NOT for: negligence for a small mistake that harms nobody (use carelessness or mistake) | uncountable",
+   [
+    "The hospital was sued for negligence after the operation.",
+    "The fire was caused by the owner's negligence."
+   ]
+  ]
+ ],
+ "negotiate": [
+  [
+   "verb",
+   "to discuss something with other people in order to reach an agreement, especially in business or politics",
+   "typical: negotiate a deal, contract, peace, price, salary, with sb NOT for: arguing without trying to agree",
+   [
+    "Union leaders negotiated a shorter working week.",
+    "The government refused to negotiate with the group."
+   ]
+  ],
+  [
+   "verb",
+   "to succeed in getting past or over a difficult place on a road, path or similar route",
+   "typical: negotiate a bend, corner, obstacle, slope, rapids NOT for: agreeing something in talks",
+   [
+    "The driver carefully negotiated the narrow bend.",
+    "The climbers negotiated a steep icy slope."
+   ]
+  ]
+ ],
+ "negotiation": [
+  [
+   "noun",
+   "official discussions in which people try to reach an agreement, for example about a contract, a price or a peace deal",
+   "typical: peace negotiations, pay negotiations, enter into negotiations, break down negotiations, by negotiation NOT for: negotiation for an ordinary friendly chat (use conversation or talk) | both (often plural)",
+   [
+    "The two companies are in negotiations about a new contract.",
+    "The strike ended after long negotiations between the union and the bosses."
+   ]
+  ]
+ ],
+ "negotiations": [
+  [
+   "noun",
+   "a discussion intended to produce an agreement"
+  ],
+  [
+   "noun",
+   "the activity or business of negotiating an agreement; coming to terms"
+  ]
+ ],
+ "negro": [
+  [
+   "noun",
+   "an old-fashioned word for a black person, now usually considered offensive",
+   "typical: the word Negro, old books, history texts, the Negro leagues (a historical name), a historical term NOT for: negro for describing a person today (use Black or African American; this word is offensive) | countable",
+   [
+    "Old history books sometimes use the word Negro, but it is not acceptable today.",
+    "My teacher explained why the word Negro is now considered offensive."
+   ]
+  ]
+ ],
+ "neighbor": [
+  [
+   "noun",
+   "someone who lives next to you or near you",
+   "typical: my next-door neighbor, a friendly neighbor, noisy neighbors, an elderly neighbor, a good neighbor NOT for: neighbor for a friend who lives far away | countable",
+   [
+    "One of the neighbors complained about the noise.",
+    "Our next-door neighbors will look after our cat while we're away."
+   ]
+  ],
+  [
+   "noun",
+   "a country that is next to another country",
+   "typical: a neighbor of, a neighboring country, Israel and its neighbors, our northern neighbor, close neighbors NOT for: neighbor for a country across the sea | countable",
+   [
+    "Canada is the closest neighbor of the United States.",
+    "The country has good relations with its neighbors."
+   ]
+  ],
+  [
+   "noun",
+   "someone or something that is next to another person or thing of the same type",
+   "typical: your neighbor in class, pass it to your neighbor, its neighbor, its nearest neighbor, turn to your neighbor NOT for: neighbor for a person who lives near | countable",
+   [
+    "Phil passed a note to his neighbor in class.",
+    "The old house stands beside its modern neighbor."
+   ]
+  ],
+  [
+   "verb",
+   "live or be located as a neighbor"
+  ]
+ ],
+ "neighborhood": [
+  [
+   "noun",
+   "an area of a town or city, especially one where people live",
+   "typical: a quiet neighborhood, a safe neighborhood, a wealthy neighborhood, a residential neighborhood, grow up in a neighborhood NOT for: neighborhood for a whole city (use city) | countable",
+   [
+    "She grew up in a quiet neighborhood of Boston.",
+    "The restaurant is in a nice neighborhood near the park."
+   ]
+  ],
+  [
+   "noun",
+   "the area around where you are, or the people who live there (usually the neighborhood)",
+   "typical: in the neighborhood, around the neighborhood, the whole neighborhood, a shop in the neighborhood, near the neighborhood NOT for: neighborhood for a large region | countable",
+   [
+    "Is there a bank in the neighborhood?",
+    "The noise woke up the whole neighborhood."
+   ]
+  ]
+ ],
+ "neighborhoods": [
+  [
+   "noun",
+   "a surrounding or nearby region"
+  ],
+  [
+   "noun",
+   "people living near one another"
+  ],
+  [
+   "noun",
+   "the approximate amount of something (usually used prepositionally as in `in the region of')"
+  ]
+ ],
+ "neighbors": [
+  [
+   "noun",
+   "a person who lives (or is located) near another"
+  ],
+  [
+   "noun",
+   "a nearby object of the same kind"
+  ],
+  [
+   "verb",
+   "live or be located as a neighbor"
+  ]
+ ],
+ "neighbourhood": [
+  [
+   "noun",
+   "a surrounding or nearby region"
+  ],
+  [
+   "noun",
+   "people living near one another"
+  ]
+ ],
+ "neither": [
+  [
+   "adjective",
+   "not either; not one or the other"
+  ]
+ ],
+ "nelson": [
+  [
+   "noun",
+   "English admiral who defeated the French fleets of Napoleon but was mortally wounded at Trafalgar (1758-1805)"
+  ],
+  [
+   "noun",
+   "any of several wrestling holds in which an arm is passed under the opponent's arm from behind and the hand exerts pressure on the back of the neck"
+  ]
+ ],
+ "nemesis": [
+  [
+   "noun",
+   "an enemy or rival who is very difficult or impossible to beat",
+   "typical: meet your nemesis, face your nemesis, an old nemesis, his greatest nemesis, a sporting nemesis NOT for: nemesis for a friendly competitor or a small rival (use rival) | countable (singular)",
+   [
+    "The young boxer finally faced his old nemesis in the final.",
+    "Maths has always been her nemesis at school."
+   ]
+  ],
+  [
+   "noun",
+   "a punishment that you deserve and cannot avoid (literary)",
+   "typical: face nemesis, nemesis arrives, divine nemesis, nemesis at last, a story of nemesis NOT for: nemesis for a small punishment such as a fine (use penalty) | uncountable (singular)",
+   [
+    "In the old play, the proud king meets his nemesis at the end.",
+    "The writer sees the war as a nemesis for the country's greed."
+   ]
+  ]
+ ],
+ "neo": [
+  [
+   "adjective",
+   "(used as a combining form) recent or new"
+  ]
+ ],
+ "neon": [
+  [
+   "noun",
+   "a colourless gas found in small amounts in the air, used in glass tubes to make bright coloured lights for signs",
+   "typical: a neon sign, neon lights, neon light, a neon glow, the neon of the city NOT for: neon for the light of an ordinary bulb or a torch (use light or lamp) | uncountable",
+   [
+    "A pink neon sign flashed above the door of the cafe.",
+    "The street was full of neon at night."
+   ]
+  ]
+ ],
+ "nephew": [
+  [
+   "noun",
+   "the son of your brother or sister, or the son of your husband's or wife's brother or sister",
+   "typical: my nephew, her nephew, a young nephew, uncle and nephew, favourite nephew NOT for: nephew for a cousin (the child of your aunt or uncle) | countable",
+   [
+    "My nephew is five years old and loves trains.",
+    "She bought a toy for her nephew's birthday."
+   ]
+  ]
+ ],
+ "nerve": [
+  [
+   "noun",
+   "a thin fibre in the body that carries messages between the brain and other parts of the body",
+   "typical: a nerve in the leg, nerve damage, a trapped nerve, the optic nerve, nerve pain NOT for: nerve for courage (use sense 3) | countable",
+   [
+    "The doctor said a trapped nerve was causing the pain.",
+    "The accident caused serious nerve damage in his arm."
+   ]
+  ],
+  [
+   "noun",
+   "nerves: feelings of worry or fear before something important",
+   "typical: calm your nerves, a bundle of nerves, bad nerves, steady your nerves, nerves before an exam NOT for: nerves for the body fibres (use sense 1) | countable (plural only)",
+   [
+    "I always get nerves before a test.",
+    "A cup of tea calmed her nerves."
+   ]
+  ],
+  [
+   "noun",
+   "courage and confidence in a difficult or frightening situation",
+   "typical: lose your nerve, hold your nerve, have the nerve to, it takes nerve, a test of nerve NOT for: nerve for a body part (use sense 1) | uncountable",
+   [
+    "It takes nerve to speak to a large crowd.",
+    "He lost his nerve at the last moment."
+   ]
+  ],
+  [
+   "noun",
+   "a rude or too confident attitude (spoken)",
+   "typical: what a nerve, have a nerve, such a nerve, the nerve of him, of all the nerve NOT for: nerve for bravery in a good sense (use sense 3) | countable (singular)",
+   [
+    "He has a nerve, asking me for money again!",
+    "What a nerve! She never even said thank you."
+   ]
+  ]
+ ],
+ "nerves": [
+  [
+   "noun",
+   "an uneasy psychological state"
+  ],
+  [
+   "noun",
+   "control of your emotions"
+  ],
+  [
+   "noun",
+   "any bundle of nerve fibers running to various organs and tissues of the body"
+  ]
+ ],
+ "nervous": [
+  [
+   "adjective",
+   "easily agitated"
+  ],
+  [
+   "adjective",
+   "causing or fraught with or showing anxiety"
+  ],
+  [
+   "adjective",
+   "of or relating to the nervous system"
+  ]
+ ],
+ "nest": [
+  [
+   "noun",
+   "a place that a bird makes or chooses to lay its eggs and live in",
+   "typical: a bird's nest, build a nest, leave the nest, an eagle's nest, an empty nest NOT for: nest for a cage in which a pet bird lives (use cage) | countable",
+   [
+    "The swallows built a nest under the roof.",
+    "We saw a nest with three small eggs in the tree."
+   ]
+  ],
+  [
+   "noun",
+   "a place where insects or small animals live and look after their young",
+   "typical: an ants' nest, a wasps' nest, a mouse's nest, a hornets' nest, a rabbit's nest NOT for: nest for the home of a large animal such as a bear (use den) | countable",
+   [
+    "A wasps' nest hung under the roof of the garage.",
+    "The mouse made a warm nest of paper in the cupboard."
+   ]
+  ],
+  [
+   "verb",
+   "inhabit a nest, usually after building"
+  ],
+  [
+   "verb",
+   "fit together or fit inside"
+  ]
+ ],
+ "net": [
+  [
+   "noun",
+   "the Net: the system that lets millions of computer users all over the world share information (the Internet)",
+   "typical: surf the Net, on the Net, search the Net, find it on the Net, the Net is down NOT for: net for a single website | uncountable (usually 'the Net')",
+   [
+    "Bruce spends most evenings surfing the Net.",
+    "You can find the answer on the Net."
+   ]
+  ],
+  [
+   "noun",
+   "something made of threads or wires woven across each other with spaces between them, used for catching fish, insects or animals, or for keeping insects out",
+   "typical: a fishing net, a butterfly net, a mosquito net, cast a net, a net full of fish NOT for: net for a rope | countable",
+   [
+    "The fishermen pulled in their nets.",
+    "We slept under a mosquito net."
+   ]
+  ],
+  [
+   "noun",
+   "in games such as tennis, football or hockey: the thing that players hit the ball over, or the thing behind the goal posts",
+   "typical: over the net, into the net, hit the net, the back of the net, a tennis net NOT for: net for the whole field | countable",
+   [
+    "The ball hit the top of the net.",
+    "Henry kicked the ball into the back of the net."
+   ]
+  ],
+  [
+   "adjective",
+   "remaining after all deductions"
+  ]
+ ],
+ "netherlands": [
+  [
+   "noun",
+   "a constitutional monarchy in western Europe on the North Sea; half the country lies below sea level"
+  ]
+ ],
+ "network": [
+  [
+   "noun",
+   "a system of lines, tubes, wires or roads that cross each other and are connected",
+   "typical: a rail network, a road network, a telephone network, a network of canals, a transport network NOT for: network for a single road | countable",
+   [
+    "The city has a good bus network.",
+    "Hungary's railway network is very old."
+   ]
+  ],
+  [
+   "noun",
+   "a set of computers that are connected so that they can share information",
+   "typical: a computer network, a wireless network, join a network, a home network, a network connection NOT for: network for a single computer | countable",
+   [
+    "All the office computers are on the same network.",
+    "I can't connect to the wireless network."
+   ]
+  ],
+  [
+   "noun",
+   "a group of people or organizations that are connected or work together",
+   "typical: a network of friends, a network of contacts, a support network, a social network, build a network NOT for: network for a single person | countable",
+   [
+    "It is important to build a network of professional contacts.",
+    "Her family is her main support network."
+   ]
+  ],
+  [
+   "noun",
+   "a group of radio or television stations that broadcast many of the same programmes in different places",
+   "typical: a TV network, a radio network, the big networks, a network programme, a national network NOT for: network for one single channel | countable",
+   [
+    "The four biggest TV networks showed the game.",
+    "The story was broadcast on the national radio network."
+   ]
+  ]
+ ],
+ "networking": [
+  [
+   "verb",
+   "communicate with and within a group"
+  ]
+ ],
+ "networks": [
+  [
+   "noun",
+   "an interconnected system of things or people"
+  ],
+  [
+   "noun",
+   "(broadcasting) a communication system consisting of a group of broadcasting stations that all transmit the same programs"
+  ],
+  [
+   "noun",
+   "an open fabric of string or rope or wire woven together at regular intervals"
+  ]
+ ],
+ "neurology": [
+  [
+   "noun",
+   "the scientific study of the nervous system and the diseases that affect it",
+   "typical: a neurology department, study neurology, a professor of neurology, clinical neurology, a neurology clinic NOT for: neurology for the study of the mind and behaviour (use psychology) | uncountable",
+   [
+    "She is training to be a doctor in neurology.",
+    "The hospital has a special neurology department for patients with brain problems."
+   ]
+  ]
+ ],
+ "neutral": [
+  [
+   "adjective",
+   "having no personal preference"
+  ],
+  [
+   "adjective",
+   "having only a limited ability to react chemically; chemically inactive"
+  ],
+  [
+   "adjective",
+   "not supporting or favoring either side in a war, dispute, or contest"
+  ]
+ ],
+ "neutrality": [
+  [
+   "noun",
+   "the state of not supporting either side in an argument, a war or a competition",
+   "typical: political neutrality, armed neutrality, strict neutrality, declare neutrality, maintain neutrality NOT for: neutrality for the lack of any feeling or interest at all (use indifference) | uncountable",
+   [
+    "Switzerland has kept its neutrality in wars for a long time.",
+    "A judge must show neutrality in every case."
+   ]
+  ]
+ ],
+ "neutron": [
+  [
+   "noun",
+   "a part of an atom that has no electric charge",
+   "typical: protons and neutrons, a neutron star, a free neutron, a beam of neutrons, neutron radiation NOT for: neutron for a part of an atom with a positive charge (use proton) | countable",
+   [
+    "The nucleus of the atom contains protons and neutrons.",
+    "A neutron has no electric charge."
+   ]
+  ]
+ ],
+ "nevada": [
+  [
+   "noun",
+   "a state in the southwestern United States"
+  ]
+ ],
+ "never": [
+  [
+   "adverb",
+   "not ever; at no time in the past or future"
+  ],
+  [
+   "adverb",
+   "not at all; certainly not; not in any circumstances"
+  ]
+ ],
+ "nevertheless": [
+  [
+   "adverb",
+   "despite anything to the contrary (usually following a concession)"
+  ]
+ ],
+ "new": [
+  [
+   "adjective",
+   "not of long duration; having just (or relatively recently) come into being or been made or acquired or discovered"
+  ],
+  [
+   "adjective",
+   "original and of a kind not seen before"
+  ],
+  [
+   "adjective",
+   "lacking training or experience"
+  ]
+ ],
+ "newcastle": [
+  [
+   "noun",
+   "a port city in northeastern England on the River Tyne; a center for coal exports (giving rise to the expression `carry coals to Newcastle' meaning to do something unnecessary)"
+  ]
+ ],
+ "newcomer": [
+  [
+   "noun",
+   "someone who has only recently arrived in a place or only recently started an activity",
+   "typical: a newcomer to the village, a relative newcomer, a political newcomer, a newcomer to the sport, welcome a newcomer NOT for: newcomer for a visitor who stays only a few days (use visitor) | countable",
+   [
+    "I am a newcomer to this town and do not know many people yet.",
+    "The prize for the best newcomer went to a young singer."
+   ]
+  ],
+  [
+   "noun",
+   "something that did not exist before, especially a new product or model",
+   "typical: the latest newcomer, a newcomer to the market, a newcomer to the range, a newcomer among cars, a promising newcomer NOT for: newcomer for any new object that you have just bought (use new thing) | countable",
+   [
+    "The smallest car in the range is the newest newcomer to the market.",
+    "A new shop is the latest newcomer to the street."
+   ]
+  ]
+ ],
+ "newer": [
+  [
+   "adjective",
+   "not of long duration; having just (or relatively recently) come into being or been made or acquired or discovered"
+  ],
+  [
+   "adjective",
+   "original and of a kind not seen before"
+  ],
+  [
+   "adjective",
+   "lacking training or experience"
+  ]
+ ],
+ "newest": [
+  [
+   "adjective",
+   "not of long duration; having just (or relatively recently) come into being or been made or acquired or discovered"
+  ],
+  [
+   "adjective",
+   "original and of a kind not seen before"
+  ],
+  [
+   "adjective",
+   "lacking training or experience"
+  ]
+ ],
+ "newly": [
+  [
+   "adverb",
+   "very recently"
+  ]
+ ],
+ "news": [
+  [
+   "noun",
+   "information about something that has happened recently",
+   "typical: good news, bad news, the latest news, news of, hear the news NOT for: news for a single message or a letter | uncountable",
+   [
+    "I hope to have some good news for you soon.",
+    "Everyone is shocked by the news."
+   ]
+  ],
+  [
+   "noun",
+   "reports of recent events in newspapers or on the radio or television",
+   "typical: local news, national news, the evening news, make the news, a news story NOT for: news for a newspaper | uncountable",
+   [
+    "The news from the capital is not good.",
+    "The strike was front-page news."
+   ]
+  ],
+  [
+   "noun",
+   "the news: a regular television or radio programme that gives you reports of recent events",
+   "typical: watch the news, listen to the news, on the news, the ten o'clock news, turn on the news NOT for: news for a film or a series | uncountable (always 'the news')",
+   [
+    "Let's watch the news before dinner.",
+    "I heard it on the news last night."
+   ]
+  ]
+ ],
+ "newsletter": [
+  [
+   "noun",
+   "a short report of news about a club, a company or another group, sent regularly to people who are interested",
+   "typical: a monthly newsletter, an email newsletter, subscribe to a newsletter, the school newsletter, publish a newsletter NOT for: newsletter for a daily newspaper sold in shops (use newspaper) | countable",
+   [
+    "The school sends a newsletter to parents every month.",
+    "I subscribed to a weekly newsletter about gardening."
+   ]
+  ]
+ ],
+ "newspaper": [
+  [
+   "noun",
+   "a set of large folded sheets of paper with news, articles, pictures and advertisements, sold every day or every week",
+   "typical: read a newspaper, buy a newspaper, a daily newspaper, a local newspaper, a newspaper article NOT for: newspaper for a magazine | countable",
+   [
+    "Which newspaper do you read?",
+    "I saw the story in the newspaper."
+   ]
+  ],
+  [
+   "noun",
+   "sheets of paper from old newspapers that you use for wrapping or covering things",
+   "typical: wrap in newspaper, a sheet of newspaper, old newspaper, cover the floor with newspaper, a pile of newspaper NOT for: newspaper for a new paper that you read | uncountable",
+   [
+    "Wrap the plates in newspaper so they don't break.",
+    "She put old newspaper on the table before she painted."
+   ]
+  ]
+ ],
+ "newspapers": [
+  [
+   "noun",
+   "a daily or weekly publication on folded sheets; contains news and articles and advertisements"
+  ],
+  [
+   "noun",
+   "a business firm that publishes newspapers"
+  ],
+  [
+   "noun",
+   "the physical object that is the product of a newspaper publisher"
+  ]
+ ],
+ "newton": [
+  [
+   "noun",
+   "English mathematician and physicist; remembered for developing the calculus and for his law of gravitation and his three laws of motion (1642-1727)"
+  ],
+  [
+   "noun",
+   "a unit of force equal to the force that imparts an acceleration of 1 m/sec/sec to a mass of 1 kilogram; equal to 100,000 dynes"
+  ]
+ ],
+ "next": [
+  [
+   "adjective",
+   "nearest in space or position; immediately adjoining without intervening space"
+  ],
+  [
+   "adverb",
+   "at the time or occasion immediately following"
+  ],
+  [
+   "adjective",
+   "(of elected officers) elected but not yet serving"
+  ]
+ ],
+ "nexus": [
+  [
+   "noun",
+   "a connection or a network of connections between a number of people, things or ideas",
+   "typical: a nexus of, the nexus between, a social nexus, a complex nexus, at the nexus of NOT for: nexus for a single simple link between two things (use link or connection) | countable (singular, formal)",
+   [
+    "The city is the nexus of trade between the two regions.",
+    "The report studies the nexus between poverty and poor health."
+   ]
+  ]
+ ],
+ "nhs": [
+  [
+   "noun",
+   "a state in New England; one of the original 13 colonies"
+  ]
+ ],
+ "ni": [
+  [
+   "noun",
+   "a hard malleable ductile silvery metallic element that is resistant to corrosion; used in alloys; occurs in pentlandite and smaltite and garnierite and millerite"
+  ]
+ ],
+ "nice": [
+  [
+   "adjective",
+   "pleasant or pleasing or agreeable in nature or appearance; - George Meredith"
+  ],
+  [
+   "adjective",
+   "socially or conventionally correct; refined or virtuous"
+  ],
+  [
+   "adjective",
+   "done with delicacy and skill"
+  ]
+ ],
+ "nicely": [
+  [
+   "adverb",
+   "in a nice way"
+  ]
+ ],
+ "niche": [
+  [
+   "noun",
+   "a job or activity that is just right for you, or a position where you feel comfortable",
+   "typical: find your niche, carve out a niche, have a niche, your own niche, a niche for yourself NOT for: niche for a position that is just a way to earn money (use job) | countable (singular)",
+   [
+    "After years of trying different jobs, she found her niche in teaching.",
+    "He soon found his niche in the company."
+   ]
+  ],
+  [
+   "noun",
+   "a part of the market where there is a chance to sell a particular product or service to a certain group of people",
+   "typical: a niche in the market, fill a niche, a niche market, spot a niche, a small niche NOT for: niche for the whole market (use market) | countable (singular)",
+   [
+    "The shop fills a niche by selling only organic baby clothes.",
+    "They found a niche in the market for cheap electric bikes."
+   ]
+  ],
+  [
+   "noun",
+   "a small hollow place in a wall, often made to hold a statue or an ornament",
+   "typical: a niche in the wall, a stone niche, a small niche, a niche for a statue, a niche above the door NOT for: niche for a large hole in the wall (use hole) | countable",
+   [
+    "A small statue stood in a niche above the door.",
+    "The church wall had several niches for candles."
+   ]
+  ]
+ ],
+ "nicholas": [
+  [
+   "noun",
+   "a bishop in Asia Minor who is associated with Santa Claus (4th century)"
+  ]
+ ],
+ "nick": [
+  [
+   "noun",
+   "an impression in a surface (as made by a blow)"
+  ],
+  [
+   "noun",
+   "(British slang) a prison"
+  ],
+  [
+   "noun",
+   "a small cut"
+  ]
+ ],
+ "nickel": [
+  [
+   "noun",
+   "a hard silver-white metal that is often mixed with other metals; it is a chemical element with the symbol Ni",
+   "typical: a nickel alloy, nickel plating, nickel and iron, a nickel mine, nickel ore NOT for: nickel for the metal silver (use silver) | uncountable",
+   [
+    "The pipes are made of steel with a thin layer of nickel.",
+    "Nickel is often mixed with other metals to make them stronger."
+   ]
+  ],
+  [
+   "noun",
+   "a coin in the United States or Canada that is worth five cents",
+   "typical: a nickel and a dime, pay a nickel, a shiny nickel, flip a nickel, five nickels NOT for: nickel for a coin of another country (use coin) | countable",
+   [
+    "He put a nickel in the machine.",
+    "A nickel is worth five cents."
+   ]
+  ]
+ ],
+ "nicotine": [
+  [
+   "noun",
+   "a substance in tobacco that makes it very hard for people to stop smoking",
+   "typical: nicotine addiction, a nicotine patch, nicotine gum, nicotine levels, a nicotine craving NOT for: nicotine for the whole tobacco plant or a cigarette (use tobacco or cigarette) | uncountable",
+   [
+    "Nicotine is the reason why many smokers find it hard to quit.",
+    "He chews nicotine gum when he wants a cigarette."
+   ]
+  ]
+ ],
+ "niece": [
+  [
+   "noun",
+   "the daughter of your brother or sister, or the daughter of your husband's or wife's brother or sister",
+   "typical: my niece, her niece, a young niece, nephew and niece, favourite niece NOT for: niece for a cousin (the child of your aunt or uncle) | countable",
+   [
+    "My niece is learning to play the piano.",
+    "He took his niece to the zoo on Saturday."
+   ]
+  ]
+ ],
+ "nigeria": [
+  [
+   "noun",
+   "a republic in West Africa on the Gulf of Guinea; gained independence from Britain in 1960; most populous African country"
+  ]
+ ],
+ "nigerian": [
+  [
+   "noun",
+   "a native or inhabitant of Nigeria"
+  ],
+  [
+   "adjective",
+   "of or relating to Nigeria"
+  ],
+  [
+   "adjective",
+   "of or relating to the people of Nigeria"
+  ]
+ ],
+ "night": [
+  [
+   "noun",
+   "the part of the day when it is dark and most people sleep",
+   "typical: at night, late at night, during the night, all night, last night NOT for: night for the evening before dinner | both",
+   [
+    "It rained all night.",
+    "She heard a strange noise in the night."
+   ]
+  ],
+  [
+   "noun",
+   "the time from the evening until you go to bed",
+   "typical: last night, tomorrow night, Saturday night, a night out, the night before NOT for: night for the whole day | countable",
+   [
+    "We had a really good meal last night.",
+    "There is a party at Ben's place on Saturday night."
+   ]
+  ],
+  [
+   "noun",
+   "nights: during the night, regularly or often",
+   "typical: work nights, nights only, work the night shift, sleep days, do nights NOT for: nights for the evenings of one week | countable (plural)",
+   [
+    "I work nights, so I am usually asleep during the day.",
+    "She studies nights and works days."
+   ]
+  ]
+ ],
+ "nightmare": [
+  [
+   "noun",
+   "a situation resembling a terrifying dream"
+  ],
+  [
+   "noun",
+   "a terrifying or deeply upsetting dream"
+  ]
+ ],
+ "nights": [
+  [
+   "noun",
+   "the time after sunset and before sunrise while it is dark outside"
+  ],
+  [
+   "noun",
+   "a period of ignorance or backwardness or gloom"
+  ],
+  [
+   "noun",
+   "the period spent sleeping"
+  ]
+ ],
+ "nine": [
+  [
+   "noun",
+   "the cardinal number that is the sum of eight and one"
+  ],
+  [
+   "noun",
+   "a team of professional baseball players who play and travel together"
+  ],
+  [
+   "adjective",
+   "denoting a quantity consisting of one more than eight and one less than ten"
+  ]
+ ],
+ "ninth": [
+  [
+   "noun",
+   "position nine in a countable series of things"
+  ],
+  [
+   "noun",
+   "one part in nine equal parts"
+  ],
+  [
+   "adjective",
+   "coming next after the eighth and just before the tenth in position"
+  ]
+ ],
+ "nitrogen": [
+  [
+   "noun",
+   "a gas with no colour or smell that makes up most of the air around the Earth; it is a chemical element (symbol N)",
+   "typical: liquid nitrogen, nitrogen gas, nitrogen in the air, nitrogen and oxygen, a nitrogen fertilizer NOT for: nitrogen for the gas we breathe in to stay alive (use oxygen) | uncountable",
+   [
+    "Air is made mostly of nitrogen and oxygen.",
+    "Farmers add nitrogen to the soil to help plants grow."
+   ]
+  ]
+ ],
+ "nj": [
+  [
+   "noun",
+   "a Mid-Atlantic state on the Atlantic; one of the original 13 colonies"
+  ]
+ ],
+ "no": [
+  [
+   "noun",
+   "a negative"
+  ],
+  [
+   "adjective",
+   "quantifier; used with either mass nouns or plural count nouns for indicating a complete or almost complete lack or zero quantity of"
+  ],
+  [
+   "adverb",
+   "referring to the degree to which a certain quality is present"
+  ]
+ ],
+ "noah": [
+  [
+   "noun",
+   "the Hebrew patriarch who saved himself and his family and the animals by building an ark in which they survived 40 days and 40 nights of rain; the story of Noah and the flood is told in the Book of Genesis"
+  ]
+ ],
+ "nobility": [
+  [
+   "noun",
+   "the group of people in some countries who belong to the highest social class and have titles such as Duke or Countess",
+   "typical: the nobility, a member of the nobility, the landed nobility, the French nobility, the lesser nobility NOT for: nobility for rich people who have no title (use the rich or the elite) | countable (singular, used with 'the')",
+   [
+    "Many members of the nobility lost their land during the revolution.",
+    "He was born into the nobility but chose to work as a doctor."
+   ]
+  ],
+  [
+   "noun",
+   "the quality of being noble, that is, having high moral values and behaving in an honest and unselfish way",
+   "typical: nobility of spirit, nobility of purpose, moral nobility, quiet nobility, a sense of nobility NOT for: nobility for being only polite (use politeness) | uncountable",
+   [
+    "People admired the nobility of her decision to give up the money.",
+    "There was a quiet nobility in the way he accepted defeat."
+   ]
+  ]
+ ],
+ "noble": [
+  [
+   "adjective",
+   "impressive in appearance"
+  ],
+  [
+   "adjective",
+   "of or belonging to or constituting the hereditary aristocracy especially as derived from feudal times"
+  ],
+  [
+   "adjective",
+   "having or showing or indicative of high or elevated character"
+  ]
+ ],
+ "nobody": [
+  [
+   "noun",
+   "no person; not anyone (the same as no one; always written as one word)",
+   "typical: nobody knows, nobody answered, nobody else, nobody came, nobody at home NOT for: nobody for a group of people | uncountable (pronoun; takes a singular verb)",
+   [
+    "I knocked on the door, but nobody answered.",
+    "Nobody knows where she went."
+   ]
+  ],
+  [
+   "noun",
+   "a nobody: someone who is not important and has no influence",
+   "typical: a nobody, just a nobody, nobodies, feel like a nobody, a complete nobody NOT for: nobody for someone with no name | countable",
+   [
+    "He felt like a nobody in the big city.",
+    "Don't treat me like a nobody."
+   ]
+  ]
+ ],
+ "nod": [
+  [
+   "noun",
+   "a short movement of your head up and down, to say yes, to greet someone or to show that you agree",
+   "typical: a nod of the head, give a nod, a friendly nod, a slight nod, answer with a nod NOT for: nod for shaking your head from side to side (use shake) | countable",
+   [
+    "She answered my question with a quick nod.",
+    "The doorman gave us a friendly nod as we walked in."
+   ]
+  ]
+ ],
+ "noise": [
+  [
+   "noun",
+   "a sound, especially one that is loud, unpleasant or frightening",
+   "typical: make a noise, a loud noise, a strange noise, noise from the street, hear a noise NOT for: noise for a pleasant sound or music (use sound) | both",
+   [
+    "I heard a strange noise in the kitchen.",
+    "Please don't make so much noise; the baby is asleep."
+   ]
+  ],
+  [
+   "noun",
+   "unwanted signals or information that make it harder to hear or understand something (technical)",
+   "typical: background noise, noise in the data, reduce noise, a noise filter, radio noise NOT for: noise for an ordinary loud sound (use sense 1) | uncountable",
+   [
+    "The photo has a lot of noise because it was taken in the dark.",
+    "Engineers try to remove noise from the signal."
+   ]
+  ]
+ ],
+ "nominate": [
+  [
+   "verb",
+   "to officially suggest someone or something for a position, duty or prize",
+   "typical: nominate sb for/as sth, nominate a candidate, a film, nominate sb to do sth NOT for: giving someone a job directly",
+   [
+    "She was nominated for the best actress award.",
+    "The party nominated him as its candidate for mayor."
+   ]
+  ],
+  [
+   "verb",
+   "to choose someone for a particular job or role",
+   "typical: nominate sb as sth, nominate a successor, a deputy NOT for: suggesting someone for a prize",
+   [
+    "The director nominated her as his successor.",
+    "The president nominated a new head of the bank."
+   ]
+  ]
+ ],
+ "nominated": [
+  [
+   "verb",
+   "propose as a candidate for some honor"
+  ],
+  [
+   "verb",
+   "put forward; nominate for appointment to an office or for an honor or position"
+  ],
+  [
+   "verb",
+   "charge with a function; charge to be"
+  ]
+ ],
+ "nomination": [
+  [
+   "noun",
+   "the act of officially suggesting someone for a job, a position or a prize, or the fact of being suggested for it",
+   "typical: win the nomination, a nomination for, seek the nomination, accept a nomination, the party's nomination NOT for: nomination for an election itself (use election) | both (countable, uncountable)",
+   [
+    "Who will win the party's nomination for president?",
+    "Her nomination as team captain was a surprise."
+   ]
+  ],
+  [
+   "noun",
+   "the name of a person or work that has been suggested for a prize",
+   "typical: an Oscar nomination, a Grammy nomination, receive a nomination, announce the nominations, a nomination for Best Film NOT for: nomination for the prize itself (use award) | countable",
+   [
+    "The film received five nominations this year.",
+    "The list of nominations will be published on Friday."
+   ]
+  ]
+ ],
+ "nominee": [
+  [
+   "noun",
+   "a person who has been officially suggested for a position, a job or a prize",
+   "typical: a presidential nominee, a nominee for, the party nominee, an Oscar nominee, the final nominee NOT for: nominee for the person who wins (use winner) | countable",
+   [
+    "The party will choose its nominee next month.",
+    "She is one of five nominees for the best actress award."
+   ]
+  ]
+ ],
+ "non": [
+  [
+   "adverb",
+   "negation of a word or group of words"
+  ]
+ ],
+ "none": [
+  [
+   "noun",
+   "not any; not one of a group or not a part of something",
+   "typical: none of them, none at all, none left, none of us, none of the money NOT for: none for a single person | uncountable (pronoun; singular or plural verb)",
+   [
+    "There is none left in the fridge.",
+    "None of my friends phones me any more."
+   ]
+  ],
+  [
+   "adverb",
+   "not at all or in no way"
+  ]
+ ],
+ "nonetheless": [
+  [
+   "adverb",
+   "despite anything to the contrary (usually following a concession)"
+  ]
+ ],
+ "nonsense": [
+  [
+   "noun",
+   "ideas or statements that are not true or are very silly",
+   "typical: talk nonsense, utter nonsense, absolute nonsense, complete nonsense, that's nonsense NOT for: nonsense for a funny story (use joke) | uncountable",
+   [
+    "Don't talk nonsense; of course I'm not angry.",
+    "It's nonsense to say that cats can't swim."
+   ]
+  ],
+  [
+   "noun",
+   "silly behaviour that annoys people",
+   "typical: take no nonsense, put up with nonsense, stop this nonsense, any more nonsense, a no-nonsense manager NOT for: nonsense for dangerous behaviour | uncountable",
+   [
+    "The teacher won't take any nonsense from the class.",
+    "Enough of this nonsense! Get to work."
+   ]
+  ],
+  [
+   "noun",
+   "words or writing that have no meaning and cannot be understood",
+   "typical: pure nonsense, write nonsense, a nonsense word, speak nonsense, sounds like nonsense NOT for: nonsense for a foreign language you do not know | uncountable",
+   [
+    "The baby spoke happy nonsense all afternoon.",
+    "The letter was just a page of nonsense."
+   ]
+  ],
+  [
+   "adjective",
+   "having no intelligible meaning"
+  ]
+ ],
+ "noon": [
+  [
+   "noun",
+   "twelve o'clock in the middle of the day",
+   "typical: at noon, before noon, until noon, around noon, from noon to six NOT for: noon for midnight (use midnight) | uncountable",
+   [
+    "We usually have lunch at noon.",
+    "The shop opens at noon on Sundays."
+   ]
+  ]
+ ],
+ "norm": [
+  [
+   "noun",
+   "a standard or model or pattern regarded as typical"
+  ],
+  [
+   "noun",
+   "a statistic describing the location of a distribution"
+  ]
+ ],
+ "normal": [
+  [
+   "noun",
+   "something regarded as a normative example"
+  ],
+  [
+   "adjective",
+   "conforming with or constituting a norm or standard or level or type or social norm; not abnormal"
+  ],
+  [
+   "adjective",
+   "in accordance with scientific laws"
+  ]
+ ],
+ "normally": [
+  [
+   "adverb",
+   "under normal conditions"
+  ]
+ ],
+ "norman": [
+  [
+   "noun",
+   "United States operatic soprano (born in 1945)"
+  ],
+  [
+   "noun",
+   "Australian golfer (born in 1955)"
+  ],
+  [
+   "noun",
+   "an inhabitant of Normandy"
+  ]
+ ],
+ "north": [
+  [
+   "noun",
+   "the direction that is on the left if you face the rising sun, usually at the top of a map",
+   "typical: to the north, in the north, face north, north of, the north wind NOT for: north for the direction on the right | uncountable",
+   [
+    "Which way is north?",
+    "The village is a few miles to the north of London."
+   ]
+  ],
+  [
+   "noun",
+   "the north: the northern part of a country or a region",
+   "typical: in the north of, the north of England, the cold north, live in the north, up in the north NOT for: north for the direction itself | uncountable (usually 'the north')",
+   [
+    "The winters are colder in the north of the country.",
+    "Many people from the north work in the city."
+   ]
+  ],
+  [
+   "adverb",
+   "in a northern direction"
+  ],
+  [
+   "adjective",
+   "situated in or facing or moving toward or coming from the north"
+  ]
+ ],
+ "northeast": [
+  [
+   "noun",
+   "the compass point midway between north and east; at 45 degrees"
+  ],
+  [
+   "noun",
+   "the northeastern region of the United States"
+  ],
+  [
+   "adjective",
+   "situated in or oriented toward the northeast"
+  ]
+ ],
+ "northern": [
+  [
+   "adjective",
+   "in or characteristic of a region of the United States north of (approximately) the Mason-Dixon line"
+  ],
+  [
+   "adjective",
+   "situated in or oriented toward the north"
+  ],
+  [
+   "adjective",
+   "coming from the north; used especially of wind"
+  ]
+ ],
+ "northwest": [
+  [
+   "noun",
+   "the direction that is exactly between north and west",
+   "typical: to the northwest, in the northwest, head northwest, the northwest wind, northwest of the city NOT for: northwest for the direction between south and west (use southwest) | uncountable",
+   [
+    "The storm is moving towards the northwest.",
+    "The village lies ten kilometres to the northwest."
+   ]
+  ],
+  [
+   "noun",
+   "the northwest: the part of a country or area that lies in the northwest",
+   "typical: the northwest of England, the Pacific Northwest, live in the northwest, the northwest coast, the northwest region NOT for: the northwest for a small area inside a town (use district) | uncountable (singular, with 'the')",
+   [
+    "Heavy rain is forecast for the northwest of the country.",
+    "She grew up in the northwest and moved south for work."
+   ]
+  ],
+  [
+   "adjective",
+   "situated in or oriented toward the northwest"
+  ],
+  [
+   "adverb",
+   "to, toward, or in the northwest"
+  ]
+ ],
+ "norway": [
+  [
+   "noun",
+   "a constitutional monarchy in northern Europe on the western side of the Scandinavian Peninsula; achieved independence from Sweden in 1905"
+  ]
+ ],
+ "norwegian": [
+  [
+   "noun",
+   "a native or inhabitant of Norway"
+  ],
+  [
+   "noun",
+   "a Scandinavian language that is spoken in Norway"
+  ],
+  [
+   "adjective",
+   "of or relating to Norway or its people or culture or language"
+  ]
+ ],
+ "nose": [
+  [
+   "noun",
+   "the part of a person's or animal's face that is used for smelling and breathing",
+   "typical: a runny nose, a blocked nose, blow your nose, a broken nose, punch him on the nose NOT for: nose for the mouth | countable",
+   [
+    "She wiped her nose with a tissue.",
+    "My nose is blocked and I can't smell anything."
+   ]
+  ],
+  [
+   "noun",
+   "the pointed front end of a plane or a rocket",
+   "typical: the nose of the plane, the nose cone, the nose of a rocket, the nose of the aircraft, nose first NOT for: nose for the wing | countable",
+   [
+    "The nose of the plane pointed upwards.",
+    "The rocket's nose was painted red."
+   ]
+  ],
+  [
+   "noun",
+   "the ability to smell something, or to find and recognise it (a good nose for sth)",
+   "typical: a good nose for, a nose for news, a nose for trouble, have a nose for, a good nose for wine NOT for: nose for a person's face | countable (singular)",
+   [
+    "She has a good nose for a bargain.",
+    "He is a reporter with a good nose for news."
+   ]
+  ]
+ ],
+ "nostalgia": [
+  [
+   "noun",
+   "a happy but slightly sad feeling when you think about things from the past",
+   "typical: nostalgia for, a wave of nostalgia, feel nostalgia, with nostalgia, a sense of nostalgia NOT for: nostalgia for feeling homesick in a new place (use homesickness) | uncountable",
+   [
+    "He looked at the old photos with nostalgia.",
+    "A wave of nostalgia came over her when she heard the song."
+   ]
+  ]
+ ],
+ "not": [
+  [
+   "adverb",
+   "negation of a word or group of words"
+  ]
+ ],
+ "notable": [
+  [
+   "noun",
+   "a celebrity who is an inspiration to others"
+  ],
+  [
+   "adjective",
+   "worthy of notice"
+  ],
+  [
+   "adjective",
+   "widely known and esteemed"
+  ]
+ ],
+ "notably": [
+  [
+   "adverb",
+   "especially; in particular"
+  ]
+ ],
+ "notation": [
+  [
+   "noun",
+   "a system of written signs or marks that is used to represent music, mathematics or scientific ideas",
+   "typical: musical notation, mathematical notation, chemical notation, a system of notation, written in notation NOT for: notation for a short written note or message (use note) | both (countable, uncountable)",
+   [
+    "She learned to read musical notation when she was six.",
+    "The scientist used a special notation to write down the formula."
+   ]
+  ]
+ ],
+ "note": [
+  [
+   "noun",
+   "something you write down to remind you of something, or notes that you write when you listen or study",
+   "typical: make a note of, take notes, lecture notes, a mental note, write a note NOT for: note for a full letter | countable",
+   [
+    "Dave made a note of her phone number.",
+    "I took notes during the lecture."
+   ]
+  ],
+  [
+   "noun",
+   "a short message or letter",
+   "typical: write a note, leave a note, a thank-you note, a note from your teacher, pass a note NOT for: note for a long letter | countable",
+   [
+    "She left me a note on the kitchen table.",
+    "I wrote a quick note to say thank you."
+   ]
+  ],
+  [
+   "noun",
+   "a musical sound, or the symbol that shows it",
+   "typical: a high note, a low note, hit a note, play a note, a wrong note NOT for: note for a whole song | countable",
+   [
+    "She has a good voice but can't reach the high notes.",
+    "The pianist played the last note very softly."
+   ]
+  ],
+  [
+   "noun",
+   "a piece of paper money (British English; American English says bill)",
+   "typical: a ten-pound note, a five-pound note, a bank note, a fake note, a crisp note NOT for: note for a coin | countable (BrE)",
+   [
+    "He gave me a ten-pound note.",
+    "The shop does not accept fifty-pound notes."
+   ]
+  ],
+  [
+   "noun",
+   "a type of feeling or quality in what someone says or does (a note of sth)",
+   "typical: a note of doubt, a note of caution, a note of warning, on a positive note, on a serious note NOT for: note for a written message | countable (singular)",
+   [
+    "There was a note of doubt in her voice.",
+    "She ended her speech on a happy note."
+   ]
+  ],
+  [
+   "verb",
+   "to notice or pay careful attention to something",
+   "typical: note the time, note that, note how NOT for: writing something down",
+   [
+    "He carefully noted the time when they left the building.",
+    "Please note that the bill must be paid within ten days."
+   ]
+  ],
+  [
+   "verb",
+   "to mention something because it is important or interesting",
+   "typical: the judge noted that, it should be noted NOT for: writing notes",
+   [
+    "The judge noted that Miller had no previous criminal record.",
+    "The report notes a sharp rise in prices."
+   ]
+  ]
+ ],
+ "notebook": [
+  [
+   "noun",
+   "a book of plain paper in which you write notes",
+   "typical: buy a notebook, write in a notebook, a notebook and a pen, a school notebook, a small notebook NOT for: notebook for a printed book | countable",
+   [
+    "She wrote the address in her notebook.",
+    "I always carry a small notebook in my bag."
+   ]
+  ],
+  [
+   "noun",
+   "a small computer that you can carry with you (also notebook computer or laptop)",
+   "typical: a notebook computer, a new notebook, a light notebook, turn on the notebook, work on a notebook NOT for: notebook for a tablet or a phone | countable",
+   [
+    "He took his notebook to the meeting.",
+    "My notebook is very light, so I carry it everywhere."
+   ]
+  ]
+ ],
+ "noted": [
+  [
+   "verb",
+   "make mention of"
+  ],
+  [
+   "verb",
+   "notice or perceive"
+  ],
+  [
+   "adjective",
+   "widely known and esteemed"
+  ]
+ ],
+ "notes": [
+  [
+   "noun",
+   "a brief written record"
+  ],
+  [
+   "noun",
+   "a short personal letter"
+  ],
+  [
+   "noun",
+   "a notation representing the pitch and duration of a musical sound"
+  ]
+ ],
+ "nothing": [
+  [
+   "noun",
+   "not anything; no thing",
+   "typical: nothing happens, nothing else, nothing to do, know nothing, nothing at all NOT for: nothing for a small amount | uncountable (pronoun; takes a singular verb)",
+   [
+    "Nothing ever happens in this town.",
+    "There's nothing in this box."
+   ]
+  ],
+  [
+   "noun",
+   "nothing but: only",
+   "typical: nothing but trouble, nothing but bad luck, nothing but the truth, nothing but water, think of nothing but NOT for: nothing but for 'nothing' alone | uncountable (pronoun; in the phrase nothing but)",
+   [
+    "She'd had nothing but bad luck all year.",
+    "He ate nothing but bread for a week."
+   ]
+  ],
+  [
+   "noun",
+   "something that is not important, not interesting or not worth worrying about",
+   "typical: it's nothing, nothing special, nothing much, mean nothing to, it was nothing NOT for: nothing for a big problem | uncountable (pronoun)",
+   [
+    "'What are you doing?' 'Nothing, just sitting here.'",
+    "The meal was nothing special."
+   ]
+  ],
+  [
+   "noun",
+   "zero in a score (American English; British English says nil)",
+   "typical: ten to nothing, win by two to nothing, three to nothing, a score of nothing, nothing to nothing NOT for: nothing for a draw such as 1-1 | uncountable (AmE)",
+   [
+    "We beat them ten to nothing.",
+    "The game ended two to nothing."
+   ]
+  ],
+  [
+   "adverb",
+   "in no respect; to no degree"
+  ]
+ ],
+ "notice": [
+  [
+   "noun",
+   "an announcement containing information about an event; ; ; \"a notice of sale"
+  ],
+  [
+   "verb",
+   "to realize that someone or something exists, especially because you can see, hear or feel them",
+   "typical: notice a change, notice that, notice sb doing sth NOT for: giving a formal warning",
+   [
+    "He noticed a woman in a black dress sitting across from him.",
+    "Did you notice him leaving the party early?"
+   ]
+  ],
+  [
+   "verb",
+   "to get attention, or to make someone get attention (be noticed, get noticed)",
+   "typical: get yourself noticed, go unnoticed NOT for: seeing small details",
+   [
+    "These clothes will get you noticed and enhance your image.",
+    "She wanted to be noticed by the director."
+   ]
+  ]
+ ],
+ "noticed": [
+  [
+   "verb",
+   "discover or determine the existence, presence, or fact of"
+  ],
+  [
+   "verb",
+   "notice or perceive"
+  ],
+  [
+   "verb",
+   "make or write a comment on"
+  ]
+ ],
+ "notification": [
+  [
+   "noun",
+   "official or formal information that tells you that something has happened or will happen",
+   "typical: written notification, advance notification, receive notification, official notification, notification of NOT for: notification for a short friendly message (use message) | both (countable, uncountable)",
+   [
+    "You will receive written notification of the exam results.",
+    "The bank sent me a notification about the change in fees."
+   ]
+  ]
+ ],
+ "notify": [
+  [
+   "verb",
+   "to officially or formally tell someone about something",
+   "typical: notify sb of sth, notify the police, authorities, customers, notify sb that NOT for: telling a friend casually",
+   [
+    "You will be notified of the result by email.",
+    "Please notify the school if your child is ill."
+   ]
+  ]
+ ],
+ "noting": [
+  [
+   "verb",
+   "make mention of"
+  ],
+  [
+   "verb",
+   "notice or perceive"
+  ],
+  [
+   "verb",
+   "observe with care or pay close attention to"
+  ]
+ ],
+ "notion": [
+  [
+   "noun",
+   "an idea, belief or opinion about something",
+   "typical: the notion of, the notion that, a vague notion, a romantic notion, reject the notion NOT for: notion for a plan that you will carry out (use plan) | countable",
+   [
+    "He has a strange notion that he can learn English in a week.",
+    "She had only a vague notion of how the machine works."
+   ]
+  ]
+ ],
+ "nov": [
+  [
+   "noun",
+   "the month following October and preceding December"
+  ]
+ ],
+ "novel": [
+  [
+   "noun",
+   "a long written story about imaginary people and events, published as a book",
+   "typical: write a novel, a historical novel, a crime novel, read a novel, a best-selling novel NOT for: novel for a short story or a true story (use short story or biography) | countable",
+   [
+    "She wrote her first novel when she was only twenty.",
+    "I read a long novel on the train."
+   ]
+  ],
+  [
+   "adjective",
+   "original and of a kind not seen before"
+  ]
+ ],
+ "novelist": [
+  [
+   "noun",
+   "a person who writes novels (long stories about imaginary people and events)",
+   "typical: a famous novelist, a best-selling novelist, a crime novelist, a young novelist, a 19th-century novelist NOT for: novelist for someone who writes news reports (use journalist) | countable",
+   [
+    "Charles Dickens was one of the greatest novelists of the 19th century.",
+    "The novelist is working on her third book."
+   ]
+  ]
+ ],
+ "novels": [
+  [
+   "noun",
+   "an extended fictional work in prose; usually in the form of a story"
+  ],
+  [
+   "noun",
+   "a printed and bound book that is an extended work of fiction"
+  ]
+ ],
+ "novelty": [
+  [
+   "noun",
+   "the quality of being new, unusual and interesting",
+   "typical: the novelty of, the novelty wears off, a sense of novelty, novelty value, lose its novelty NOT for: novelty for something that is only recent (use newness) | uncountable",
+   [
+    "The novelty of living abroad soon wore off.",
+    "Children enjoy the novelty of a new toy for a few days."
+   ]
+  ],
+  [
+   "noun",
+   "something new and unusual that attracts people's attention and interest",
+   "typical: something of a novelty, a real novelty, quite a novelty, a novelty for me, still a novelty NOT for: novelty for a very important discovery (use breakthrough) | countable",
+   [
+    "Electric cars were still a novelty ten years ago.",
+    "Snow is a novelty for people from hot countries."
+   ]
+  ],
+  [
+   "noun",
+   "a small, cheap and unusual object, often given as a present or sold as a toy",
+   "typical: a novelty item, a novelty gift, a novelty key ring, a novelty shop, novelty toys NOT for: novelty for an expensive piece of jewellery (use jewellery) | countable",
+   [
+    "The shop sells cheap novelties for tourists.",
+    "He gave her a novelty mug in the shape of a cat."
+   ]
+  ]
+ ],
+ "november": [
+  [
+   "noun",
+   "the month following October and preceding December"
+  ]
+ ],
+ "novice": [
+  [
+   "noun",
+   "someone who has no experience in a skill, subject or activity",
+   "typical: a complete novice, a novice at something, novice drivers, a novice skier, ideal for novices NOT for: novice for someone with a lot of experience (use expert or veteran) | countable",
+   [
+    "I am a complete novice at cooking, so please keep it simple.",
+    "The course is made for novices who have never used a computer."
+   ]
+  ],
+  [
+   "noun",
+   "someone who has recently joined a religious group to become a monk or a nun",
+   "typical: a novice monk, a novice nun, become a novice, the novice master, a young novice NOT for: novice for a fully trained priest (use priest) | countable",
+   [
+    "The young novice spent most of the day in prayer.",
+    "She was a novice for two years before she became a nun."
+   ]
+  ]
+ ],
+ "now": [
+  [
+   "adverb",
+   "in the historical present; at this point in the narration of a series of past events"
+  ],
+  [
+   "adverb",
+   "in these times; - Nancy Mitford"
+  ],
+  [
+   "adverb",
+   "used to preface a command or reproof or request"
+  ]
+ ],
+ "nowadays": [
+  [
+   "noun",
+   "the period of time that is happening now; any continuous stretch of time including the moment of speech"
+  ],
+  [
+   "adverb",
+   "in these times; - Nancy Mitford"
+  ]
+ ],
+ "nowhere": [
+  [
+   "noun",
+   "an insignificant place"
+  ],
+  [
+   "adverb",
+   "not anywhere; in or at or to no place"
+  ]
+ ],
+ "nuance": [
+  [
+   "noun",
+   "a very small difference in meaning, feeling, colour or sound that is not easy to notice",
+   "typical: subtle nuances, a nuance of meaning, nuances of colour, a shade of nuance, miss the nuance NOT for: nuance for a big and obvious difference (use difference) | countable",
+   [
+    "It is hard to translate every nuance of the poem into another language.",
+    "She heard a nuance of sadness in his voice."
+   ]
+  ]
+ ],
+ "nuclear": [
+  [
+   "adjective",
+   "(weapons) deriving destructive energy from the release of atomic energy"
+  ],
+  [
+   "adjective",
+   "of or relating to or constituting the nucleus of an atom"
+  ],
+  [
+   "adjective",
+   "of or relating to or constituting the nucleus of a cell"
+  ]
+ ],
+ "nude": [
+  [
+   "noun",
+   "a painting of a naked human figure"
+  ],
+  [
+   "noun",
+   "without clothing (especially in the phrase `in the nude')"
+  ],
+  [
+   "adjective",
+   "completely unclothed"
+  ]
+ ],
+ "nuisance": [
+  [
+   "noun",
+   "a person, thing or situation that annoys you or causes you small problems",
+   "typical: a real nuisance, a bit of a nuisance, an awful nuisance, a public nuisance, such a nuisance NOT for: nuisance for something very serious or dangerous (use serious problem or danger) | countable (usually singular)",
+   [
+    "The noisy neighbours are a real nuisance.",
+    "It is a nuisance having to change trains twice."
+   ]
+  ],
+  [
+   "noun",
+   "an action or use of property that causes public annoyance and is against the law",
+   "typical: a public nuisance, declared a nuisance, a noise nuisance, a legal nuisance, nuisance behaviour NOT for: nuisance for any crime that causes physical harm (use crime or assault) | both (countable, uncountable)",
+   [
+    "The council said the loud club was a public nuisance.",
+    "The court ruled that the smoke from the factory was a nuisance."
+   ]
+  ]
+ ],
+ "number": [
+  [
+   "noun",
+   "a word or sign that shows an exact amount, such as 1, 7 or 200",
+   "typical: an even number, an odd number, add the numbers, a round number, a high number NOT for: number for a letter of the alphabet | countable",
+   [
+    "Seven is my lucky number.",
+    "Add these three numbers together and tell me the answer."
+   ]
+  ],
+  [
+   "noun",
+   "a set of numbers that identifies a phone, a bus, a house, an account or a person",
+   "typical: a phone number, a house number, the wrong number, a bus number, an account number NOT for: number for a name | countable",
+   [
+    "Can I have your phone number, please?",
+    "You need to take the number 12 bus to the station."
+   ]
+  ],
+  [
+   "noun",
+   "how many people or things there are, an amount that you can count",
+   "typical: a large number of, the number of, a number of, a small number, in number NOT for: number for an amount you cannot count, such as water or time | countable (the number of + singular verb; a number of + plural verb)",
+   [
+    "A large number of people came to the meeting.",
+    "The number of students in our class has grown this year."
+   ]
+  ],
+  [
+   "noun",
+   "numbers: how many people there are in a group, especially visitors, members or customers",
+   "typical: visitor numbers, student numbers, falling numbers, growing numbers, in large numbers NOT for: numbers for the figures you write in maths | countable (plural only)",
+   [
+    "Visitor numbers go up every summer.",
+    "Birds come to the lake in large numbers in autumn."
+   ]
+  ],
+  [
+   "noun",
+   "a piece of music or a song that is sung or played in a show",
+   "typical: a dance number, a musical number, a popular number, sing a number, the opening number NOT for: number for a whole album | countable",
+   [
+    "The band played three numbers before the break.",
+    "Her best number in the show was a slow love song."
+   ]
+  ],
+  [
+   "verb",
+   "add up in number or quantity"
+  ]
+ ],
+ "numbers": [
+  [
+   "noun",
+   "the fourth book of the Old Testament; contains a record of the number of Israelites who followed Moses out of Egypt"
+  ],
+  [
+   "noun",
+   "an illegal daily lottery"
+  ],
+  [
+   "noun",
+   "the property possessed by a sum or total or indefinite quantity of units or individuals"
+  ]
+ ],
+ "numerous": [
+  [
+   "adjective",
+   "amounting to a large indefinite number"
+  ]
+ ],
+ "nun": [
+  [
+   "noun",
+   "a woman who is a member of a religious group and lives with other women in a convent",
+   "typical: become a nun, a Catholic nun, a nun's habit, a convent of nuns, a retired nun NOT for: nun for a woman priest (use priest or minister) | countable",
+   [
+    "She decided to become a nun when she was twenty.",
+    "The nuns run a small school next to the convent."
+   ]
+  ]
+ ],
+ "nurse": [
+  [
+   "noun",
+   "a person whose job is to look after people who are ill or hurt, usually in a hospital",
+   "typical: a school nurse, a night nurse, a male nurse, a trained nurse, call the nurse NOT for: nurse for a doctor | countable",
+   [
+    "The nurse took my temperature and checked my blood pressure.",
+    "My sister works as a nurse in a children's hospital."
+   ]
+  ],
+  [
+   "noun",
+   "an old-fashioned word for a woman who is paid to look after a young child",
+   "typical: a children's nurse, the baby's nurse, hire a nurse, a family nurse, an old nurse NOT for: nurse for a modern babysitter or nanny | countable (old-fashioned)",
+   [
+    "In the old story, the baby was left with the nurse.",
+    "The family kept a nurse for the children until they started school."
+   ]
+  ],
+  [
+   "verb",
+   "try to cure by special care of treatment, of an illness or injury"
+  ]
+ ],
+ "nursery": [
+  [
+   "noun",
+   "a place where young children are looked after during the day while their parents are at work",
+   "typical: send a child to nursery, a nursery teacher, a day nursery, a nursery place, a nursery worker NOT for: nursery for a school for older children (use school) | countable",
+   [
+    "Their daughter goes to nursery three days a week.",
+    "The nursery opens at seven in the morning."
+   ]
+  ],
+  [
+   "noun",
+   "a place where young plants and trees are grown and sold",
+   "typical: a plant nursery, a garden nursery, a tree nursery, buy roses at a nursery, a nursery owner NOT for: nursery for a large farm that grows food (use farm) | countable",
+   [
+    "We bought two apple trees at the nursery near our village.",
+    "The nursery sells flowers, herbs and young bushes."
+   ]
+  ],
+  [
+   "noun",
+   "a room in a house for a baby (old-fashioned)",
+   "typical: paint the nursery, a baby's nursery, the nursery wall, a nursery with toys, get the nursery ready NOT for: nursery for any child's bedroom (use bedroom) | countable",
+   [
+    "They painted the nursery yellow before the baby was born.",
+    "The nursery was full of soft toys and books."
+   ]
+  ]
+ ],
+ "nurses": [
+  [
+   "noun",
+   "one skilled in caring for young children or the sick (usually under the supervision of a physician)"
+  ],
+  [
+   "noun",
+   "a woman who is the custodian of children"
+  ],
+  [
+   "verb",
+   "try to cure by special care of treatment, of an illness or injury"
+  ]
+ ],
+ "nursing": [
+  [
+   "noun",
+   "the job or skill of looking after people who are ill, injured or old",
+   "typical: study nursing, a nursing career, the nursing profession, nursing staff, a nursing degree NOT for: nursing for feeding a baby (use breastfeeding) | uncountable",
+   [
+    "She is studying nursing at university.",
+    "Nursing is a hard job, but it is also rewarding."
+   ]
+  ]
+ ],
+ "nurture": [
+  [
+   "verb",
+   "to help a plan, idea, skill or feeling to develop",
+   "typical: nurture talent/an idea/a relationship (formal, often passive) NOT for: stopping something from growing",
+   [
+    "The school nurtures young musical talent.",
+    "She nurtured a hope that she would return home."
+   ]
+  ],
+  [
+   "verb",
+   "to feed and care for a child or plant while it is growing",
+   "typical: nurture a child/plant/seedling NOT for: looking after a sick adult in hospital",
+   [
+    "The seedlings were nurtured in a warm greenhouse.",
+    "He was nurtured by loving grandparents."
+   ]
+  ]
+ ],
+ "nut": [
+  [
+   "noun",
+   "a dry fruit with a hard shell that grows on a tree and that you can eat",
+   "typical: crack a nut, roasted nuts, a handful of nuts, a brazil nut, a nut allergy NOT for: nut for soft fruit or a vegetable (use fruit or vegetable) | countable",
+   [
+    "The squirrel carried a nut up the tree.",
+    "My brother has a nut allergy, so he cannot eat this cake."
+   ]
+  ],
+  [
+   "noun",
+   "a small piece of metal with a hole in the middle that is screwed onto a bolt",
+   "typical: tighten a nut, loosen a nut, a nut and bolt, a wheel nut, a rusty nut NOT for: nut for a long metal pin with a point (use nail or screw) | countable",
+   [
+    "He tightened the nut with a spanner.",
+    "One nut was missing from the wheel."
+   ]
+  ],
+  [
+   "noun",
+   "someone who is extremely interested in a particular subject or activity (informal)",
+   "typical: a fitness nut, a football nut, a health nut, a film nut, a computer nut NOT for: nut for a person who studies a subject at university (use student or scholar) | countable",
+   [
+    "My uncle is a real football nut and never misses a match.",
+    "She is a health nut who only eats organic food."
+   ]
+  ],
+  [
+   "noun",
+   "a person who is crazy or behaves in a strange way (informal)",
+   "typical: a complete nut, some kind of nut, a dangerous nut, call someone a nut, a nut on the road NOT for: nut for a person who is ill and needs help (use patient); it can be rude | countable",
+   [
+    "Some nut drove through the red light at top speed.",
+    "Everyone thought he was a nut because he talked to the trees."
+   ]
+  ]
+ ],
+ "nutrient": [
+  [
+   "noun",
+   "a chemical or food that plants, animals or people need to live and grow",
+   "typical: essential nutrients, rich in nutrients, absorb nutrients, soil nutrients, a source of nutrients NOT for: nutrient for a medicine that cures an illness (use drug or medicine) | countable",
+   [
+    "Green vegetables are rich in nutrients.",
+    "The roots take nutrients from the soil."
+   ]
+  ]
+ ],
+ "nutrition": [
+  [
+   "noun",
+   "the food that you eat and how it helps your body to stay healthy and grow",
+   "typical: good nutrition, poor nutrition, proper nutrition, a lack of nutrition, nutrition for children NOT for: nutrition for the food itself (use food) | uncountable",
+   [
+    "Good nutrition is important for growing children.",
+    "The nurse gave us advice about nutrition during pregnancy."
+   ]
+  ],
+  [
+   "noun",
+   "the study of food and how it affects people's health",
+   "typical: study nutrition, a nutrition expert, a nutrition course, a nutrition label, a nutrition degree NOT for: nutrition for a healthy diet plan only (use diet) | uncountable",
+   [
+    "She is studying nutrition at university.",
+    "A nutrition expert spoke to the class about sugar."
+   ]
+  ]
+ ],
+ "nuts": [
+  [
+   "noun",
+   "usually large hard-shelled seed"
+  ],
+  [
+   "noun",
+   "Egyptian goddess of the sky"
+  ],
+  [
+   "noun",
+   "a small (usually square or hexagonal) metal block with internal screw thread to be fitted onto a bolt"
+  ]
+ ],
+ "ny": [
+  [
+   "noun",
+   "a Mid-Atlantic state; one of the original 13 colonies"
+  ]
+ ],
+ "nylon": [
+  [
+   "noun",
+   "a strong artificial material that is used to make clothes, rope, bags and plastic things",
+   "typical: nylon fabric, a nylon rope, a nylon jacket, made of nylon, nylon thread NOT for: nylon for a natural material such as cotton or wool (use cotton or wool) | uncountable",
+   [
+    "The tent is made of strong nylon.",
+    "He wore a thin nylon jacket in the rain."
+   ]
+  ],
+  [
+   "noun",
+   "nylons: women's thin stockings that are made of nylon; old-fashioned",
+   "typical: a pair of nylons, put on nylons, a hole in her nylons, black nylons, wear nylons NOT for: nylons for modern thick socks (use socks) | countable (plural only)",
+   [
+    "She put on her best nylons for the party.",
+    "My grandmother kept a pair of nylons in her bag."
+   ]
+  ]
+ ]
 }
