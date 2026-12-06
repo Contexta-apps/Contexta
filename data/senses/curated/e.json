@@ -70,6 +70,28 @@
       ]
     ]
   ],
+  "economic growth": [
+    [
+      "noun",
+      "an increase in the amount of goods and services that a country produces, which makes it richer",
+      "typical: promote economic growth, slow economic growth, steady economic growth, economic growth rate, strong economic growth NOT for: growth of economy (less fixed), economical growth (wrong: economical means cheap to use), growth economic, an economic growth (not countable) | uncountable",
+      [
+        "The government wants to encourage economic growth.",
+        "Economic growth slowed down last year."
+      ]
+    ]
+  ],
+  "economic policy": [
+    [
+      "noun",
+      "the way in which a government manages the economy of a country, for example through taxes, spending and interest rates",
+      "typical: the government's economic policy, change economic policy, an economic policy aimed at growth, shape economic policy, a new economic policy NOT for: politics of economy (policy is a plan; politics is about power), economical policy (wrong: economical means cheap to use), policy economic, economy policy | countable",
+      [
+        "The government announced a new economic policy.",
+        "Its economic policy is designed to reduce unemployment."
+      ]
+    ]
+  ],
   "egg on": [
     [
       "verb",
@@ -78,6 +100,39 @@
       [
         "The other boys egged him on to jump from the wall.",
         "She wouldn't have done it if her friends hadn't egged her on."
+      ]
+    ]
+  ],
+  "email address": [
+    [
+      "noun",
+      "the set of letters, numbers and symbols that you use to send and receive emails, with an @ sign in the middle",
+      "typical: give someone your email address, what's your email address, a new email address, send it to my email address, a work email address NOT for: e-mail adress, email adress, mail address (also means postal address in BrE), emailaddress | countable",
+      [
+        "What is your email address?",
+        "I gave the teacher my email address."
+      ]
+    ]
+  ],
+  "emergency exit": [
+    [
+      "noun",
+      "a door or way out of a building, plane or room that people use if there is a fire or other danger",
+      "typical: use the emergency exit, locate the emergency exit, an emergency exit sign, keep the emergency exit clear, a plane's emergency exit NOT for: exit of emergency, emergency door, emergency way out; fire exit (similar, but only for fire in a building) | countable",
+      [
+        "Please sit near the emergency exit if you are happy to help the crew.",
+        "The emergency exit was blocked by boxes."
+      ]
+    ]
+  ],
+  "empirical evidence": [
+    [
+      "noun",
+      "information that is based on observation or experiments, not only on ideas or theories",
+      "typical: empirical evidence shows, there is little empirical evidence, collect empirical evidence, support with empirical evidence, strong empirical evidence NOT for: empiric evidence, empirical evidences (evidence is not countable), evidence empirical, an empirical evidence (use some or a piece of) | uncountable",
+      [
+        "There is a lot of empirical evidence for this theory.",
+        "The study offers new empirical evidence about sleep and memory."
       ]
     ]
   ],
@@ -141,6 +196,50 @@
       ]
     ]
   ],
+  "environmental impact": [
+    [
+      "noun",
+      "the effect that something, such as a factory or a road, has on the natural environment",
+      "typical: reduce the environmental impact, assess the environmental impact, a harmful environmental impact, the environmental impact of tourism, minimise environmental impact NOT for: impact on environment (also correct as a phrase with on), environment impact, ecological impact (similar), environmental impact of (use of, not for) | countable (often with the)",
+      [
+        "The environmental impact of the new road is being studied.",
+        "Companies must try to reduce their environmental impact."
+      ]
+    ]
+  ],
+  "equal opportunities": [
+    [
+      "noun",
+      "the right of every person to have the same chances in work, education and life, whatever their sex, race or background",
+      "typical: an equal opportunities employer, equal opportunities for women, promote equal opportunities, equal opportunities policy, equal opportunities in education NOT for: equal opportunity (singular, used for the principle in AmE), same opportunities, equality opportunities, opportunities equal; equal chances (informal) | uncountable (usually plural form)",
+      [
+        "The company is an equal opportunities employer.",
+        "Schools should give all pupils equal opportunities."
+      ]
+    ]
+  ],
+  "ethical dilemma": [
+    [
+      "noun",
+      "a situation in which you must choose between two actions that are both morally difficult or partly wrong",
+      "typical: face an ethical dilemma, an ethical dilemma for doctors, raise an ethical dilemma, solve an ethical dilemma, a difficult ethical dilemma NOT for: ethic dilemma, dilemma ethical, dilemma of ethics (also possible), ethical problem (too general), a dilemma between three options (a dilemma is usually between two) | countable",
+      [
+        "Doctors often face an ethical dilemma when treating very ill patients.",
+        "The company was in an ethical dilemma about selling the product."
+      ]
+    ]
+  ],
+  "ethical standards": [
+    [
+      "noun",
+      "the rules about what is morally right and wrong that people or organisations are expected to follow",
+      "typical: high ethical standards, meet ethical standards, maintain ethical standards, ethical standards in business, lower ethical standards NOT for: ethic standards, standard ethical, ethical standard (singular for one rule), moral standards (similar, personal) | countable (usually plural)",
+      [
+        "Doctors must keep high ethical standards.",
+        "The company was criticised for its low ethical standards."
+      ]
+    ]
+  ],
   "even out": [
     [
       "verb",
@@ -170,6 +269,28 @@
         "The test was difficult. Even so, most students passed.",
         "He apologised. Even so, she was still angry.",
         "The hotel had no sea view, but even so we enjoyed the stay."
+      ]
+    ]
+  ],
+  "exchange rate": [
+    [
+      "noun",
+      "the value of one country's money compared with the money of another country",
+      "typical: the current exchange rate, the exchange rate between the euro and the dollar, a favourable exchange rate, the exchange rate falls, check the exchange rate NOT for: rate of exchange (also correct, more formal), exchange course, currency rate, change rate (wrong), exchangerate | countable (usually singular, with the)",
+      [
+        "What is the exchange rate between the euro and the pound?",
+        "The exchange rate was good, so we changed our money at the airport."
+      ]
+    ]
+  ],
+  "exchange student": [
+    [
+      "noun",
+      "a student who spends a period studying in a school or university in another country as part of an exchange programme",
+      "typical: an exchange student from Germany, become an exchange student, host an exchange student, a year as an exchange student, an exchange student programme NOT for: student of exchange, exchanging student, Erasmus student (a specific EU programme), foreign student (any student from abroad) | countable",
+      [
+        "Our class has a new exchange student from Spain.",
+        "She spent a year as an exchange student in Canada."
       ]
     ]
   ]

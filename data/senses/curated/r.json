@@ -10,6 +10,17 @@
       ]
     ]
   ],
+  "railway station": [
+    [
+      "noun",
+      "a place where trains stop so that passengers can get on and off, usually with a building and platforms",
+      "typical: meet at the railway station, arrive at the railway station, the main railway station, a railway station near my house, walk to the railway station NOT for: UK: railway station (also train station), AmE: train station; railroad station (AmE, old-fashioned), station of railway, rail station (informal); bus station (for buses) | countable",
+      [
+        "The railway station is five minutes from our hotel.",
+        "We arrived at the railway station just before midnight."
+      ]
+    ]
+  ],
   "rattle off": [
     [
       "verb",
@@ -69,6 +80,39 @@
       [
         "The island relies on tourism.",
         "He relies on painkillers."
+      ]
+    ]
+  ],
+  "renewable energy": [
+    [
+      "noun",
+      "energy from sources such as the sun, wind and water that can be used again and again without running out",
+      "typical: invest in renewable energy, sources of renewable energy, renewable energy such as wind power, produce renewable energy, a renewable energy company NOT for: renewal energy (wrong word: renewal means making something new again), renewable energies (possible in plural for sources), energy renewable, regenerative energy | uncountable",
+      [
+        "The country gets a lot of its power from renewable energy.",
+        "Wind farms and solar panels produce renewable energy."
+      ]
+    ]
+  ],
+  "research methodology": [
+    [
+      "noun",
+      "the methods and rules that researchers use to collect and study information in a research project",
+      "typical: a research methodology course, describe the research methodology, choose a research methodology, quantitative research methodology, the research methodology section NOT for: research methodics, methodology of research (also correct), research method (one method), methodology research (wrong order) | uncountable (countable: a research methodology)",
+      [
+        "The students take a course in research methodology.",
+        "The report explains its research methodology in detail."
+      ]
+    ]
+  ],
+  "return ticket": [
+    [
+      "noun",
+      "a ticket that lets you travel to a place and back again",
+      "typical: buy a return ticket, a return ticket to London, a return ticket costs, a day return ticket, ask for a return ticket NOT for: UK: return ticket, AmE: round-trip ticket; return-ticket, ticket back, double ticket; single ticket (one way only) | countable",
+      [
+        "I'd like a return ticket to Oxford, please.",
+        "A return ticket is cheaper than two single tickets."
       ]
     ]
   ],
@@ -136,6 +180,39 @@
       [
         "He ripped off the label.",
         "She ripped her shirt off."
+      ]
+    ]
+  ],
+  "road safety": [
+    [
+      "noun",
+      "the things that people do to stop accidents and keep people safe on roads",
+      "typical: improve road safety, road safety rules, a road safety campaign, teach road safety, concern for road safety NOT for: safety of road, road security (wrong word; security means protection from crime), roads safety, traffic safety (similar, also used) | uncountable",
+      [
+        "The school teaches children about road safety.",
+        "New speed cameras should improve road safety."
+      ]
+    ]
+  ],
+  "road sign": [
+    [
+      "noun",
+      "a sign next to a road that gives drivers information or warnings",
+      "typical: read a road sign, obey a road sign, a road sign warns, a road sign says, miss a road sign NOT for: sign of road, roadsign, traffic sign (also correct), street sign (shows the name of a street) | countable",
+      [
+        "The road sign said the next town was ten miles away.",
+        "You must obey every road sign when you drive."
+      ]
+    ]
+  ],
+  "room service": [
+    [
+      "noun",
+      "a service in a hotel that brings food and drink to your room",
+      "typical: order room service, call room service, room service breakfast, room service is available, a room service menu NOT for: service of the room, a room service (not countable), room's service, rooms service | uncountable",
+      [
+        "We ordered room service for breakfast.",
+        "Room service is available until midnight."
       ]
     ]
   ],

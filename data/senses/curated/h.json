@@ -344,6 +344,28 @@
       ]
     ]
   ],
+  "health care": [
+    [
+      "noun",
+      "the services provided by doctors, nurses and hospitals to keep people healthy or treat them when they are ill",
+      "typical: provide health care, free health care, a health care system, access to health care, health care costs NOT for: healthy care, care of health, health-care as a noun (hyphen only before another noun), a health care (not countable); also healthcare as one word | uncountable",
+      [
+        "The government wants to improve health care in rural areas.",
+        "Health care is free for children in many countries."
+      ]
+    ]
+  ],
+  "health centre": [
+    [
+      "noun",
+      "a place where local people can see doctors and nurses and get medical care without going to a hospital",
+      "typical: go to the health centre, a health centre in the village, make an appointment at the health centre, the local health centre, a student health centre NOT for: UK: health centre, AmE: health center; health center (AmE spelling), centre of health, doctor's house; hospital (bigger, with beds); clinic (similar, often private) | countable",
+      [
+        "I have an appointment at the health centre at ten o'clock.",
+        "The village has a small health centre with two doctors."
+      ]
+    ]
+  ],
   "hear about": [
     [
       "verb",
@@ -375,6 +397,17 @@
       ]
     ]
   ],
+  "heart attack": [
+    [
+      "noun",
+      "a sudden serious medical problem in which the heart stops working normally, often causing severe chest pain",
+      "typical: have a heart attack, suffer a heart attack, die of a heart attack, a heart attack victim, a serious heart attack NOT for: attack of heart, heart stroke (wrong; stroke is a problem in the brain), heartattack, make a heart attack (say have) | countable",
+      [
+        "Her grandfather had a heart attack last year.",
+        "A healthy diet can reduce the risk of a heart attack."
+      ]
+    ]
+  ],
   "hence": [
     [
       "reason",
@@ -384,6 +417,17 @@
         "Demand has doubled, hence the long queues outside the shop.",
         "Our rent is low, hence we can afford better equipment.",
         "Water expands when it freezes, hence the burst pipes in winter."
+      ]
+    ]
+  ],
+  "higher education": [
+    [
+      "noun",
+      "education at a university or college after school",
+      "typical: go into higher education, higher education institutions, a higher education course, access to higher education, higher education fees NOT for: high education (wrong: use higher), upper education, higher school, tertiary education (formal, more technical), a higher education (not countable) | uncountable",
+      [
+        "More young people are going into higher education.",
+        "She works at a higher education college in Leeds."
       ]
     ]
   ],
@@ -690,6 +734,17 @@
       ]
     ]
   ],
+  "holiday resort": [
+    [
+      "noun",
+      "a place with many hotels and things to do where a lot of people go on holiday",
+      "typical: a popular holiday resort, a seaside holiday resort, stay at a holiday resort, a holiday resort in Spain, a ski holiday resort NOT for: UK: holiday resort, AmE: vacation resort; resort of holiday, holidays resort, holiday place (too general); camp (a different type of place) | countable",
+      [
+        "Benidorm is a famous holiday resort in Spain.",
+        "We stayed at a small holiday resort by the sea."
+      ]
+    ]
+  ],
   "hook up": [
     [
       "verb",
@@ -710,6 +765,17 @@
       ]
     ]
   ],
+  "hotel room": [
+    [
+      "noun",
+      "a room in a hotel that you pay to stay in",
+      "typical: book a hotel room, a hotel room with a view, a double hotel room, check into a hotel room, stay in a hotel room NOT for: room of hotel, hotelroom, room in hotel (possible, but hotel room is the usual compound) | countable",
+      [
+        "We booked a hotel room for three nights.",
+        "Her hotel room had a view of the sea."
+      ]
+    ]
+  ],
   "however": [
     [
       "contrast",
@@ -719,6 +785,28 @@
         "The hotel is beautiful. However, it is very far from the centre.",
         "The film was long. I enjoyed it, however.",
         "Many students passed. Some, however, will have to retake the exam."
+      ]
+    ]
+  ],
+  "human resources": [
+    [
+      "noun",
+      "the department in a company that deals with employing, training and looking after staff, or the people who work for a company",
+      "typical: work in human resources, the human resources department, human resources manager, contact human resources, human resources policy NOT for: human recourses (wrong: resources is the word), humans resources, personal department (wrong: personnel is related, personal means private), staff office; HR is the short form | uncountable (singular or plural verb)",
+      [
+        "Please send your application to the human resources department.",
+        "She works in human resources at a large bank."
+      ]
+    ]
+  ],
+  "human rights": [
+    [
+      "noun",
+      "the basic rights that every person should have, such as the right to be free and to be treated fairly",
+      "typical: protect human rights, human rights abuses, a human rights organisation, violate human rights, defend human rights NOT for: rights of man (old-fashioned), human right (singular, for one right only), humans rights, human's rights, the human rights is | countable (usually plural)",
+      [
+        "The organisation works to protect human rights around the world.",
+        "Everyone should respect human rights."
       ]
     ]
   ],

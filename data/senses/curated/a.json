@@ -1,4 +1,37 @@
 {
+  "academic achievement": [
+    [
+      "noun",
+      "success in school or university work, shown by marks, exams or qualifications",
+      "typical: improve academic achievement, high academic achievement, measure academic achievement, academic achievement and motivation, a student's academic achievement NOT for: academical achievement, achievements academic, academic success (similar, more general), an academic achievement (can be countable for one result) | uncountable (countable for a specific success)",
+      [
+        "Her academic achievement earned her a university scholarship.",
+        "Sleep can have an effect on academic achievement."
+      ]
+    ]
+  ],
+  "academic discipline": [
+    [
+      "noun",
+      "a subject that is studied and researched at a university, such as history or physics",
+      "typical: an academic discipline such as history, study an academic discipline, a distinct academic discipline, across academic disciplines, an established academic discipline NOT for: academical discipline, discipline academic, academic discipline (meaning order or punishment is a different sense of discipline), scientific discipline (limited to sciences) | countable",
+      [
+        "History is an academic discipline with a long tradition.",
+        "She works across several academic disciplines."
+      ]
+    ]
+  ],
+  "access to justice": [
+    [
+      "noun",
+      "the ability of people to use the courts and legal system to protect their rights, for example by getting a lawyer or legal help",
+      "typical: improve access to justice, equal access to justice, access to justice for poor people, deny access to justice, limit access to justice NOT for: access of justice, access for justice, acces to justice, an access to justice (not countable); justice access | uncountable",
+      [
+        "Legal aid gives poor people access to justice.",
+        "Long court delays can limit access to justice."
+      ]
+    ]
+  ],
   "accordingly": [
     [
       "suitable response",
@@ -70,6 +103,17 @@
       ]
     ]
   ],
+  "address book": [
+    [
+      "noun",
+      "a book or a computer file where you keep the addresses and often the phone numbers of people you know",
+      "typical: look in your address book, write someone's name in your address book, an address book on your phone, add a contact to your address book, lose your address book NOT for: adress book, book of addresses, addressbook | countable",
+      [
+        "I wrote her new phone number in my address book.",
+        "Can you find his email in your address book?"
+      ]
+    ]
+  ],
   "admittedly": [
     [
       "concession",
@@ -79,6 +123,17 @@
         "The hotel was admittedly a bit noisy, but the staff were wonderful.",
         "Admittedly, I haven't read the whole report, but I've seen the main figures.",
         "She is, admittedly, not the most experienced candidate."
+      ]
+    ]
+  ],
+  "adverse effects": [
+    [
+      "noun",
+      "bad and harmful results that something causes",
+      "typical: have an adverse effect on, suffer adverse effects, adverse effects of a drug, report adverse effects, serious adverse effects NOT for: adverse effect on, advers effects, adverse affects (wrong spelling: affect is a verb), opposite effects (different meaning); formal, use bad effects in simple speech | countable (usually plural)",
+      [
+        "The medicine can have adverse effects on some people.",
+        "Pollution has adverse effects on children's health."
       ]
     ]
   ],
@@ -103,6 +158,17 @@
         "We had dinner and went for a walk afterwards.",
         "The lecture was boring. Afterwards, we all went for coffee.",
         "Call me afterwards and tell me how it went."
+      ]
+    ]
+  ],
+  "ageing population": [
+    [
+      "noun",
+      "a population in which the proportion of older people is getting bigger",
+      "typical: an ageing population, cope with an ageing population, the problems of an ageing population, care for an ageing population, a rapidly ageing population NOT for: UK: ageing population, AmE: aging population; old population (too simple), aged population (formal, rare), population ageing (the process), growing old population | countable (usually singular)",
+      [
+        "An ageing population puts pressure on health services.",
+        "Japan has one of the most rapidly ageing populations in the world."
       ]
     ]
   ],
@@ -132,6 +198,28 @@
       [
         "In English, the verb must agree with the subject.",
         "His story agrees with what the witness said."
+      ]
+    ]
+  ],
+  "air conditioning": [
+    [
+      "noun",
+      "a system that keeps the air in a building or car cool and fresh",
+      "typical: turn on the air conditioning, a room with air conditioning, the air conditioning is broken, air conditioning in the car, an air-conditioning system NOT for: air condition (without -ing), air-conditioning as a noun in the usual sense (hyphen only before a noun), conditioner of air; informal: AC | uncountable",
+      [
+        "The hotel room has air conditioning.",
+        "Please turn on the air conditioning; it is too hot in here."
+      ]
+    ]
+  ],
+  "alarm clock": [
+    [
+      "noun",
+      "a clock that makes a noise at the time you choose, used to wake you up",
+      "typical: set the alarm clock, the alarm clock goes off, an alarm clock rings, turn off the alarm clock, forget to set your alarm clock NOT for: alarm-clock as a noun, clock alarm, wake-up clock; also just 'alarm' (I set the alarm for six) | countable",
+      [
+        "I set my alarm clock for six o'clock.",
+        "The alarm clock went off, but he stayed in bed."
       ]
     ]
   ],
@@ -193,6 +281,17 @@
       ]
     ]
   ],
+  "analytical framework": [
+    [
+      "noun",
+      "a set of ideas and methods that you use to study and explain a problem or a subject in a structured way",
+      "typical: develop an analytical framework, use an analytical framework, a useful analytical framework, an analytical framework for the study, build an analytical framework NOT for: analytic framework (also used), framework of analysis (also used), analytical frame, framework analytical | countable",
+      [
+        "The authors use an analytical framework to compare the two systems.",
+        "A clear analytical framework makes the study easier to follow."
+      ]
+    ]
+  ],
   "and": [
     [
       "addition",
@@ -246,6 +345,28 @@
       ]
     ]
   ],
+  "answer key": [
+    [
+      "noun",
+      "a list of the correct answers to the questions in a test or exercise book",
+      "typical: check your answers with the answer key, an answer key at the back of the book, the teacher's answer key, use the answer key, a separate answer key NOT for: key of answers, answers key, answerkey; correct answers (the answers themselves, not the list) | countable",
+      [
+        "You can check your work with the answer key at the back of the book.",
+        "The teacher gave us an answer key after the test."
+      ]
+    ]
+  ],
+  "apple juice": [
+    [
+      "noun",
+      "a drink made from the liquid of pressed apples",
+      "typical: a glass of apple juice, a carton of apple juice, drink apple juice, pour some apple juice, freshly squeezed apple juice NOT for: juice of apple, apple's juice, apple water; a glass of juice not a juice of apple | uncountable (countable for a serving: two apple juices)",
+      [
+        "I'll have a glass of apple juice, please.",
+        "She poured some apple juice into the children's cups."
+      ]
+    ]
+  ],
   "apply for": [
     [
       "verb",
@@ -274,6 +395,17 @@
       [
         "After long talks, they arrived at a compromise.",
         "How did you arrive at that number?"
+      ]
+    ]
+  ],
+  "artificial intelligence": [
+    [
+      "noun",
+      "the ability of computer systems to do things that normally need human intelligence, such as learning or understanding language",
+      "typical: develop artificial intelligence, artificial intelligence software, research into artificial intelligence, use artificial intelligence, an artificial intelligence system NOT for: intelligence artificial, artificial intelligences, an artificial intelligence (the system, in modern use); AI (the short form) | uncountable",
+      [
+        "Artificial intelligence is changing the way we work.",
+        "The company uses artificial intelligence to answer customer questions."
       ]
     ]
   ],

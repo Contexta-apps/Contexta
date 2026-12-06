@@ -320,6 +320,28 @@
       ]
     ]
   ],
+  "car park": [
+    [
+      "noun",
+      "an area or building where people leave their cars while they shop, work or visit a place",
+      "typical: park in the car park, find a space in the car park, a free car park, a multi-storey car park, pay at the car park NOT for: UK: car park, AmE: parking lot; carpark, parking place (for a single space), car parking place | countable",
+      [
+        "There is a large car park behind the supermarket.",
+        "We left the car in the station car park all day."
+      ]
+    ]
+  ],
+  "carbon footprint": [
+    [
+      "noun",
+      "the amount of carbon dioxide that a person, company or activity produces, used to measure the harm done to the environment",
+      "typical: reduce your carbon footprint, a large carbon footprint, calculate your carbon footprint, a company's carbon footprint, a small carbon footprint NOT for: footprint of carbon, carbon trace, CO2 footprint (informal, also used); decrease a carbon footprint (say reduce) | countable",
+      [
+        "Flying less can reduce your carbon footprint.",
+        "The company wants to cut its carbon footprint by half."
+      ]
+    ]
+  ],
   "care about": [
     [
       "verb",
@@ -366,6 +388,17 @@
       [
         "Would you care for a drink?",
         "Would you care for some tea?"
+      ]
+    ]
+  ],
+  "career path": [
+    [
+      "noun",
+      "the series of jobs and steps that a person follows during their working life",
+      "typical: choose a career path, follow a career path, a clear career path, a career path in medicine, change your career path NOT for: path of career, career way, careerpath, make a career path (say choose or follow); career ladder (promotion steps in one company) | countable",
+      [
+        "She chose a career path in teaching.",
+        "There is no fixed career path for becoming a writer."
       ]
     ]
   ],
@@ -467,6 +500,17 @@
       ]
     ]
   ],
+  "case study": [
+    [
+      "noun",
+      "a detailed study of one person, group or situation, used to learn about a wider subject",
+      "typical: carry out a case study, a case study of a company, a case study shows, use a case study, a detailed case study NOT for: study case, case-study as a noun (hyphen only before another noun), study of case, make a case study (say carry out or do) | countable",
+      [
+        "The book includes a case study of a small business.",
+        "We read a case study about a hospital in Brazil."
+      ]
+    ]
+  ],
   "cash in": [
     [
       "verb",
@@ -493,6 +537,17 @@
       [
         "The old man cashed in his chips last year.",
         "He finally cashed in his chips."
+      ]
+    ]
+  ],
+  "cash machine": [
+    [
+      "noun",
+      "a machine in or outside a bank where you can get money using a bank card",
+      "typical: use a cash machine, take money out of a cash machine, find a cash machine, the cash machine is out of order, a cash machine in the wall NOT for: UK: cash machine, AmE: ATM (also used in UK); money machine, cash automat | countable",
+      [
+        "I need to find a cash machine before we go to the market.",
+        "The cash machine ate my card."
       ]
     ]
   ],
@@ -603,6 +658,17 @@
       ]
     ]
   ],
+  "causal relationship": [
+    [
+      "noun",
+      "a connection in which one thing directly causes another",
+      "typical: a causal relationship between, establish a causal relationship, prove a causal relationship, show a causal relationship, a direct causal relationship NOT for: casual relationship (wrong word: casual means relaxed or informal), causal relation (also used), relation of cause, causative relationship; correlation (two things that happen together, but one does not necessarily cause the other) | countable",
+      [
+        "Scientists found a causal relationship between smoking and lung cancer.",
+        "There is no clear causal relationship between the two events."
+      ]
+    ]
+  ],
   "change": [
     [
       "verb",
@@ -658,6 +724,17 @@
       [
         "Can you chase up those photos?",
         "I chased up the order."
+      ]
+    ]
+  ],
+  "chat room": [
+    [
+      "noun",
+      "a place on the internet where people can send messages to each other and talk in real time",
+      "typical: join a chat room, talk in a chat room, an online chat room, a chat room for teenagers, meet someone in a chat room NOT for: chatroom, chat-room as a noun, room for chatting, talking room | countable",
+      [
+        "Children should be careful about whom they talk to in a chat room.",
+        "She met her friend in an online chat room."
       ]
     ]
   ],
@@ -841,6 +918,17 @@
       ]
     ]
   ],
+  "city centre": [
+    [
+      "noun",
+      "the main central part of a city, where there are usually many shops, offices and restaurants",
+      "typical: in the city centre, go into the city centre, a hotel in the city centre, near the city centre, the city centre is busy NOT for: UK: city centre, AmE: downtown; center of the city, centrum (Czech word), city center (AmE spelling) | countable (usually singular)",
+      [
+        "We stayed in a small hotel in the city centre.",
+        "It takes twenty minutes to walk to the city centre."
+      ]
+    ]
+  ],
   "clam up": [
     [
       "verb",
@@ -988,6 +1076,17 @@
       ]
     ]
   ],
+  "climate change": [
+    [
+      "noun",
+      "a long-term change in the world's weather, especially warmer temperatures caused by human activity",
+      "typical: fight climate change, the effects of climate change, climate change is caused by, cause climate change, act on climate change NOT for: climatic change, change of climate, the climate changes (verb use is different), a climate change (not countable), weather change (short-term) | uncountable",
+      [
+        "Scientists warn that climate change is making storms worse.",
+        "Many young people are worried about climate change."
+      ]
+    ]
+  ],
   "cling to": [
     [
       "verb",
@@ -1085,6 +1184,61 @@
       [
         "The days are closing in.",
         "Winter nights close in early."
+      ]
+    ]
+  ],
+  "clothes shop": [
+    [
+      "noun",
+      "a shop that sells clothes",
+      "typical: go to a clothes shop, work in a clothes shop, a clothes shop on the high street, a cheap clothes shop, open a clothes shop NOT for: UK: clothes shop, AmE: clothing store; cloth shop (wrong: cloth means material), shop of clothes, clothing shop (possible but less common) | countable",
+      [
+        "There is a good clothes shop near the station.",
+        "She bought a dress at a small clothes shop in town."
+      ]
+    ]
+  ],
+  "coffee break": [
+    [
+      "noun",
+      "a short rest from work when people have a cup of coffee or tea",
+      "typical: have a coffee break, take a coffee break, stop for a coffee break, during the coffee break, a short coffee break NOT for: coffee pause, break of coffee, coffe break | countable",
+      [
+        "Shall we have a coffee break after the meeting?",
+        "They talked about the project during the coffee break."
+      ]
+    ]
+  ],
+  "coffee shop": [
+    [
+      "noun",
+      "a small place where people can buy and drink coffee and other drinks, and sometimes light food",
+      "typical: meet in a coffee shop, work in a coffee shop, a coffee shop on the corner, go to a coffee shop, a coffee shop near the station NOT for: coffeeshop, coffee house (more old-fashioned), shop with coffee; in the UK also café, which is similar; in the Netherlands coffeeshop means something else | countable",
+      [
+        "We met at a coffee shop near the station.",
+        "She works part time in a coffee shop."
+      ]
+    ]
+  ],
+  "cognitive ability": [
+    [
+      "noun",
+      "the mental skills that help a person to think, learn, remember and solve problems",
+      "typical: measure cognitive ability, improve cognitive ability, a decline in cognitive ability, children's cognitive ability, general cognitive ability NOT for: cognitive abilities (plural for several skills, also correct), cognitive skills (similar), cognitional ability, ability cognitive, cognitive capacity (more formal) | countable (also uncountable in a general sense)",
+      [
+        "Reading every day can improve cognitive ability in children.",
+        "Tests were used to measure the students' cognitive ability."
+      ]
+    ]
+  ],
+  "collective responsibility": [
+    [
+      "noun",
+      "responsibility that is shared by all the members of a group, not by one person alone",
+      "typical: a sense of collective responsibility, share collective responsibility, accept collective responsibility, our collective responsibility for the environment, collective responsibility of the government NOT for: responsibility collective, collectively responsibility, a collective responsibility (possible, but usually without a), joint responsibility (similar, between two or a few people) | uncountable (countable: a collective responsibility)",
+      [
+        "Protecting the environment is our collective responsibility.",
+        "The ministers accepted collective responsibility for the decision."
       ]
     ]
   ],
@@ -1840,6 +1994,17 @@
       ]
     ]
   ],
+  "computer game": [
+    [
+      "noun",
+      "a game that you play on a computer, console or phone screen",
+      "typical: play a computer game, a computer game for children, a computer game about football, a violent computer game, buy a new computer game NOT for: game of computer, computergame, video game (AmE, also used in the UK, similar meaning); do a computer game is wrong, say play | countable",
+      [
+        "My little brother plays computer games every evening.",
+        "This computer game is too difficult for me."
+      ]
+    ]
+  ],
   "concentrate on": [
     [
       "verb",
@@ -1848,6 +2013,17 @@
       [
         "I need to concentrate on my exams.",
         "Doctors are concentrating on prevention."
+      ]
+    ]
+  ],
+  "conceptual framework": [
+    [
+      "noun",
+      "a set of main ideas and concepts that you use to organise and explain a subject or research project",
+      "typical: develop a conceptual framework, a conceptual framework for the study, build a conceptual framework, a clear conceptual framework, use a conceptual framework NOT for: concept framework, conceptional framework, framework conceptual, conceptual frame | countable",
+      [
+        "The researchers set out a conceptual framework before collecting data.",
+        "A good conceptual framework helps readers to follow the argument."
       ]
     ]
   ],
@@ -1871,6 +2047,28 @@
       [
         "The meal consisted of three dishes.",
         "The audience consisted mainly of teenagers."
+      ]
+    ]
+  ],
+  "consumer behaviour": [
+    [
+      "noun",
+      "the way people choose, buy and use goods and services, and the reasons for their choices",
+      "typical: study consumer behaviour, change in consumer behaviour, consumer behaviour patterns, understand consumer behaviour, research into consumer behaviour NOT for: UK: consumer behaviour, AmE: consumer behavior; behaviour of consumer, consumers behaviour, costumer behaviour (wrong: costumer is a different word) | uncountable",
+      [
+        "Advertising has a strong effect on consumer behaviour.",
+        "The research looks at consumer behaviour in online shops."
+      ]
+    ]
+  ],
+  "consumer rights": [
+    [
+      "noun",
+      "the legal rights that people have when they buy goods or services, for example to get a refund for a faulty product",
+      "typical: protect consumer rights, know your consumer rights, consumer rights law, defend consumer rights, consumer rights organisation NOT for: rights of consumer, customer rights (also used, less formal), consumers rights, consumer right (usually plural) | countable (usually plural)",
+      [
+        "The law protects consumer rights when you buy things online.",
+        "You can get your money back under your consumer rights."
       ]
     ]
   ],
@@ -1954,6 +2152,28 @@
       [
         "She copes well with stress.",
         "How do you cope with so much work?"
+      ]
+    ]
+  ],
+  "corporate culture": [
+    [
+      "noun",
+      "the shared attitudes, values and ways of behaving that people in a large company have",
+      "typical: an open corporate culture, change the corporate culture, a strong corporate culture, build a corporate culture, corporate culture and values NOT for: culture of corporation, firm culture, enterprise culture (a different meaning), corporation culture, cooperate culture (wrong word: corporate not cooperate) | uncountable (countable: a corporate culture)",
+      [
+        "The company has a friendly corporate culture.",
+        "It takes years to change a corporate culture."
+      ]
+    ]
+  ],
+  "cost of living": [
+    [
+      "noun",
+      "the amount of money that people need to pay for basic things such as food, housing and clothes",
+      "typical: the rising cost of living, a high cost of living, the cost of living goes up, the cost of living in London, a cost of living crisis NOT for: costs of living (usual form is singular with the), living cost (see living costs, plural, for a person's own expenses), price of living, expensiveness of life | uncountable (used with the)",
+      [
+        "The cost of living has risen sharply this year.",
+        "The cost of living is higher in the capital than in small towns."
       ]
     ]
   ],
@@ -2046,6 +2266,50 @@
       ]
     ]
   ],
+  "credit card": [
+    [
+      "noun",
+      "a plastic card that lets you buy things now and pay the bank later",
+      "typical: pay by credit card, pay with a credit card, a credit card number, use a credit card, a stolen credit card NOT for: credit-card as a noun, card of credit, credit-card payment as a verb; debit card (money comes straight from your account) | countable",
+      [
+        "Can I pay by credit card?",
+        "He lost his credit card on holiday."
+      ]
+    ]
+  ],
+  "crime rate": [
+    [
+      "noun",
+      "the number of crimes that happen in a place during a particular period of time, compared with the number of people there",
+      "typical: a high crime rate, a low crime rate, the crime rate rises, reduce the crime rate, the crime rate in the city NOT for: criminal rate, rate of crime (also possible, but less usual), crimes rate, crime level (similar) | countable (usually singular, with the)",
+      [
+        "The crime rate has gone down in our town.",
+        "The city has a low crime rate."
+      ]
+    ]
+  ],
+  "critical appraisal": [
+    [
+      "noun",
+      "a careful judgement of how good, strong or true something is, looking at both its strengths and weaknesses",
+      "typical: a critical appraisal of the evidence, carry out a critical appraisal, a critical appraisal of the theory, offer a critical appraisal, a careful critical appraisal NOT for: critic appraisal, appraisal critical, critical appraisement, criticism (can mean only negative comments) | countable (also uncountable)",
+      [
+        "The essay gives a critical appraisal of the government's policy.",
+        "Students must write a critical appraisal of two research papers."
+      ]
+    ]
+  ],
+  "critical thinking": [
+    [
+      "noun",
+      "careful thinking in which you ask questions and judge how good or reliable ideas and information are",
+      "typical: develop critical thinking, teach critical thinking, critical thinking skills, apply critical thinking, encourage critical thinking NOT for: critic thinking, critical thought (also used, less fixed), critic thinking skills, thinking critical, critically thinking | uncountable",
+      [
+        "Good teachers encourage critical thinking.",
+        "Critical thinking helps you to judge what you read online."
+      ]
+    ]
+  ],
   "cross out": [
     [
       "verb",
@@ -2054,6 +2318,50 @@
       [
         "I crossed out 'Miss' and wrote 'Ms'.",
         "Cross out the wrong answer."
+      ]
+    ]
+  ],
+  "cultural diversity": [
+    [
+      "noun",
+      "the fact that a society or group includes people from many different cultures",
+      "typical: celebrate cultural diversity, respect cultural diversity, promote cultural diversity, the cultural diversity of a city, cultural diversity in the workplace NOT for: culture diversity, diversity of cultures (also possible), cultural diversities, multicultural diversity (multicultural describes a society, not the diversity) | uncountable",
+      [
+        "The city is proud of its cultural diversity.",
+        "Schools should teach children to respect cultural diversity."
+      ]
+    ]
+  ],
+  "cultural heritage": [
+    [
+      "noun",
+      "the ideas, customs, buildings and traditions that a group of people has had for a long time and passes on to later generations",
+      "typical: preserve cultural heritage, protect our cultural heritage, a rich cultural heritage, part of our cultural heritage, a World Heritage Site (a related protected place) NOT for: culture heritage, heritage of culture, cultural inheritance (inheritance means money or property from a relative), cultural heritages | uncountable",
+      [
+        "The museum helps to preserve the country's cultural heritage.",
+        "Old folk songs are part of our cultural heritage."
+      ]
+    ]
+  ],
+  "customer complaint": [
+    [
+      "noun",
+      "a statement by a customer that they are not satisfied with a product or service",
+      "typical: deal with a customer complaint, receive a customer complaint, make a customer complaint, handle customer complaints, a customer complaint about service NOT for: complaint of customer, customers complaint, client complaint (less usual), complain to a customer (wrong order) | countable",
+      [
+        "The shop received many customer complaints about late deliveries.",
+        "She handles customer complaints at a large bank."
+      ]
+    ]
+  ],
+  "customer service": [
+    [
+      "noun",
+      "the help and attention that a company gives to its customers, or the department that does this",
+      "typical: call customer service, good customer service, customer service department, ask customer service for help, raise the level of customer service NOT for: customers service, service for customers, client service (less common); customer services (also used in BrE as a department name) | uncountable",
+      [
+        "I called customer service to ask about my order.",
+        "The shop is famous for its excellent customer service."
       ]
     ]
   ],

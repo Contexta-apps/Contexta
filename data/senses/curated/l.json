@@ -1,4 +1,15 @@
 {
+  "language school": [
+    [
+      "noun",
+      "a private school where adults and young people go to learn a foreign language",
+      "typical: attend a language school, go to a language school, study at a language school, a language school in London, enrol at a language school NOT for: school of languages, languages school, school for language; not for a normal school where languages are one subject | countable",
+      [
+        "He studies English at a language school in the evenings.",
+        "My sister works as a teacher in a language school."
+      ]
+    ]
+  ],
   "lash out": [
     [
       "verb",
@@ -425,6 +436,28 @@
       ]
     ]
   ],
+  "legal framework": [
+    [
+      "noun",
+      "the set of laws and rules within which an activity or organisation must work",
+      "typical: set up a legal framework, a clear legal framework, within the legal framework, a legal framework for trade, change the legal framework NOT for: framework of law, law framework, legal frame, juridical framework | countable (usually singular)",
+      [
+        "The new law creates a legal framework for online trade.",
+        "Companies must work within the legal framework."
+      ]
+    ]
+  ],
+  "legal system": [
+    [
+      "noun",
+      "the laws of a country and the courts and institutions that make them work",
+      "typical: the legal system works, trust the legal system, reform the legal system, a fair legal system, the British legal system NOT for: law system, juridical system (wrong register in English), system of law (possible, but less fixed), legal systems (plural when comparing countries) | countable (usually with the)",
+      [
+        "Many people have no faith in the legal system.",
+        "The country's legal system is based on old laws."
+      ]
+    ]
+  ],
   "lest": [
     [
       "preventing something bad",
@@ -673,6 +706,17 @@
       ]
     ]
   ],
+  "life expectancy": [
+    [
+      "noun",
+      "the number of years that a person is expected to live",
+      "typical: a high life expectancy, increase life expectancy, average life expectancy, life expectancy for men and women, a life expectancy of 80 years NOT for: expectation of life, life expectation, lifetime expectancy, live expectancy; length of life | countable (usually singular)",
+      [
+        "Life expectancy in this country is about eighty years.",
+        "Women usually have a longer life expectancy than men."
+      ]
+    ]
+  ],
   "light up": [
     [
       "verb",
@@ -916,6 +960,28 @@
       [
         "The film lived up to my expectations.",
         "He failed to live up to his promise."
+      ]
+    ]
+  ],
+  "living costs": [
+    [
+      "noun",
+      "the money that a person needs to pay for everyday things such as housing, food and travel",
+      "typical: high living costs, pay your living costs, living costs rise, cover your living costs, students' living costs NOT for: costs of living (more usual as the cost of living), life costs, living cost (usually plural), livings costs | countable (usually plural)",
+      [
+        "Students need money to pay their living costs.",
+        "Living costs are very high in big cities."
+      ]
+    ]
+  ],
+  "living room": [
+    [
+      "noun",
+      "the room in a house where people sit, relax and watch television",
+      "typical: sit in the living room, a living room sofa, a large living room, clean the living room, the living room window NOT for: livingroom, room for living, sitting room (British, more old-fashioned), lounge (British, also a hotel room); bedroom, dining room (different rooms) | countable",
+      [
+        "We watched a film in the living room.",
+        "Their living room has a big sofa and a fireplace."
       ]
     ]
   ],

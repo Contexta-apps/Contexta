@@ -57,6 +57,17 @@
       ]
     ]
   ],
+  "package holiday": [
+    [
+      "noun",
+      "a holiday in which you pay one price that includes travel, a hotel and sometimes meals",
+      "typical: book a package holiday, go on a package holiday, a package holiday to Spain, a cheap package holiday, a package holiday company NOT for: UK: package holiday, AmE: package tour or vacation package; packet holiday, holiday package (also used), all-inclusive (a type of package) | countable",
+      [
+        "We booked a package holiday to Greece.",
+        "A package holiday often includes flights and hotel."
+      ]
+    ]
+  ],
   "pair up": [
     [
       "verb",
@@ -228,6 +239,17 @@
       ]
     ]
   ],
+  "passport control": [
+    [
+      "noun",
+      "the place at an airport or border where officers check your passport before you enter or leave a country",
+      "typical: go through passport control, queue at passport control, wait at passport control, pass passport control, a long queue at passport control NOT for: control of passport, passports control, passport check (also used), immigration (AmE, the usual word at US airports), the passport control (usually without the) | uncountable",
+      [
+        "We had to queue for an hour at passport control.",
+        "After passport control, you can collect your luggage."
+      ]
+    ]
+  ],
   "patch up": [
     [
       "verb",
@@ -346,6 +368,17 @@
       ]
     ]
   ],
+  "petrol station": [
+    [
+      "noun",
+      "a place where you can buy petrol or diesel for your car",
+      "typical: stop at a petrol station, fill up at a petrol station, a petrol station on the motorway, the nearest petrol station, a petrol station shop NOT for: UK: petrol station, AmE: gas station; benzine station, fuel shop, petrol stop, gasoline station (rare) | countable",
+      [
+        "We stopped at a petrol station to fill the tank.",
+        "There is a petrol station next to the supermarket."
+      ]
+    ]
+  ],
   "phase out": [
     [
       "verb",
@@ -354,6 +387,17 @@
       [
         "The subsidy will be phased out next year.",
         "They phased out the old model."
+      ]
+    ]
+  ],
+  "phone number": [
+    [
+      "noun",
+      "the set of numbers that you press to call a particular telephone",
+      "typical: give someone your phone number, ask for a phone number, write down a phone number, a mobile phone number, change your phone number NOT for: telephone number (more formal, still correct), number of phone, phonenumber, tel. number | countable",
+      [
+        "Can I have your phone number?",
+        "She wrote her phone number on a piece of paper."
       ]
     ]
   ],
@@ -651,6 +695,17 @@
       ]
     ]
   ],
+  "playground": [
+    [
+      "noun",
+      "an outdoor area where children can play, often with swings and slides",
+      "typical: play in the playground, a school playground, a children's playground, an adventure playground, meet in the playground NOT for: play ground, play-ground, playing ground, playground of children; playing field (a big grass area for sports) | countable",
+      [
+        "The children are playing on the swings in the playground.",
+        "Our school playground has a football pitch and a climbing frame."
+      ]
+    ]
+  ],
   "plug in": [
     [
       "verb",
@@ -760,6 +815,28 @@
       ]
     ]
   ],
+  "police officer": [
+    [
+      "noun",
+      "a person who works for the police and whose job is to catch criminals and keep order",
+      "typical: a police officer stopped us, talk to a police officer, a police officer on duty, a senior police officer, ask a police officer for help NOT for: policeman/policewoman are also used in everyday British English; policeofficer, officer of police; police (the whole organisation, not one person: a police is wrong) | countable",
+      [
+        "A police officer asked to see my driving licence.",
+        "If you are lost, ask a police officer for directions."
+      ]
+    ]
+  ],
+  "police station": [
+    [
+      "noun",
+      "a building where police officers work and where people can report crimes",
+      "typical: go to the police station, report something at the police station, taken to the police station, the local police station, a police station near here NOT for: police office, station of police, policestation, police department (AmE, the whole organisation) | countable",
+      [
+        "I went to the police station to report my lost bag.",
+        "The police station is opposite the post office."
+      ]
+    ]
+  ],
   "polish off": [
     [
       "verb",
@@ -813,6 +890,17 @@
       ]
     ]
   ],
+  "post office": [
+    [
+      "noun",
+      "a place where you can buy stamps and send letters and parcels",
+      "typical: go to the post office, send a parcel at the post office, the post office opens at nine, a post office queue, a village post office NOT for: post-office as a noun, office of post, mail office; AmE: post office is used but mail is the usual word for letters | countable",
+      [
+        "I need to go to the post office to send this parcel.",
+        "The post office is next to the bank."
+      ]
+    ]
+  ],
   "pour out": [
     [
       "verb",
@@ -853,6 +941,17 @@
       ]
     ]
   ],
+  "power dynamics": [
+    [
+      "noun",
+      "the way in which power is shared and used between people or groups in a relationship or situation, and how it changes",
+      "typical: shifting power dynamics, power dynamics in a family, understand the power dynamics, power dynamics at work, a change in power dynamics NOT for: dynamics of power (also possible), power dynamic (singular, also used), powers dynamics, power dynamism (different word) | uncountable (used with a plural form, takes a plural verb)",
+      [
+        "The power dynamics in the team changed when a new manager arrived.",
+        "The film explores power dynamics between parents and children."
+      ]
+    ]
+  ],
   "press on": [
     [
       "verb",
@@ -861,6 +960,17 @@
       [
         "Let's just press on.",
         "Shall we press on with the minutes?"
+      ]
+    ]
+  ],
+  "prevailing assumption": [
+    [
+      "noun",
+      "an idea that most people currently accept as true, often without checking it",
+      "typical: challenge the prevailing assumption, the prevailing assumption is that, a prevailing assumption among scientists, question the prevailing assumption, contrary to the prevailing assumption NOT for: prevalent assumption (also used), prevail assumption, prevailing assumtion, assumption prevailing, prevailing view (similar phrase) | countable",
+      [
+        "The prevailing assumption is that prices will keep rising.",
+        "The study challenged the prevailing assumption about sleep."
       ]
     ]
   ],
@@ -873,6 +983,39 @@
         "You can borrow the car provided that you drive carefully.",
         "We will go provided that the weather is good.",
         "Provided that you pay on time, there is no problem."
+      ]
+    ]
+  ],
+  "public health": [
+    [
+      "noun",
+      "the health of the people in a community, and the services that protect it, such as clean water and vaccination",
+      "typical: a public health risk, public health services, a public health campaign, protect public health, a public health official NOT for: health of public, publics health, public healthcare (the health services themselves, also used), state health, general health (about a person) | uncountable",
+      [
+        "Smoking is a serious public health problem.",
+        "The city started a public health campaign against flu."
+      ]
+    ]
+  ],
+  "public opinion": [
+    [
+      "noun",
+      "what most people in a country or community think about a subject",
+      "typical: public opinion changes, public opinion is divided, a public opinion poll, influence public opinion, public opinion is against NOT for: opinion of public, publics opinion, the public opinions (not countable), people's opinion (about one group) | uncountable",
+      [
+        "Public opinion is against the new tax.",
+        "The newspapers have a big influence on public opinion."
+      ]
+    ]
+  ],
+  "public transport": [
+    [
+      "noun",
+      "buses, trains, trams and other transport that everyone can use by paying a fare",
+      "typical: travel by public transport, use public transport, public transport is cheap, improve public transport, a public transport ticket NOT for: UK: public transport, AmE: public transportation; common transport, publicly transport, state transport, the public transports (not countable) | uncountable",
+      [
+        "I go to work by public transport.",
+        "Public transport in the city is cheap and fast."
       ]
     ]
   ],

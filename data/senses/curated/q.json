@@ -1,13 +1,57 @@
 {
- "quiet down": [
-  [
-   "verb",
-   "become calm or quiet, or make someone calm or quiet",
-   "typical: quiet down, quiet sb down. NOT for: shouting.",
-   [
-    "Quiet down, please.",
-    "The crowd quieted down."
-   ]
+  "qualitative analysis": [
+    [
+      "noun",
+      "a way of studying information that looks at the quality, meaning and detail of things, for example interviews, not mainly at numbers",
+      "typical: carry out a qualitative analysis, a qualitative analysis of interviews, qualitative analysis and quantitative analysis, a qualitative analysis of the text, use qualitative analysis NOT for: quality analysis (wrong word: quality is not the adjective), qualitative analyse, analysis qualitative, qualitive analysis | uncountable (countable: a qualitative analysis)",
+      [
+        "The researchers did a qualitative analysis of twenty interviews.",
+        "Qualitative analysis can show why people behave in a certain way."
+      ]
+    ]
+  ],
+  "quality control": [
+    [
+      "noun",
+      "the process of checking products or services to make sure that they are good enough",
+      "typical: a quality control check, quality control department, strict quality control, do quality control, quality control standards NOT for: control of quality (also possible), quality controll, quality check (a single check), controlling quality; QC (short form) | uncountable",
+      [
+        "The factory has a strict quality control system.",
+        "Quality control found a fault in the new batch."
+      ]
+    ]
+  ],
+  "quality of life": [
+    [
+      "noun",
+      "how good or comfortable your life is, depending on things such as health, money, housing and freedom",
+      "typical: improve the quality of life, a high quality of life, a good quality of life, the quality of life in a city, affect your quality of life NOT for: life quality (less usual), quality of living (similar, but less fixed), qualities of life, standard of living (the amount of money people have) | uncountable",
+      [
+        "Fresh air and green parks improve the quality of life in a city.",
+        "Many people move to the country for a better quality of life."
+      ]
+    ]
+  ],
+  "quantitative analysis": [
+    [
+      "noun",
+      "a way of studying information by using numbers and statistics",
+      "typical: carry out a quantitative analysis, a quantitative analysis of the data, quantitative analysis and qualitative analysis, do a quantitative analysis, quantitative analysis shows NOT for: quantity analysis (wrong word), quantitive analysis, analysis quantitative, quantitative analyse | uncountable (countable: a quantitative analysis)",
+      [
+        "We need to do a proper quantitative analysis of this problem.",
+        "The company used quantitative analysis to study customer numbers."
+      ]
+    ]
+  ],
+  "quiet down": [
+    [
+      "verb",
+      "become calm or quiet, or make someone calm or quiet",
+      "typical: quiet down, quiet sb down. NOT for: shouting.",
+      [
+        "Quiet down, please.",
+        "The crowd quieted down."
+      ]
+    ]
   ]
- ]
 }

@@ -22,6 +22,28 @@
       ]
     ]
   ],
+  "natural disaster": [
+    [
+      "noun",
+      "a sudden event in nature, such as a flood or an earthquake, that causes great damage or loss of life",
+      "typical: suffer a natural disaster, a natural disaster strikes, victims of a natural disaster, prepare for a natural disaster, a natural disaster area NOT for: nature disaster, naturally disaster, disaster of nature, natural catastrophe (also correct, less usual) | countable",
+      [
+        "The town was badly damaged by a natural disaster.",
+        "Earthquakes and floods are natural disasters."
+      ]
+    ]
+  ],
+  "nature reserve": [
+    [
+      "noun",
+      "an area of land where animals, birds and plants are protected",
+      "typical: visit a nature reserve, a nature reserve near the coast, a protected nature reserve, a bird nature reserve, walk in a nature reserve NOT for: natural reserve, reserve of nature, nature park (similar but larger), national park (very large protected area) | countable",
+      [
+        "We walked around the nature reserve and saw many birds.",
+        "The lake is part of a nature reserve."
+      ]
+    ]
+  ],
   "nevertheless": [
     [
       "concession",
@@ -57,6 +79,17 @@
       ]
     ]
   ],
+  "noise pollution": [
+    [
+      "noun",
+      "loud or unpleasant noise from traffic, planes or machines that harms people's quality of life",
+      "typical: reduce noise pollution, noise pollution from traffic, cause noise pollution, suffer from noise pollution, noise pollution near the airport NOT for: pollution of noise, noisy pollution, sound pollution (less common), noise pollutions | uncountable",
+      [
+        "Noise pollution is a problem near the airport.",
+        "The new road will increase noise pollution in our street."
+      ]
+    ]
+  ],
   "nonetheless": [
     [
       "concession",
@@ -66,6 +99,17 @@
         "The weather was awful. Nonetheless, the match went ahead.",
         "The job pays badly, but I enjoy it nonetheless.",
         "The results were disappointing. The team, nonetheless, stayed positive."
+      ]
+    ]
+  ],
+  "normative framework": [
+    [
+      "noun",
+      "a set of rules, standards or values that show how things should be done or what is right",
+      "typical: a normative framework for the profession, develop a normative framework, within a normative framework, an ethical and normative framework, a normative framework for decision making NOT for: normal framework (wrong word: normative is about rules and standards), normative frame, framework normative, normative scheme | countable",
+      [
+        "The law provides a normative framework for the whole industry.",
+        "The article proposes a normative framework for judging fairness."
       ]
     ]
   ],

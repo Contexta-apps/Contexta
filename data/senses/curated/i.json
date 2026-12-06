@@ -1,4 +1,26 @@
 {
+  "ice cream": [
+    [
+      "noun",
+      "a very cold sweet food made from frozen cream or milk, sugar and a flavour such as fruit or chocolate",
+      "typical: vanilla ice cream, an ice cream cone, a tub of ice cream, eat ice cream, an ice cream shop NOT for: icecream, ice-cream as a noun (write two words), frozen cream | both (uncountable as a food, countable for a portion: two ice creams)",
+      [
+        "Would you like some ice cream after dinner?",
+        "The children each had an ice cream at the beach."
+      ]
+    ]
+  ],
+  "identity card": [
+    [
+      "noun",
+      "an official card with your name, photo and other personal details that shows who you are",
+      "typical: show your identity card, carry an identity card, an identity card number, apply for an identity card, a national identity card NOT for: UK: identity card (also ID card), AmE: ID card; identification card (formal); personal card, identity cart (wrong), identity paper (wrong; say identity papers or documents) | countable",
+      [
+        "You need to show your identity card at the entrance.",
+        "Each student gets an identity card on the first day."
+      ]
+    ]
+  ],
   "if": [
     [
       "condition",
@@ -181,6 +203,28 @@
       ]
     ]
   ],
+  "income tax": [
+    [
+      "noun",
+      "a tax that you pay to the government on the money you earn",
+      "typical: pay income tax, the rate of income tax, cut income tax, an income tax return, income tax goes up NOT for: tax from income, tax on income (possible but not the compound), incomes tax, an income tax (not countable); AmE: also income tax | uncountable",
+      [
+        "Employees pay income tax on their salaries.",
+        "The government has promised to cut income tax next year."
+      ]
+    ]
+  ],
+  "information technology": [
+    [
+      "noun",
+      "the use of computers and other electronic systems to store, send and work with information",
+      "typical: work in information technology, an information technology company, an information technology specialist, information technology skills, information technology and communications NOT for: informatic technology, informations technology, technology of information, IT (the short form) | uncountable",
+      [
+        "She studied information technology at university.",
+        "The school is spending more money on information technology."
+      ]
+    ]
+  ],
   "insofar as": [
     [
       "to the degree that",
@@ -202,6 +246,28 @@
         "I didn't take the bus. Instead, I walked home.",
         "She didn't reply to the email. Instead, she called him.",
         "The cinema was closed, so we went to a café instead."
+      ]
+    ]
+  ],
+  "international trade": [
+    [
+      "noun",
+      "the buying and selling of goods and services between different countries",
+      "typical: international trade rules, an increase in international trade, barriers to international trade, grow international trade, international trade agreements NOT for: trade international, internationally trade, trade between countries (not a fixed phrase), foreign trade (similar, also used), world trade (very close) | uncountable",
+      [
+        "International trade has grown quickly in recent years.",
+        "The two countries signed a new international trade agreement."
+      ]
+    ]
+  ],
+  "interpretative framework": [
+    [
+      "noun",
+      "a set of ideas and rules that you use to explain what facts, texts or events mean",
+      "typical: an interpretative framework for the data, apply an interpretative framework, develop an interpretative framework, a theoretical and interpretative framework, within an interpretative framework NOT for: interpretive framework (the shorter and more common form, also correct), interpreting framework, framework interpretative, interpretation framework | countable",
+      [
+        "The study uses an interpretative framework to explain the results.",
+        "Historians need an interpretative framework to make sense of old documents."
       ]
     ]
   ],

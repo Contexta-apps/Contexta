@@ -1,4 +1,15 @@
 {
+  "table tennis": [
+    [
+      "noun",
+      "a game in which two or four people hit a small light ball over a low net on a table",
+      "typical: play table tennis, a table tennis table, a table tennis bat, a game of table tennis, a table tennis club NOT for: tabletennis, table-tennis as a noun, tennis on table, ping-pong (informal, also correct); do table tennis is wrong, say play table tennis | uncountable",
+      [
+        "My brother and I play table tennis after school.",
+        "She won the table tennis match easily."
+      ]
+    ]
+  ],
   "tag along": [
     [
       "verb",
@@ -631,6 +642,28 @@
       ]
     ]
   ],
+  "taxi driver": [
+    [
+      "noun",
+      "a person whose job is to drive a taxi",
+      "typical: ask the taxi driver, a taxi driver drives, tip the taxi driver, a friendly taxi driver, work as a taxi driver NOT for: driver of taxi, taxidriver, taxist (not English); AmE: cab driver or taxi driver; cabbie is informal | countable",
+      [
+        "The taxi driver took us straight to the airport.",
+        "She works as a taxi driver in Manchester."
+      ]
+    ]
+  ],
+  "tea break": [
+    [
+      "noun",
+      "a short rest from work when people drink tea or coffee and sometimes have a snack",
+      "typical: have a tea break, take a tea break, stop for a tea break, a short tea break, during the tea break NOT for: tea pause, break of tea, teabreak; AmE: coffee break is more usual | countable",
+      [
+        "We have a ten-minute tea break at eleven.",
+        "The workers stopped for a tea break."
+      ]
+    ]
+  ],
   "team up": [
     [
       "verb",
@@ -760,6 +793,17 @@
       ]
     ]
   ],
+  "technological innovation": [
+    [
+      "noun",
+      "the creation of new technology or new ways of using technology",
+      "typical: rapid technological innovation, drive technological innovation, encourage technological innovation, the speed of technological innovation, a technological innovation NOT for: technical innovation (similar, less formal), innovation technological, technologic innovation, technologies innovation | uncountable (countable: a technological innovation = one new invention)",
+      [
+        "The speed of technological innovation is hard to keep up with.",
+        "The government wants to encourage technological innovation in small firms."
+      ]
+    ]
+  ],
   "tell apart": [
     [
       "verb",
@@ -836,6 +880,17 @@
         "If you are tired, then go to bed.",
         "You don't like it? Then don't buy it.",
         "It's your decision, then."
+      ]
+    ]
+  ],
+  "theoretical framework": [
+    [
+      "noun",
+      "a set of theories and ideas that a study is based on and that help to explain its results",
+      "typical: a theoretical framework for the study, develop a theoretical framework, within a theoretical framework, build a theoretical framework, the theoretical framework of the thesis NOT for: theory framework, theoretic framework, framework theoretical, theoretical frame; conceptual framework (similar, based on concepts, not theories) | countable",
+      [
+        "The thesis begins with a theoretical framework.",
+        "This theoretical framework explains why people choose their jobs."
       ]
     ]
   ],
@@ -1377,6 +1432,28 @@
       ]
     ]
   ],
+  "tour guide": [
+    [
+      "noun",
+      "a person whose job is to show tourists around a place and tell them about it",
+      "typical: follow the tour guide, a tour guide explains, an English-speaking tour guide, work as a tour guide, ask the tour guide NOT for: guide of tours, tourist guide (also correct, mainly BrE), tour leader (leads a group on a longer trip); guidebook (the book) | countable",
+      [
+        "The tour guide told us about the history of the castle.",
+        "She works as a tour guide in Prague in the summer."
+      ]
+    ]
+  ],
+  "tourist attraction": [
+    [
+      "noun",
+      "a place or thing that many tourists want to visit",
+      "typical: a popular tourist attraction, a major tourist attraction, visit a tourist attraction, a tourist attraction in the city, a tourist attraction draws visitors NOT for: attraction for tourists, touristic attraction (not English), tourist attraction place, sight (also correct for a place to see) | countable",
+      [
+        "The castle is the most popular tourist attraction in the town.",
+        "Many tourist attractions are closed on Mondays."
+      ]
+    ]
+  ],
   "trace back": [
     [
       "verb",
@@ -1418,6 +1495,61 @@
       [
         "Companies trade off price stability for short-term gains.",
         "There is a trade-off between cost and quality."
+      ]
+    ]
+  ],
+  "traffic jam": [
+    [
+      "noun",
+      "a long line of vehicles that cannot move or can only move very slowly",
+      "typical: get stuck in a traffic jam, sit in a traffic jam, a traffic jam on the motorway, a huge traffic jam, avoid the traffic jam NOT for: jam of traffic, traffic jamm, car queue, traffic block, stay in a traffic jam (say be stuck in) | countable",
+      [
+        "We were stuck in a traffic jam for an hour.",
+        "There is a long traffic jam on the way to the airport."
+      ]
+    ]
+  ],
+  "traffic lights": [
+    [
+      "noun",
+      "a set of red, yellow and green lights that tell drivers when to stop and go",
+      "typical: stop at the traffic lights, turn left at the traffic lights, wait for the traffic lights, the traffic lights turn green, jump the traffic lights NOT for: traffic lamps, lights of traffic, traffic light (singular, used in AmE and for one set); AmE also stoplight | countable (usually plural)",
+      [
+        "Turn left at the next traffic lights.",
+        "The traffic lights were red, so the car stopped."
+      ]
+    ]
+  ],
+  "train station": [
+    [
+      "noun",
+      "a place where trains stop so that passengers can get on and off, usually with a building and platforms",
+      "typical: meet at the train station, go to the train station, arrive at the train station, the main train station, a train station near my house NOT for: railway station (British, same meaning), trains station, station of train, train stop; bus station (for buses) | countable",
+      [
+        "I'll pick you up at the train station at six.",
+        "The train station is a ten-minute walk from here."
+      ]
+    ]
+  ],
+  "travel agency": [
+    [
+      "noun",
+      "a business that arranges travel and holidays for customers, for example by booking flights and hotels",
+      "typical: book a holiday at a travel agency, a travel agency in the town centre, work for a travel agency, go to a travel agency, a travel agency offers NOT for: agency of travel, tourist agency (not the usual phrase), traveling agency, travel agent (the person who works there) | countable",
+      [
+        "We booked our flights through a travel agency.",
+        "She works for a travel agency in London."
+      ]
+    ]
+  ],
+  "travel insurance": [
+    [
+      "noun",
+      "insurance that pays for problems on a trip, such as illness, lost bags or cancelled flights",
+      "typical: take out travel insurance, buy travel insurance, travel insurance covers, get travel insurance for a trip, a travel insurance policy NOT for: insurance of travel, travelling insurance, travel assurance (wrong in English), make travel insurance (say take out or buy) | uncountable",
+      [
+        "You should take out travel insurance before you go abroad.",
+        "My travel insurance covers lost luggage."
       ]
     ]
   ],
@@ -1949,6 +2081,17 @@
       [
         "I'm sure a job will turn up soon.",
         "Something always turns up."
+      ]
+    ]
+  ],
+  "tv programme": [
+    [
+      "noun",
+      "a show that is broadcast on television, such as a news show, a comedy or a documentary",
+      "typical: watch a TV programme, a TV programme about wildlife, appear on a TV programme, a popular TV programme, a TV programme starts at eight NOT for: TV program (British spelling is programme; AmE: TV show or TV program), TV programm, programme of TV | countable",
+      [
+        "My parents never miss their favourite TV programme on Friday evenings.",
+        "There is a good TV programme about space on tonight."
       ]
     ]
   ],

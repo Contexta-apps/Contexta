@@ -291,6 +291,28 @@
       ]
     ]
   ],
+  "birthday card": [
+    [
+      "noun",
+      "a card with a picture and a message that you give or send to someone on their birthday",
+      "typical: send a birthday card, get a birthday card, write a birthday card, a birthday card from my grandmother, sign a birthday card NOT for: birth day card, card for birthday, birthdaycard | countable",
+      [
+        "I forgot to buy a birthday card for my brother.",
+        "She got a lot of birthday cards this year."
+      ]
+    ]
+  ],
+  "birthday party": [
+    [
+      "noun",
+      "a party that people have to celebrate someone's birthday",
+      "typical: have a birthday party, go to a birthday party, invite someone to a birthday party, a birthday party for a child, throw a birthday party NOT for: make a birthday party, birthday celebration party, birthdayparty | countable",
+      [
+        "We are having a birthday party for my daughter on Saturday.",
+        "Are you coming to Tom's birthday party?"
+      ]
+    ]
+  ],
   "black out": [
     [
       "verb",
@@ -317,6 +339,17 @@
       [
         "Cities were blacked out during the war.",
         "The whole district was blacked out."
+      ]
+    ]
+  ],
+  "blood pressure": [
+    [
+      "noun",
+      "the force with which blood moves around your body, which a doctor measures to check your health",
+      "typical: high blood pressure, low blood pressure, have your blood pressure checked, take someone's blood pressure, blood pressure goes up NOT for: pressure of blood, blood tension, bloodpressure, a blood pressure (not countable) | uncountable",
+      [
+        "The nurse took my blood pressure.",
+        "High blood pressure can be dangerous for older people."
       ]
     ]
   ],
@@ -442,6 +475,28 @@
       [
         "She blew up at him for being late.",
         "He blew up when he heard the news."
+      ]
+    ]
+  ],
+  "boarding pass": [
+    [
+      "noun",
+      "a piece of paper or a phone screen that you show before you get on a plane",
+      "typical: show your boarding pass, print your boarding pass, check in and get a boarding pass, lose your boarding pass, a boarding pass for the flight NOT for: UK: boarding card or boarding pass, AmE: boarding pass; board pass, boarding ticket, pass for boarding | countable",
+      [
+        "Please have your boarding pass ready at the gate.",
+        "I printed my boarding pass at home."
+      ]
+    ]
+  ],
+  "body language": [
+    [
+      "noun",
+      "the movements, positions and expressions of your body that show what you think or feel without words",
+      "typical: read someone's body language, positive body language, body language shows, understand body language, use open body language NOT for: language of body, body-language as a noun, a body language (not countable), body speech | uncountable",
+      [
+        "Her body language showed that she was nervous.",
+        "Good body language can help you in a job interview."
       ]
     ]
   ],
@@ -1272,6 +1327,17 @@
       ]
     ]
   ],
+  "burden of proof": [
+    [
+      "noun",
+      "the duty to show that something is true, especially in a court case",
+      "typical: the burden of proof lies with, bear the burden of proof, shift the burden of proof, reverse the burden of proof, the burden of proof is on the prosecution NOT for: load of proof, burden of evidence, weight of proof, burden to prove; a burden of proof (usually with the) | uncountable (usually singular, with the)",
+      [
+        "In a criminal trial, the burden of proof is on the prosecution.",
+        "The burden of proof lies with the person who makes the claim."
+      ]
+    ]
+  ],
   "burn down": [
     [
       "verb",
@@ -1356,6 +1422,72 @@
       [
         "He burst into the room.",
         "Police burst into the house."
+      ]
+    ]
+  ],
+  "bus driver": [
+    [
+      "noun",
+      "a person whose job is to drive a bus",
+      "typical: ask the bus driver, a bus driver stops, the bus driver opens the doors, a friendly bus driver, become a bus driver NOT for: driver of bus, bus conductor (a different job: the person who sells tickets), busdriver | countable",
+      [
+        "The bus driver waited for us at the corner.",
+        "My uncle works as a bus driver in London."
+      ]
+    ]
+  ],
+  "bus station": [
+    [
+      "noun",
+      "a place, usually with a building, where buses start and finish their journeys and where passengers wait",
+      "typical: meet someone at the bus station, go to the bus station, the main bus station, arrive at the bus station, a bus station in the town centre NOT for: busstation, station of bus, bus stop (a small place at the side of the road, not a big building); AmE also: bus depot or bus terminal | countable",
+      [
+        "My dad picked me up at the bus station.",
+        "The bus to the airport leaves from the main bus station."
+      ]
+    ]
+  ],
+  "bus stop": [
+    [
+      "noun",
+      "a place at the side of a road where buses stop so that passengers can get on or off",
+      "typical: wait at the bus stop, get off at the next bus stop, a bus stop near my house, miss your bus stop, run to the bus stop NOT for: busstop, stop of bus, stop bus, bus station (a big building, not a street stop) | countable",
+      [
+        "I'll meet you at the bus stop outside the school.",
+        "Her house is only two minutes from the bus stop."
+      ]
+    ]
+  ],
+  "bus ticket": [
+    [
+      "noun",
+      "a piece of paper or a card that shows you have paid to travel on a bus",
+      "typical: buy a bus ticket, show your bus ticket, lose your bus ticket, a single bus ticket, a bus ticket to the city NOT for: ticket of bus, busticket, bus pass (a ticket for many journeys) | countable",
+      [
+        "You can buy a bus ticket from the driver.",
+        "I lost my bus ticket, so I had to pay again."
+      ]
+    ]
+  ],
+  "bus timetable": [
+    [
+      "noun",
+      "a list that shows the times when buses leave and arrive at each stop",
+      "typical: check the bus timetable, look at the bus timetable, the bus timetable changes, a bus timetable for Sundays, an online bus timetable NOT for: timetable of buses, bus schedule (AmE), bus time table; the timetable (without bus) is also common, but not a school timetable here | countable",
+      [
+        "I looked at the bus timetable to find the next bus.",
+        "The bus timetable changes in the summer."
+      ]
+    ]
+  ],
+  "business strategy": [
+    [
+      "noun",
+      "a plan that a company makes to achieve its goals and compete with other firms",
+      "typical: develop a business strategy, a business strategy for growth, change your business strategy, a successful business strategy, a high-risk business strategy NOT for: strategy of business, business strategic, businesses strategy, make a business strategy (say develop or draw up) | countable",
+      [
+        "The company changed its business strategy last year.",
+        "A clear business strategy is important for a new company."
       ]
     ]
   ],

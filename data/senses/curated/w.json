@@ -68,6 +68,17 @@
       ]
     ]
   ],
+  "waiting room": [
+    [
+      "noun",
+      "a room in a station, doctor's surgery or other building where people sit while they wait",
+      "typical: sit in the waiting room, a doctor's waiting room, wait in the waiting room, a crowded waiting room, a waiting room with magazines NOT for: room for waiting, waiting-room as a noun, wait room, waitingroom | countable",
+      [
+        "Please sit in the waiting room until the doctor is ready.",
+        "The waiting room was full of people with colds."
+      ]
+    ]
+  ],
   "wake up": [
     [
       "verb",
@@ -333,6 +344,17 @@
       ]
     ]
   ],
+  "washing machine": [
+    [
+      "noun",
+      "a machine that washes clothes",
+      "typical: put clothes in the washing machine, turn on the washing machine, the washing machine is broken, load the washing machine, a washing machine cycle NOT for: machine for washing, washing-machine as a noun, washer (informal, AmE), laundry machine; do not say wash machine | countable",
+      [
+        "I put the dirty shirts in the washing machine.",
+        "Our washing machine broke down last week."
+      ]
+    ]
+  ],
   "watch out": [
     [
       "verb",
@@ -452,6 +474,17 @@
       [
         "Don't wear out your welcome by staying too long.",
         "He wore out his welcome in a week."
+      ]
+    ]
+  ],
+  "weather forecast": [
+    [
+      "noun",
+      "a report that says what the weather will probably be like in the next few hours or days",
+      "typical: check the weather forecast, listen to the weather forecast, the weather forecast for tomorrow, a weather forecast says, a good weather forecast NOT for: forecast of weather, weather prevision, weather report (AmE usual), weather-forecast as a noun | countable",
+      [
+        "The weather forecast says it will rain tomorrow.",
+        "Did you hear the weather forecast for the weekend?"
       ]
     ]
   ],
@@ -1085,6 +1118,39 @@
       [
         "He worked up a business.",
         "They worked up a plan."
+      ]
+    ]
+  ],
+  "working conditions": [
+    [
+      "noun",
+      "the situation in which people do their jobs, including pay, hours, safety and the place where they work",
+      "typical: improve working conditions, poor working conditions, safe working conditions, working conditions in a factory, complain about working conditions NOT for: work conditions, conditions of work (also possible), working condition (usually plural), workings conditions | countable (usually plural)",
+      [
+        "Nurses are asking for better working conditions.",
+        "The factory was closed because of unsafe working conditions."
+      ]
+    ]
+  ],
+  "working hours": [
+    [
+      "noun",
+      "the hours of the day or week when you are at work",
+      "typical: long working hours, flexible working hours, normal working hours, outside working hours, reduce working hours NOT for: work hours (AmE also works), hours of work, working times, workhours; a working hour (singular means one hour of work) | countable (usually plural)",
+      [
+        "Our working hours are from nine to five.",
+        "Many parents ask for flexible working hours."
+      ]
+    ]
+  ],
+  "working hypothesis": [
+    [
+      "noun",
+      "an idea that you accept for now as a basis for your work, even though it is not yet proved",
+      "typical: adopt a working hypothesis, a working hypothesis is that, develop a working hypothesis, test a working hypothesis, use as a working hypothesis NOT for: working hypotesis (wrong spelling: hypothesis), work hypothesis, hypothesis working, working theory (similar but less precise) | countable",
+      [
+        "Our working hypothesis is that the new method is faster.",
+        "The scientist changed her working hypothesis after the experiment."
       ]
     ]
   ],

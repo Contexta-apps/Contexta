@@ -1,53 +1,75 @@
 {
- "join in": [
-  [
-   "verb",
-   "take part in something a group is doing",
-   "typical: join in (sth), join in the fun/conversation. NOT for: watching.",
-   [
-    "The whole village joined in the fun.",
-    "He laughed and Mattie joined in."
-   ]
-  ]
- ],
- "jot down": [
-  [
-   "verb",
-   "write a short piece of information quickly",
-   "typical: jot sth down, jot down a number/an idea. NOT for: typing a report.",
-   [
-    "Let me jot down your number.",
-    "I jotted down a few ideas."
-   ]
-  ]
- ],
- "jump in": [
-  [
-   "verb",
-   "interrupt someone or suddenly join a conversation",
-   "typical: jump in (with sth). NOT for: waiting.",
-   [
-    "Lena jumped in with a remark.",
-    "He jumped in before I'd finished."
-   ]
+  "job interview": [
+    [
+      "noun",
+      "a meeting in which an employer asks you questions to decide if you are right for a job",
+      "typical: have a job interview, go for a job interview, prepare for a job interview, pass a job interview, a job interview next week NOT for: interview for a work (say for a job), work interview, do a job interview (say have), job pass interview | countable",
+      [
+        "I have a job interview tomorrow morning.",
+        "She felt nervous before the job interview."
+      ]
+    ]
   ],
-  [
-   "verb",
-   "begin to do something quickly without thinking much",
-   "typical: jump in (with both feet). NOT for: planning.",
-   [
-    "Don't just jump in; plan first.",
-    "She jumped in and bought it."
-   ]
+  "join in": [
+    [
+      "verb",
+      "take part in something a group is doing",
+      "typical: join in (sth), join in the fun/conversation. NOT for: watching.",
+      [
+        "The whole village joined in the fun.",
+        "He laughed and Mattie joined in."
+      ]
+    ]
   ],
-  [
-   "verb",
-   "get into a car or water quickly",
-   "typical: jump in (a car/the pool). NOT for: jumping out.",
-   [
-    "Jump in! I'll give you a lift.",
-    "The kids jumped in the pool."
-   ]
+  "jot down": [
+    [
+      "verb",
+      "write a short piece of information quickly",
+      "typical: jot sth down, jot down a number/an idea. NOT for: typing a report.",
+      [
+        "Let me jot down your number.",
+        "I jotted down a few ideas."
+      ]
+    ]
+  ],
+  "judicial review": [
+    [
+      "noun",
+      "a process in which a court checks whether a decision or law made by the government or another public body is lawful",
+      "typical: seek judicial review, apply for judicial review, the case goes to judicial review, subject to judicial review, a judicial review of the decision NOT for: judicial revision (wrong word), juridical review, court review (too general), review of judge, judicious review (wrong word) | uncountable (countable: a judicial review)",
+      [
+        "The charity asked for a judicial review of the government's decision.",
+        "The case is likely to go to judicial review."
+      ]
+    ]
+  ],
+  "jump in": [
+    [
+      "verb",
+      "interrupt someone or suddenly join a conversation",
+      "typical: jump in (with sth). NOT for: waiting.",
+      [
+        "Lena jumped in with a remark.",
+        "He jumped in before I'd finished."
+      ]
+    ],
+    [
+      "verb",
+      "begin to do something quickly without thinking much",
+      "typical: jump in (with both feet). NOT for: planning.",
+      [
+        "Don't just jump in; plan first.",
+        "She jumped in and bought it."
+      ]
+    ],
+    [
+      "verb",
+      "get into a car or water quickly",
+      "typical: jump in (a car/the pool). NOT for: jumping out.",
+      [
+        "Jump in! I'll give you a lift.",
+        "The kids jumped in the pool."
+      ]
+    ]
   ]
- ]
 }
