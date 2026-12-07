@@ -247,6 +247,15 @@
         "She didn't reply to the email. Instead, she called him.",
         "The cinema was closed, so we went to a café instead."
       ]
+    ],
+    [
+      "adverb",
+      "in the place of something or someone that was just mentioned",
+      "typical: go instead, do it instead, Instead, opposite: none NOT for: tea instead coffee (use: instead of coffee) | linking, front/end",
+      [
+        "I could not go to the party, so my brother went instead.",
+        "She did not take the bus. Instead, she walked to work."
+      ]
     ]
   ],
   "international trade": [
@@ -280,6 +289,242 @@
         "If all students must attend, it follows that the room must be larger.",
         "If the data are wrong, it follows that the conclusion is wrong too.",
         "He owns the car, but it doesn't follow that he can drive it."
+      ]
+    ]
+  ],
+  "ideally": [
+    [
+      "adverb",
+      "used to say how you would like things to be, even if this is not possible",
+      "typical: ideally we, ideally you should, ideally within opposite: none NOT for: no common error | sentence, front/mid",
+      [
+        "Ideally, we would leave at six o'clock.",
+        "You should ideally drink two litres of water a day."
+      ]
+    ]
+  ],
+  "immediately": [
+    [
+      "adverb",
+      "without waiting or delay",
+      "typical: reply immediately, call immediately, start immediately opposite: later NOT for: immediatly (spelling: immediate + ly) | time, end/mid",
+      [
+        "If you feel ill, tell the teacher immediately.",
+        "She immediately recognised her old friend in the crowd."
+      ]
+    ],
+    [
+      "adverb",
+      "very soon before or after something, or very close to something",
+      "typical: immediately after, immediately before, immediately behind opposite: none NOT for: no common error | time, modifier",
+      [
+        "He left the room immediately after the lesson.",
+        "The post office is immediately behind the church."
+      ]
+    ]
+  ],
+  "implicitly": [
+    [
+      "adverb",
+      "in a way that is understood without being said directly",
+      "typical: implicitly accept, implicitly understood, implicitly criticize opposite: explicitly NOT for: implicit accepted (use the adverb before a participle: implicitly accepted) | manner, mid/modifier",
+      [
+        "By staying silent, he implicitly agreed with the plan.",
+        "The rules are implicitly understood by everyone in the team."
+      ]
+    ],
+    [
+      "adverb",
+      "completely, without any doubt (used with trust or believe)",
+      "typical: trust implicitly, believe implicitly, obey implicitly opposite: none NOT for: no common error | degree, end",
+      [
+        "She trusted her doctor implicitly.",
+        "The soldiers obeyed their leader implicitly."
+      ]
+    ]
+  ],
+  "inadvertently": [
+    [
+      "adverb",
+      "by accident, without meaning to",
+      "typical: inadvertently deleted, inadvertently revealed, inadvertently caused opposite: deliberately, intentionally NOT for: no common error | manner, mid",
+      [
+        "I inadvertently deleted the wrong file.",
+        "She inadvertently left her keys on the bus."
+      ]
+    ]
+  ],
+  "incidentally": [
+    [
+      "adverb",
+      "used to add more information or to start a new subject",
+      "typical: incidentally, quite incidentally, and incidentally opposite: none NOT for: accidentally (a different word: it means 'by mistake'; for 'by the way' use incidentally) | sentence, front/mid",
+      [
+        "Incidentally, where were you born?",
+        "The wine, incidentally, is very good with cheese."
+      ]
+    ],
+    [
+      "adverb",
+      "in a way that was not planned, but happened because of something else",
+      "typical: learn incidentally, happen incidentally, quite incidentally opposite: deliberately NOT for: no common error | manner, mid/end",
+      [
+        "I learned about the sale quite incidentally.",
+        "The error was found incidentally during the check."
+      ]
+    ]
+  ],
+  "increasingly": [
+    [
+      "adverb",
+      "more and more all the time",
+      "typical: increasingly difficult, increasingly popular, increasingly important opposite: less and less NOT for: increasing difficult (use the adverb: increasingly difficult) | degree, modifier/front",
+      [
+        "Life in big cities is increasingly expensive.",
+        "Increasingly, people shop online."
+      ]
+    ]
+  ],
+  "indeed": [
+    [
+      "adverb",
+      "used to emphasize a statement or an answer",
+      "typical: indeed true, it is indeed, indeed he opposite: none NOT for: no common error | sentence, mid/end",
+      [
+        "It was indeed a difficult exam.",
+        "'Is she coming?' 'She is indeed.'"
+      ]
+    ],
+    [
+      "adverb",
+      "used after 'very' and an adjective or adverb to make it stronger",
+      "typical: very good indeed, very much indeed, thank you indeed opposite: none NOT for: very indeed good (put indeed after the adjective: very good indeed) | degree, end",
+      [
+        "The food was very good indeed.",
+        "Thank you very much indeed."
+      ]
+    ]
+  ],
+  "independently": [
+    [
+      "adverb",
+      "without help or control from other people",
+      "typical: work independently, act independently, live independently opposite: none NOT for: work independent (use the adverb: work independently), independently of (not independently from) | manner, end; forms: more/most",
+      [
+        "The students worked independently on the project.",
+        "She lives independently in her own flat."
+      ]
+    ]
+  ],
+  "individually": [
+    [
+      "adverb",
+      "separately, one by one, not together in a group",
+      "typical: wrapped individually, treated individually, thank individually opposite: collectively, together NOT for: individual wrapped (use the adverb: individually wrapped) | manner, mid/end",
+      [
+        "The sweets are wrapped individually.",
+        "The teacher spoke to each student individually."
+      ]
+    ]
+  ],
+  "indoors": [
+    [
+      "adverb",
+      "inside a building, or into a building",
+      "typical: stay indoors, go indoors, play indoors opposite: outdoors NOT for: go to indoors (use: go indoors) | place, end",
+      [
+        "It was cold and wet, so we stayed indoors all day.",
+        "The children came indoors when it started to rain."
+      ]
+    ]
+  ],
+  "inevitably": [
+    [
+      "adverb",
+      "in a way that cannot be avoided, as is certain to happen",
+      "typical: inevitably lead, inevitably happen, inevitably fail opposite: avoidably NOT for: inevitable lead (use the adverb: inevitably lead) | sentence, front/mid",
+      [
+        "Inevitably, the meeting took longer than planned.",
+        "More traffic will inevitably lead to more accidents."
+      ]
+    ]
+  ],
+  "inherently": [
+    [
+      "adverb",
+      "as a natural part of something that cannot be separated from it",
+      "typical: inherently dangerous, inherently unfair, inherently risky opposite: accidentally NOT for: inherent dangerous (use the adverb before an adjective: inherently dangerous) | degree, modifier (formal)",
+      [
+        "Mountain climbing is inherently dangerous.",
+        "No system is inherently fair to everyone."
+      ]
+    ]
+  ],
+  "initially": [
+    [
+      "adverb",
+      "at the beginning, at first",
+      "typical: initially planned, initially thought, initially refuse opposite: finally NOT for: no common error | time, front/mid",
+      [
+        "Initially, I did not like the new school.",
+        "She initially wanted to study law."
+      ]
+    ]
+  ],
+  "inside": [
+    [
+      "noun",
+      "the region that is inside of something"
+    ],
+    [
+      "adverb",
+      "in or into a building, room or container",
+      "typical: go inside, stay inside, keys inside opposite: outside NOT for: go to inside (say go inside) | place, end",
+      [
+        "It's raining, so let's go inside.",
+        "I can hear voices inside."
+      ]
+    ]
+  ],
+  "intentionally": [
+    [
+      "adverb",
+      "in a way that you plan or want, not by accident",
+      "typical: intentionally ignore, intentionally break, intentionally hide opposite: accidentally, unintentionally NOT for: no common error | manner, mid; forms: more/most",
+      [
+        "He intentionally left the door open.",
+        "I did not intentionally hurt her."
+      ]
+    ]
+  ],
+  "interestingly": [
+    [
+      "adverb",
+      "used to introduce a fact that you think is interesting",
+      "typical: interestingly enough, interestingly none, interestingly the opposite: none NOT for: interesting enough (use the adverb: interestingly enough) | sentence, front/mid",
+      [
+        "Interestingly, none of the children liked the film.",
+        "Interestingly enough, he did not complain."
+      ]
+    ],
+    [
+      "adverb",
+      "in an interesting way",
+      "typical: interestingly written, interestingly different, tell interestingly opposite: boringly NOT for: interesting written (use the adverb: interestingly written) | manner, mid/end; forms: more/most",
+      [
+        "The book is clearly and interestingly written.",
+        "The story was told very interestingly."
+      ]
+    ]
+  ],
+  "intrinsically": [
+    [
+      "adverb",
+      "as part of the basic nature of something, not because of anything outside it",
+      "typical: intrinsically linked, intrinsically good, intrinsically motivated opposite: extrinsically NOT for: no common error | degree, modifier (formal)",
+      [
+        "Learning a language is intrinsically rewarding for many people.",
+        "The two problems are intrinsically linked."
       ]
     ]
   ]

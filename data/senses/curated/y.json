@@ -1,35 +1,75 @@
 {
- "yell at": [
-  [
-   "verb",
-   "shout at someone in an angry way",
-   "typical: yell at sb. NOT for: speaking quietly.",
-   [
-    "Don't yell at me!",
-    "She yelled at the kids."
-   ]
-  ]
- ],
- "yet": [
-  [
-   "surprising contrast",
-   "introduces something that contrasts with or surprises you after what was just said",
-   "typical: formal and written, joins clauses or starts a sentence. NOT for: time (see the other function).",
-   [
-    "It was cold, yet we enjoyed the walk.",
-    "He is rich, yet he never spends money.",
-    "The plan was simple, yet it failed."
-   ]
+  "yell at": [
+    [
+      "verb",
+      "shout at someone in an angry way",
+      "typical: yell at sb. NOT for: speaking quietly.",
+      [
+        "Don't yell at me!",
+        "She yelled at the kids."
+      ]
+    ]
   ],
-  [
-   "up to now",
-   "means until now, with something expected later",
-   "typical: with negatives and questions in present perfect: not yet, yet? NOT for: contrast.",
-   [
-    "I haven't finished yet.",
-    "Has she called yet?",
-    "The results are not ready yet."
-   ]
+  "yet": [
+    [
+      "surprising contrast",
+      "introduces something that contrasts with or surprises you after what was just said",
+      "typical: formal and written, joins clauses or starts a sentence. NOT for: time (see the other function).",
+      [
+        "It was cold, yet we enjoyed the walk.",
+        "He is rich, yet he never spends money.",
+        "The plan was simple, yet it failed."
+      ]
+    ],
+    [
+      "up to now",
+      "means until now, with something expected later",
+      "typical: with negatives and questions in present perfect: not yet, yet? NOT for: contrast.",
+      [
+        "I haven't finished yet.",
+        "Has she called yet?",
+        "The results are not ready yet."
+      ]
+    ],
+    [
+      "adverb",
+      "up to now, used in questions and negative sentences",
+      "typical: not yet, haven't done yet, has it arrived yet opposite: already NOT for: I yet haven't finished (put yet at the end: I haven't finished yet) | time, end",
+      [
+        "Have you finished your homework yet?",
+        "The bus hasn't arrived yet."
+      ]
+    ]
+  ],
+  "yearly": [
+    [
+      "adverb",
+      "once a year, or every year",
+      "typical: pay yearly, reviewed yearly, update yearly opposite: none NOT for: no common error | frequency, end",
+      [
+        "The company reviews its prices yearly.",
+        "We pay the insurance yearly, not monthly."
+      ]
+    ]
+  ],
+  "yesterday": [
+    [
+      "noun",
+      "the day before today",
+      "typical: yesterday's news, yesterday's weather, yesterday was, yesterday's game, yesterday's lesson NOT for: yesterday for the day before yesterday (use the day before yesterday) | uncountable",
+      [
+        "Yesterday was a very busy day at work.",
+        "Have you read yesterday's newspaper?"
+      ]
+    ],
+    [
+      "adverb",
+      "on the day before today",
+      "typical: yesterday morning, yesterday evening, the day before yesterday opposite: tomorrow NOT for: yesterday's morning (say yesterday morning) | time, end/front",
+      [
+        "We visited the museum yesterday.",
+        "Yesterday, it rained all day."
+      ]
+    ]
   ]
- ]
 }

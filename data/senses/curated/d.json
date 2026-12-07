@@ -722,5 +722,181 @@
         "Don't dwell on your mistakes."
       ]
     ]
+  ],
+  "daily": [
+    [
+      "noun",
+      "a newspaper that is published every day"
+    ],
+    [
+      "adverb",
+      "every day",
+      "typical: open daily, visit daily, take daily opposite: none NOT for: go there everyday (the adverb is every day, two words, or daily) | frequency, end",
+      [
+        "The shop is open daily from nine to six.",
+        "My grandmother takes a short walk daily."
+      ]
+    ],
+    [
+      "adjective",
+      "of or belonging to or occurring every day"
+    ]
+  ],
+  "decisively": [
+    [
+      "adverb",
+      "in a firm way that clearly settles something",
+      "typical: act decisively, decisively win, decisively defeated opposite: hesitantly NOT for: decisive act (use the adverb: act decisively) | manner, end/mid; forms: more/most",
+      [
+        "The government must act decisively.",
+        "She decisively won the election."
+      ]
+    ]
+  ],
+  "deeply": [
+    [
+      "adverb",
+      "used to emphasize that a feeling, belief, or opinion is very strong or sincere",
+      "typical: deeply moved, deeply sorry, deeply concerned opposite: slightly NOT for: I am deep sorry (use deeply before an adjective) | degree, mid/modifier",
+      [
+        "She was deeply upset by the news.",
+        "I am deeply sorry for the mistake."
+      ]
+    ],
+    [
+      "adverb",
+      "a long way down or into something, or using a lot of air or rest",
+      "typical: breathe deeply, sleep deeply, deeply buried opposite: none NOT for: no common error | degree, end/mid",
+      [
+        "Breathe deeply and try to relax.",
+        "The baby was sleeping deeply."
+      ]
+    ],
+    [
+      "adverb",
+      "in a serious, careful way",
+      "typical: think deeply, care deeply, consider deeply opposite: superficially NOT for: no common error | manner, end/mid",
+      [
+        "I thought deeply about my decision.",
+        "He cares deeply about the environment."
+      ]
+    ]
+  ],
+  "definitely": [
+    [
+      "adverb",
+      "without any doubt; used to make a statement stronger",
+      "typical: definitely not, definitely need, definitely worth opposite: perhaps, maybe NOT for: definately, definitly (spelling: definitely) | sentence, mid/end",
+      [
+        "I definitely need a holiday this summer.",
+        "'Will you go to the party?' 'Definitely not.'"
+      ]
+    ]
+  ],
+  "desperately": [
+    [
+      "adverb",
+      "in a way that shows you are ready to try anything because you are in a very bad situation",
+      "typical: try desperately, look desperately, struggle desperately opposite: calmly NOT for: desperate try (use the adverb: try desperately) | manner, end/mid; forms: more/most",
+      [
+        "The doctors tried desperately to save her.",
+        "He looked desperately for a way out."
+      ]
+    ],
+    [
+      "adverb",
+      "very or very much",
+      "typical: desperately need, desperately want, desperately ill opposite: slightly NOT for: no common error | degree, modifier/mid",
+      [
+        "The crops desperately need rain.",
+        "She was desperately unhappy at school."
+      ]
+    ]
+  ],
+  "differently": [
+    [
+      "adverb",
+      "in a way that is not the same as something or someone else",
+      "typical: think differently, behave differently, differently from opposite: similarly, the same NOT for: She dresses different (use the adverb differently) | manner, end; forms: more differently/most differently",
+      [
+        "My brother sees the world very differently from me.",
+        "Cats and dogs behave differently when they are afraid."
+      ]
+    ]
+  ],
+  "directly": [
+    [
+      "adverb",
+      "with no other person, thing, or step between",
+      "typical: speak directly, directly to, directly involved opposite: indirectly NOT for: no common error | manner, end/mid",
+      [
+        "You can send the form directly to the school.",
+        "She was not directly involved in the accident."
+      ]
+    ],
+    [
+      "adverb",
+      "exactly in a certain place or direction",
+      "typical: directly behind, directly opposite, directly in front of opposite: none NOT for: no common error | place, modifier",
+      [
+        "The bank is directly opposite the station.",
+        "A tall man sat directly in front of us at the cinema."
+      ]
+    ]
+  ],
+  "disproportionately": [
+    [
+      "adverb",
+      "in a way that is too large or too small in relation to something else",
+      "typical: disproportionately high, disproportionately affected, disproportionately large opposite: proportionately NOT for: no common error | degree, modifier/mid; forms: more/most",
+      [
+        "Young workers were disproportionately affected by the new rules.",
+        "The richest areas received a disproportionately large share of the money."
+      ]
+    ]
+  ],
+  "down": [
+    [
+      "adverb",
+      "to a lower place or position",
+      "typical: sit down, go down, fall down opposite: up NOT for: no common error | direction, end",
+      [
+        "Please sit down and wait here.",
+        "The child fell down on the ice."
+      ]
+    ],
+    [
+      "adverb",
+      "to a lower level, amount or volume",
+      "typical: turn down, go down, come down opposite: up NOT for: no common error | direction, end",
+      [
+        "Please turn the music down.",
+        "Prices went down last month."
+      ]
+    ],
+    [
+      "adjective",
+      "being or moving lower in position or less in some value"
+    ]
+  ],
+  "dramatically": [
+    [
+      "adverb",
+      "in a great and sudden way",
+      "typical: increase dramatically, change dramatically, fall dramatically opposite: gradually NOT for: no common error | degree, end/mid; forms: more/most",
+      [
+        "Prices rose dramatically last year.",
+        "The weather changed dramatically in an hour."
+      ]
+    ],
+    [
+      "adverb",
+      "in a way that is meant to be impressive so that people notice",
+      "typical: say dramatically, lean dramatically, pause dramatically opposite: quietly NOT for: no common error | manner, end/mid; forms: more/most",
+      [
+        "She dramatically opened the door.",
+        "He paused dramatically before he answered."
+      ]
+    ]
   ]
 }

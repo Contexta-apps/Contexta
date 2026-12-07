@@ -53,5 +53,47 @@
         "The crowd quieted down."
       ]
     ]
+  ],
+  "quickly": [
+    [
+      "adverb",
+      "in a short time, or at a high speed",
+      "typical: walk quickly, grow quickly, finish quickly opposite: slowly NOT for: fastly (the adverb of fast is fast) | manner, mid/end; forms: more/most",
+      [
+        "Please walk quickly, or we will miss the bus.",
+        "She quickly finished her homework and went out to play."
+      ]
+    ]
+  ],
+  "quietly": [
+    [
+      "adverb",
+      "without making much noise",
+      "typical: speak quietly, close the door quietly, sit quietly opposite: loudly NOT for: speak quiet (use the adverb: speak quietly) | manner, end/mid; forms: more/most",
+      [
+        "Please close the door quietly because the baby is asleep.",
+        "They were talking quietly in the kitchen."
+      ]
+    ]
+  ],
+  "quite": [
+    [
+      "adverb",
+      "fairly, but not extremely",
+      "typical: quite good, quite often, quite like opposite: none NOT for: quite and quiet look alike (quiet means not noisy) | degree, modifier/mid",
+      [
+        "The film was quite good, but a bit too long.",
+        "I quite like living in a small town."
+      ]
+    ],
+    [
+      "adverb",
+      "completely, especially in negative sentences with not quite",
+      "typical: not quite ready, quite right, quite sure opposite: none NOT for: no common error | degree, modifier",
+      [
+        "The soup isn't quite ready yet.",
+        "I'm not quite sure where she lives."
+      ]
+    ]
   ]
 }

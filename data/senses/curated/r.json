@@ -152,6 +152,24 @@
         "Turn right at the lights.",
         "He writes with his right hand."
       ]
+    ],
+    [
+      "adverb",
+      "exactly, used to stress a place or time",
+      "typical: right here, right now, right after opposite: none NOT for: no common error | degree, modifier",
+      [
+        "I left my keys right here on the table.",
+        "Call me right after the film."
+      ]
+    ],
+    [
+      "adverb",
+      "towards the right side",
+      "typical: turn right, look right, go right opposite: left NOT for: turn to right (say turn right) | direction, end",
+      [
+        "Turn right at the traffic lights.",
+        "The bank is on the corner, so don't look right or left."
+      ]
     ]
   ],
   "rip off": [
@@ -748,6 +766,229 @@
       [
         "He rushed into the room.",
         "She rushed into the shop."
+      ]
+    ]
+  ],
+  "rapidly": [
+    [
+      "adverb",
+      "quickly, especially when something changes, grows, or improves",
+      "typical: grow rapidly, change rapidly, rapidly increasing opposite: slowly NOT for: rapid growing (use the adverb: rapidly growing) | manner, end/mid; forms: more/most",
+      [
+        "The city is growing rapidly.",
+        "Technology is changing more rapidly than ever."
+      ]
+    ]
+  ],
+  "rationally": [
+    [
+      "adverb",
+      "in a calm, sensible way based on reasons, not on emotions",
+      "typical: think rationally, act rationally, behave rationally opposite: irrationally NOT for: rational think (use the adverb after the verb: think rationally) | manner, end/mid",
+      [
+        "It is hard to think rationally when you are angry.",
+        "Rationally, we know that flying is very safe."
+      ]
+    ]
+  ],
+  "readily": [
+    [
+      "adverb",
+      "quickly and easily",
+      "typical: readily available, readily accessible, readily understood opposite: with difficulty NOT for: ready available (use the adverb: readily available) | manner, mid/modifier; forms: more/most",
+      [
+        "Fresh bread is readily available here.",
+        "The information is readily accessible online."
+      ]
+    ],
+    [
+      "adverb",
+      "quickly and willingly, without complaining",
+      "typical: readily agree, readily accept, readily admit opposite: unwillingly NOT for: no common error | manner, mid",
+      [
+        "She readily agreed to help us.",
+        "He readily admitted his mistake."
+      ]
+    ]
+  ],
+  "realistically": [
+    [
+      "adverb",
+      "in a practical way, based on what is actually possible",
+      "typical: realistically expect, realistically speaking, look realistically opposite: unrealistically NOT for: no common error | sentence, front/mid",
+      [
+        "Realistically, we cannot finish this project in one week.",
+        "You can realistically expect to wait about an hour."
+      ]
+    ],
+    [
+      "adverb",
+      "in a way that shows something as it is in real life",
+      "typical: realistically painted, realistically portrayed, realistically described opposite: none NOT for: no common error | manner, mid/end",
+      [
+        "The film realistically shows life in a small village.",
+        "The artist painted the fruit very realistically."
+      ]
+    ]
+  ],
+  "really": [
+    [
+      "adverb",
+      "very, used to emphasize an adjective or adverb",
+      "typical: really good, really tired, really like opposite: none NOT for: It was real good (use really before an adjective: really good) | degree, modifier/mid; forms: more/most",
+      [
+        "This is a really good book.",
+        "I really like your new bag."
+      ]
+    ],
+    [
+      "adverb",
+      "in fact, used for what is true rather than what people think",
+      "typical: really happened, really mean, really want opposite: none NOT for: no common error | focus, mid",
+      [
+        "What really happened at the party?",
+        "He looks angry, but he is really quite kind."
+      ]
+    ]
+  ],
+  "reasonably": [
+    [
+      "adverb",
+      "quite, to a satisfactory degree, but not completely",
+      "typical: reasonably good, reasonably well, reasonably priced opposite: none NOT for: reasonably = rozumně (for the degree meaning it is 'quite'; for 'in a sensible way' see sense 2) | degree, modifier",
+      [
+        "The hotel was reasonably cheap.",
+        "He did reasonably well in the test."
+      ]
+    ],
+    [
+      "adverb",
+      "in a way that is fair or sensible",
+      "typical: behave reasonably, expect reasonably, act reasonably opposite: unreasonably NOT for: behave reasonable (use the adverb: behave reasonably) | manner, mid/end; forms: more/most",
+      [
+        "You cannot reasonably expect me to finish this today.",
+        "She reacted very reasonably to the bad news."
+      ]
+    ]
+  ],
+  "recently": [
+    [
+      "adverb",
+      "not long ago, especially a few days, weeks, or months ago",
+      "typical: recently moved, until recently, more recently opposite: none NOT for: no common error | time, front/mid/end",
+      [
+        "My cousin recently moved to Prague.",
+        "Have you seen any good films recently?"
+      ]
+    ]
+  ],
+  "reciprocally": [
+    [
+      "adverb",
+      "in a way that both sides do or give the same to each other",
+      "typical: reciprocally linked, reciprocally related, act reciprocally opposite: one-sidedly NOT for: no common error | manner, modifier/end (formal)",
+      [
+        "The two countries reciprocally opened their markets.",
+        "The two ideas are reciprocally linked."
+      ]
+    ]
+  ],
+  "regardless": [
+    [
+      "adverb",
+      "without being affected by something",
+      "typical: regardless of, regardless of age, regardless of cost opposite: because of NOT for: regardless from (use regardless of) | linking, end/mid",
+      [
+        "Everyone can join, regardless of age.",
+        "The rule applies regardless of the weather."
+      ]
+    ],
+    [
+      "adverb",
+      "in spite of problems, continuing as before",
+      "typical: carry on regardless, go on regardless, continue regardless opposite: stop NOT for: no common error | manner, end",
+      [
+        "It was raining, but they carried on regardless.",
+        "He kept working regardless."
+      ]
+    ],
+    [
+      "adjective",
+      "(usually followed by `of') without due thought or consideration"
+    ]
+  ],
+  "regularly": [
+    [
+      "adverb",
+      "at the same time each day, week, month, etc., or often",
+      "typical: exercise regularly, meet regularly, check regularly opposite: irregularly NOT for: exercise regular (use the adverb: regularly) | frequency, end/mid",
+      [
+        "I go swimming regularly, every Tuesday evening.",
+        "You should check your email regularly."
+      ]
+    ]
+  ],
+  "relatively": [
+    [
+      "adverb",
+      "fairly, when compared to other things",
+      "typical: relatively easy, relatively small, relatively new opposite: extremely NOT for: relative easy (use the adverb: relatively easy) | degree, modifier",
+      [
+        "The test was relatively easy.",
+        "This is a relatively new idea."
+      ]
+    ]
+  ],
+  "remarkably": [
+    [
+      "adverb",
+      "to a degree that is unusual or surprising",
+      "typical: remarkably well, remarkably similar, remarkably quick opposite: slightly NOT for: remarkable well (use the adverb: remarkably well) | degree, modifier/front",
+      [
+        "She plays the piano remarkably well.",
+        "Remarkably, nobody was hurt in the accident."
+      ]
+    ]
+  ],
+  "respectively": [
+    [
+      "adverb",
+      "in the same order as the things you have just said",
+      "typical: ten and five respectively, one and two respectively, first and second respectively opposite: none NOT for: respectfully (a different word: it means 'with respect'; for 'in the same order' use respectively) | linking, end",
+      [
+        "The tickets cost five and ten euros respectively.",
+        "Tom and Ann are twelve and fifteen respectively."
+      ]
+    ]
+  ],
+  "rigorously": [
+    [
+      "adverb",
+      "in a careful, thorough, and exact way",
+      "typical: rigorously tested, rigorously enforced, rigorously checked opposite: carelessly NOT for: rigorous tested (use the adverb before a participle: rigorously tested) | manner, modifier/mid",
+      [
+        "All products are rigorously tested before they are sold.",
+        "The rules are rigorously enforced in this school."
+      ]
+    ]
+  ],
+  "roughly": [
+    [
+      "adverb",
+      "not exactly, about",
+      "typical: roughly equal, roughly speaking, roughly the same opposite: exactly NOT for: no common error | degree, modifier",
+      [
+        "The trip takes roughly two hours.",
+        "The two boxes are roughly the same size."
+      ]
+    ],
+    [
+      "adverb",
+      "not gently or carefully",
+      "typical: treat roughly, push roughly, grab roughly opposite: gently NOT for: treat rough (use the adverb: treat roughly) | manner, end; forms: more/most",
+      [
+        "The guard pushed him roughly out of the room.",
+        "Do not handle the glasses roughly."
       ]
     ]
   ]

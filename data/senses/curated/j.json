@@ -71,5 +71,34 @@
         "The kids jumped in the pool."
       ]
     ]
+  ],
+  "just": [
+    [
+      "adverb",
+      "a very short time ago",
+      "typical: just finished, just arrived, just gone opposite: none NOT for: I have finished just (put just before the main verb: I have just finished) | time, mid",
+      [
+        "I have just finished my homework.",
+        "He just called me a minute ago."
+      ]
+    ],
+    [
+      "adverb",
+      "nothing more than, only",
+      "typical: just a minute, just a little, just me opposite: none NOT for: no common error | focus, mid/modifier",
+      [
+        "It's just a small cut.",
+        "I just want a glass of water."
+      ]
+    ],
+    [
+      "adverb",
+      "exactly",
+      "typical: just right, just like, just as opposite: none NOT for: no common error | degree, modifier",
+      [
+        "The shoes are just the right size.",
+        "Your answer is just as good as mine."
+      ]
+    ]
   ]
 }

@@ -347,6 +347,15 @@
         "He was shopping; meanwhile, the children were at school.",
         "The talks continue. Meanwhile, prices keep rising."
       ]
+    ],
+    [
+      "adverb",
+      "during the time that something else is happening, or between two events",
+      "typical: in the meanwhile, meanwhile back at, meanwhile elsewhere opposite: none NOT for: Meanwhile I cook, he cleans (use while to join two parts: While I cook, he cleans) | linking, front/mid",
+      [
+        "Cook the pasta for ten minutes. Meanwhile, make the sauce.",
+        "The bus is late. Meanwhile, we are waiting in the rain."
+      ]
     ]
   ],
   "meet": [
@@ -596,6 +605,15 @@
         "The hotel is clean; moreover, the staff are friendly.",
         "He is experienced and, moreover, very honest."
       ]
+    ],
+    [
+      "adverb",
+      "in addition, used to add a stronger or more important point",
+      "typical: and moreover, moreover it is, moreover there is opposite: none NOT for: no common error | linking, front/mid (formal)",
+      [
+        "The flat is cheap. Moreover, it is near the centre.",
+        "The plan is simple and, moreover, it is safe."
+      ]
     ]
   ],
   "move away": [
@@ -751,6 +769,141 @@
       [
         "I managed to muddle through the questions.",
         "The team muddled through another season."
+      ]
+    ]
+  ],
+  "mainly": [
+    [
+      "adverb",
+      "in most cases, or for the most important reason",
+      "typical: mainly because, consist mainly of, mainly due to opposite: partly NOT for: main because (use: mainly because) | degree, mid/end",
+      [
+        "I stayed at home mainly because I was tired.",
+        "The audience was made up mainly of young people."
+      ]
+    ]
+  ],
+  "maybe": [
+    [
+      "adverb",
+      "used to say that something may happen or may be true but you are not certain",
+      "typical: maybe tomorrow, maybe not, maybe we can opposite: definitely NOT for: It maybe late (two words after it: it may be late; maybe goes at the start) | sentence, front/end",
+      [
+        "Maybe it will rain tomorrow.",
+        "Maybe we can meet on Saturday."
+      ]
+    ]
+  ],
+  "merely": [
+    [
+      "adverb",
+      "only, nothing more than",
+      "typical: merely a, merely wanted, merely say opposite: also NOT for: no common error | focus, mid",
+      [
+        "He is merely a child, so be kind.",
+        "I merely asked a question."
+      ]
+    ],
+    [
+      "adverb",
+      "used to say that something is small or not important",
+      "typical: merely a joke, merely a matter, merely an idea opposite: none NOT for: no common error | focus, mid/modifier",
+      [
+        "It was merely a small mistake.",
+        "We are merely good friends."
+      ]
+    ]
+  ],
+  "metaphorically": [
+    [
+      "adverb",
+      "in a way that uses a word or an idea to mean something else, not its real meaning",
+      "typical: metaphorically speaking, metaphorically described, metaphorically dead opposite: literally NOT for: metaphoric speaking (say metaphorically speaking) | manner, mid/end",
+      [
+        "He was metaphorically in the dark about the whole plan.",
+        "The writer describes the city metaphorically as a machine."
+      ]
+    ]
+  ],
+  "monthly": [
+    [
+      "noun",
+      "a periodical that is published every month (or 12 issues per year)"
+    ],
+    [
+      "adjective",
+      "of or occurring or payable every month"
+    ],
+    [
+      "adverb",
+      "once a month, or every month",
+      "typical: pay monthly, appear monthly, meet monthly opposite: none NOT for: every monthly (use: every month, or monthly) | frequency, end",
+      [
+        "The magazine comes out monthly.",
+        "We pay the rent monthly."
+      ]
+    ]
+  ],
+  "more": [
+    [
+      "adverb",
+      "used before an adjective or adverb to show a greater degree",
+      "typical: more careful, more difficult, more quickly opposite: less NOT for: more cheaper (say cheaper; never use more with an -er form) | degree, modifier",
+      [
+        "She is more careful than her brother.",
+        "This exercise is more difficult than the last one."
+      ]
+    ],
+    [
+      "adverb",
+      "a greater number of times, or to a greater degree",
+      "typical: sleep more, work more, like more opposite: less NOT for: no common error | degree, end",
+      [
+        "You should sleep more.",
+        "We should walk more and drive less."
+      ]
+    ],
+    [
+      "adjective",
+      "(comparative of `much' used with mass nouns) a quantifier meaning greater in size or amount or extent or degree"
+    ],
+    [
+      "adjective",
+      "(comparative of `many' used with count nouns) quantifier meaning greater in number"
+    ]
+  ],
+  "most": [
+    [
+      "adverb",
+      "used before an adjective or adverb to show the greatest degree",
+      "typical: most beautiful, most interesting, most easily opposite: least NOT for: most cheapest (say cheapest; never use most with an -est form) | degree, modifier",
+      [
+        "This is the most interesting book I have read.",
+        "She is the most careful driver in our family."
+      ]
+    ],
+    [
+      "adverb",
+      "more than anything or anyone else, or more times than anything else",
+      "typical: like most, want most, most of all opposite: least NOT for: I like tennis mostly (mostly means mainly; say I like tennis most) | degree, end",
+      [
+        "Which sport do you like most?",
+        "What I miss most is my family."
+      ]
+    ],
+    [
+      "adjective",
+      "(superlative of `many' used with count nouns and often preceded by `the') quantifier meaning the greatest in number"
+    ]
+  ],
+  "mutually": [
+    [
+      "adverb",
+      "in a way that is true for both or all the people or things involved",
+      "typical: mutually beneficial, mutually exclusive, mutually agreed opposite: one-sidedly NOT for: mutual beneficial (use the adverb before an adjective: mutually beneficial) | degree, modifier",
+      [
+        "The two companies signed a mutually beneficial agreement.",
+        "These two plans are mutually exclusive, so we must choose one."
       ]
     ]
   ]

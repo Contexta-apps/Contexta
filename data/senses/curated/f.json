@@ -629,6 +629,24 @@
         "She finally finished her thesis.",
         "We finally found a flat we could afford."
       ]
+    ],
+    [
+      "adverb",
+      "after a long time, or after many problems",
+      "typical: finally arrive, finally decide, finally get opposite: at first NOT for: no common error | time, mid/front",
+      [
+        "After two hours of waiting, the bus finally came.",
+        "Finally, I found my keys under the sofa."
+      ]
+    ],
+    [
+      "adverb",
+      "used to introduce the last thing in a series of things or actions",
+      "typical: Finally, ...; and finally opposite: firstly NOT for: at the end as a list word (use finally or lastly) | linking, front",
+      [
+        "Finally, I would like to thank all of you for coming.",
+        "First we ate, then we talked, and finally we went home."
+      ]
     ]
   ],
   "find out": [
@@ -1091,6 +1109,166 @@
         "The plan is cheap. Furthermore, it is easy to carry out.",
         "The report is late; furthermore, it contains errors.",
         "The software is free and, furthermore, it works offline."
+      ]
+    ]
+  ],
+  "fairly": [
+    [
+      "adverb",
+      "more than a little, but much less than very",
+      "typical: fairly good, fairly easy, fairly well opposite: none NOT for: fair good (use the adverb: fairly good), fairly vs rather (fairly is used with positive words: fairly good, not fairly bad) | degree, modifier",
+      [
+        "The test was fairly easy.",
+        "She speaks English fairly well."
+      ]
+    ],
+    [
+      "adverb",
+      "in a way that is fair, honest, and reasonable",
+      "typical: treat fairly, judge fairly, play fairly opposite: unfairly NOT for: treat fair (use the adverb: treat fairly) | manner, end/mid; forms: more/most",
+      [
+        "The teacher treats all students fairly.",
+        "He did not play fairly in the game."
+      ]
+    ]
+  ],
+  "far": [
+    [
+      "adverb",
+      "at a great distance",
+      "typical: far away, how far, as far as opposite: near NOT for: We drove far today (in positive sentences say a long way) | place, end; forms: further/furthest",
+      [
+        "How far is it to the station?",
+        "The shop is not far from my house."
+      ]
+    ],
+    [
+      "adverb",
+      "very much, or by a great amount",
+      "typical: far better, far too big, far more opposite: slightly NOT for: far more better (say far better) | degree, modifier",
+      [
+        "This bag is far better than my old one.",
+        "The soup is far too hot to eat."
+      ]
+    ]
+  ],
+  "fast": [
+    [
+      "noun",
+      "abstaining from food"
+    ],
+    [
+      "adjective",
+      "acting or moving or capable of acting or moving quickly"
+    ],
+    [
+      "adverb",
+      "at a high speed, or in a short time",
+      "typical: run fast, drive fast, grow fast opposite: slowly NOT for: fastly (the adverb of fast is fast) | manner, end; forms: faster/fastest",
+      [
+        "Don't drive so fast in the town.",
+        "The boy ran fast to catch the bus."
+      ]
+    ]
+  ],
+  "firmly": [
+    [
+      "adverb",
+      "in a strong and steady way, or in a way that shows you will not change your mind",
+      "typical: hold firmly, firmly believe, firmly refuse opposite: loosely, weakly NOT for: hold firm (use the adverb: hold firmly); hold something strongly (say firmly or tightly) | manner, end/mid; forms: more/most",
+      [
+        "Hold the rope firmly with both hands.",
+        "He firmly refused to change his plans."
+      ]
+    ]
+  ],
+  "formally": [
+    [
+      "adverb",
+      "in an official way",
+      "typical: formally announce, formally approved, formally open opposite: informally NOT for: no common error | manner, mid/end; forms: more/most",
+      [
+        "The president formally opened the new bridge.",
+        "The plan was formally approved last week."
+      ]
+    ],
+    [
+      "adverb",
+      "in a polite and serious way",
+      "typical: speak formally, dress formally, bow formally opposite: informally NOT for: dress formal (use the adverb: dress formally) | manner, end",
+      [
+        "He spoke formally to the guests.",
+        "Please dress formally for the dinner."
+      ]
+    ]
+  ],
+  "fortunately": [
+    [
+      "adverb",
+      "used to say that something good happened because of luck",
+      "typical: fortunately for, fortunately no one, fortunately it opposite: unfortunately NOT for: Fortunate, nobody was hurt (use the adverb Fortunately,) | sentence, front/mid",
+      [
+        "Fortunately, nobody was hurt in the accident.",
+        "We forgot the map, but fortunately my sister knew the way."
+      ]
+    ]
+  ],
+  "forward": [
+    [
+      "adverb",
+      "towards the front, or in the direction you are facing",
+      "typical: lean forward, step forward, move forward opposite: backwards, back NOT for: look forward to see you (use: look forward to seeing you) | direction, end; forms: further forward/furthest forward",
+      [
+        "Please move forward so that everyone can see the screen.",
+        "He leaned forward and whispered something to me."
+      ]
+    ],
+    [
+      "adjective",
+      "at or near or directed toward the front"
+    ]
+  ],
+  "freely": [
+    [
+      "adverb",
+      "without anyone stopping or limiting what you do, or without anything stopping a movement",
+      "typical: speak freely, move freely, travel freely opposite: none NOT for: free to speak vs freely speak (after the verb: speak freely); free = no cost, freely = without limits | manner, end/mid; forms: more/most",
+      [
+        "In this country people can speak freely about politics.",
+        "The dog ran freely in the garden."
+      ]
+    ]
+  ],
+  "frequently": [
+    [
+      "adverb",
+      "very often, many times",
+      "typical: frequently asked, frequently used, frequently late opposite: rarely NOT for: no common error | frequency, mid/end; forms: more/most",
+      [
+        "Trains are frequently late in winter.",
+        "She frequently visits her grandmother."
+      ]
+    ]
+  ],
+  "fully": [
+    [
+      "adverb",
+      "completely, to the greatest degree",
+      "typical: fully understand, fully equipped, fully booked opposite: partly NOT for: full understand (use the adverb: fully understand) | degree, mid/modifier",
+      [
+        "I fully understand your problem.",
+        "The hotel is fully booked this weekend."
+      ]
+    ]
+  ],
+  "fundamentally": [
+    [
+      "adverb",
+      "in the most important or basic way",
+      "typical: fundamentally different, fundamentally wrong, fundamentally change opposite: slightly NOT for: fundamental different (use the adverb: fundamentally different) | degree, modifier/front",
+      [
+        "The two plans are fundamentally different.",
+        "Fundamentally, we agree on the main point."
       ]
     ]
   ]

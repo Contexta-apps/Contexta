@@ -52,6 +52,24 @@
         "Demand fell sharply; accordingly, the company reduced its prices.",
         "The data was incomplete. Accordingly, the study was repeated."
       ]
+    ],
+    [
+      "adverb",
+      "in a way that fits the situation or what someone has said or done",
+      "typical: act accordingly, treat accordingly, plan accordingly opposite: none NOT for: accordingly to (use according to; accordingly has no 'to') | manner, end",
+      [
+        "The weather will change, so dress accordingly.",
+        "He broke the rules and was punished accordingly."
+      ]
+    ],
+    [
+      "adverb",
+      "as a result of something that has been said or done, therefore",
+      "typical: and accordingly, accordingly we, accordingly the government opposite: none NOT for: no common error | linking, front (formal)",
+      [
+        "The rules changed. Accordingly, we had to change our plans.",
+        "Prices rose last year. Accordingly, many people spent less."
+      ]
     ]
   ],
   "act out": [
@@ -124,6 +142,15 @@
         "Admittedly, I haven't read the whole report, but I've seen the main figures.",
         "She is, admittedly, not the most experienced candidate."
       ]
+    ],
+    [
+      "adverb",
+      "used when you agree that something is true, but want to add another point",
+      "typical: admittedly small, admittedly, though admittedly opposite: none NOT for: no common error | sentence, front/mid",
+      [
+        "Admittedly, the flat is small, but it is cheap.",
+        "He is young, admittedly, but he is very careful."
+      ]
     ]
   ],
   "adverse effects": [
@@ -158,6 +185,15 @@
         "We had dinner and went for a walk afterwards.",
         "The lecture was boring. Afterwards, we all went for coffee.",
         "Call me afterwards and tell me how it went."
+      ]
+    ],
+    [
+      "adverb",
+      "at a later time, after something that has just been mentioned",
+      "typical: soon afterwards, shortly afterwards, a week afterwards opposite: beforehand NOT for: I will call you after (say afterwards, or after + noun: after dinner) | time, end/front",
+      [
+        "We had dinner, and afterwards we watched a film.",
+        "He left the party and went home soon afterwards."
       ]
     ]
   ],
@@ -267,6 +303,15 @@
         "Also, don't forget to lock the door.",
         "Also, we should check the opening hours."
       ]
+    ],
+    [
+      "adverb",
+      "used to add something to what you have already said",
+      "typical: also like, also called, not only ... but also opposite: none NOT for: I don't like it also (in negatives use either); I like tea also (at the end say too or as well) | focus, mid",
+      [
+        "She sings and also plays the guitar.",
+        "My teacher is also my neighbour."
+      ]
     ]
   ],
   "alternatively": [
@@ -278,6 +323,15 @@
         "You can take the train; alternatively, you can go by bus.",
         "We could meet at the café; alternatively, we could just talk online.",
         "Add a little water. Alternatively, use milk for a creamier sauce."
+      ]
+    ],
+    [
+      "adverb",
+      "used to suggest a different choice or possibility",
+      "typical: or alternatively, alternatively you can, alternatively we could opposite: none NOT for: no common error | linking, front/mid",
+      [
+        "You can go by train. Alternatively, you can take the bus.",
+        "We could eat out or, alternatively, cook at home."
       ]
     ]
   ],
@@ -513,6 +567,394 @@
         "At first, I couldn't understand the accent, but now it's easy.",
         "At first the water felt very cold.",
         "I didn't like her at first, but we became good friends."
+      ]
+    ]
+  ],
+  "abroad": [
+    [
+      "adverb",
+      "in or to a foreign country",
+      "typical: go abroad, live abroad, study abroad opposite: at home NOT for: go to abroad, live in abroad (abroad needs no preposition) | place, end",
+      [
+        "My sister wants to study abroad next year.",
+        "We never travelled abroad when I was a child."
+      ]
+    ],
+    [
+      "adjective",
+      "in a foreign country"
+    ]
+  ],
+  "abruptly": [
+    [
+      "adverb",
+      "suddenly and without warning",
+      "typical: stop abruptly, end abruptly, change abruptly opposite: gradually NOT for: abrupt stop (use the adverb: stop abruptly) | manner, end/mid",
+      [
+        "The music stopped abruptly.",
+        "She stood up abruptly and left the room."
+      ]
+    ],
+    [
+      "adverb",
+      "in a rude or unfriendly short way",
+      "typical: speak abruptly, answer abruptly, reply abruptly opposite: politely NOT for: no common error | manner, end",
+      [
+        "He answered abruptly and turned away.",
+        "She spoke abruptly to the waiter."
+      ]
+    ]
+  ],
+  "accurately": [
+    [
+      "adverb",
+      "in a way that is exactly correct, with no mistakes",
+      "typical: measure accurately, describe accurately, predict accurately opposite: inaccurately NOT for: accuratly (spelling: accurately), describe accurate (use the adverb: accurately) | manner, mid/end; forms: more/most",
+      [
+        "The scale measures weight very accurately.",
+        "She accurately described the man to the police."
+      ]
+    ]
+  ],
+  "actively": [
+    [
+      "adverb",
+      "in a way that involves doing things with energy, not just waiting or watching",
+      "typical: actively involved, actively seek, actively encourage opposite: passively NOT for: be active involved (use actively before an adjective: actively involved) | manner, mid/end; forms: more/most",
+      [
+        "She is actively looking for a new job.",
+        "Many students actively take part in school clubs."
+      ]
+    ]
+  ],
+  "actually": [
+    [
+      "adverb",
+      "used in speech to add new information, give your opinion, or change what you said",
+      "typical: actually I think, actually no, actually yes opposite: none NOT for: actually means in fact, not at the present time (the Czech aktuálně is currently or now) | sentence, front/end (spoken)",
+      [
+        "Actually, I don't think I want to go out tonight.",
+        "I've known her for years. Since we were children, actually."
+      ]
+    ],
+    [
+      "adverb",
+      "used to say what is really true, not what people think",
+      "typical: actually happened, actually want, not actually opposite: none NOT for: actually means in fact, not at the present time (the Czech aktuálně is currently or now) | focus, mid",
+      [
+        "He looks young, but he is actually forty.",
+        "Did you actually see the accident?"
+      ]
+    ]
+  ],
+  "additionally": [
+    [
+      "adverb",
+      "in addition to what has already been said",
+      "typical: and additionally, additionally there is, additionally you will opposite: none NOT for: no common error | linking, front/mid (formal)",
+      [
+        "The course is free. Additionally, all books are provided.",
+        "The hotel has a pool. Additionally, it has a gym."
+      ]
+    ]
+  ],
+  "adequately": [
+    [
+      "adverb",
+      "in a way that is enough for a particular purpose, but not more than that",
+      "typical: adequately prepared, adequately insured, adequately explained opposite: inadequately NOT for: adequate prepared (use the adverb: adequately prepared) | manner, mid; forms: more/most",
+      [
+        "The room is adequately lit for reading.",
+        "Are the children adequately dressed for the cold?"
+      ]
+    ]
+  ],
+  "again": [
+    [
+      "adverb",
+      "one more time, after something has already happened before",
+      "typical: say again, try again, come again opposite: none NOT for: no common error | frequency, end",
+      [
+        "Can you say that again, please?",
+        "I lost my keys again yesterday."
+      ]
+    ]
+  ],
+  "allegedly": [
+    [
+      "adverb",
+      "used for something that people say is true, but nobody has proved",
+      "typical: allegedly stolen, allegedly took, allegedly killed opposite: proven NOT for: no common error | sentence, mid (formal)",
+      [
+        "The painting was allegedly stolen from a museum.",
+        "He allegedly lied to the police."
+      ]
+    ]
+  ],
+  "almost": [
+    [
+      "adverb",
+      "very nearly, but not completely",
+      "typical: almost ready, almost every day, almost always opposite: none NOT for: almost not (say hardly, or almost never) | degree, mid/modifier",
+      [
+        "Dinner is almost ready.",
+        "She almost missed the bus this morning."
+      ]
+    ]
+  ],
+  "already": [
+    [
+      "adverb",
+      "before now, or before a certain time",
+      "typical: already finished, already know, already there opposite: not yet NOT for: I already was tired (put already after be: I was already tired) | time, mid/end",
+      [
+        "I have already done my homework.",
+        "We were already at the station when the train came."
+      ]
+    ],
+    [
+      "adverb",
+      "sooner than expected, or earlier than you thought",
+      "typical: already here, already ten o'clock, eaten already opposite: none NOT for: Have you already eaten? as a plain question (already shows surprise; ask Have you eaten yet?) | time, mid/end",
+      [
+        "Is it six o'clock already?",
+        "You have finished all that work already?"
+      ]
+    ]
+  ],
+  "altogether": [
+    [
+      "noun",
+      "informal terms for nakedness"
+    ],
+    [
+      "adverb",
+      "completely",
+      "typical: stop altogether, vanish altogether, ban altogether opposite: partly NOT for: all together (two words) means 'all at the same time or place', altogether means completely or in total | degree, end",
+      [
+        "The old custom has disappeared altogether.",
+        "He gave up smoking altogether."
+      ]
+    ],
+    [
+      "adverb",
+      "in total, when you add everything together",
+      "typical: five altogether, owe altogether, cost altogether opposite: each NOT for: no common error | degree, end",
+      [
+        "There were ten people altogether in the room.",
+        "How much is that altogether?"
+      ]
+    ]
+  ],
+  "always": [
+    [
+      "adverb",
+      "every time, or at all times",
+      "typical: always happy, always on time, always say opposite: never NOT for: Always I go (put always before the main verb and after be: I always go) | frequency, mid",
+      [
+        "I always brush my teeth before bed.",
+        "He is always happy to help."
+      ]
+    ]
+  ],
+  "ambiguously": [
+    [
+      "adverb",
+      "in a way that can be understood in more than one way",
+      "typical: ambiguously worded, answer ambiguously, ambiguously phrased opposite: clearly NOT for: ambiguous worded (use the adverb: ambiguously worded) | manner, mid/end",
+      [
+        "The rule was ambiguously worded.",
+        "She answered ambiguously, so nobody was sure."
+      ]
+    ]
+  ],
+  "analytically": [
+    [
+      "adverb",
+      "in a way that studies the parts of something carefully and in detail",
+      "typical: think analytically, analytically minded, examine analytically opposite: emotionally NOT for: analytical think (use the adverb: think analytically) | manner, end/mid; forms: more/most",
+      [
+        "She thinks analytically about every problem.",
+        "The data were examined analytically."
+      ]
+    ]
+  ],
+  "anywhere": [
+    [
+      "adverb",
+      "in or to any place, no matter which",
+      "typical: go anywhere, look anywhere, anywhere else opposite: nowhere, somewhere NOT for: I didn't go nowhere (after not use anywhere) | place, end",
+      [
+        "We didn't go anywhere interesting last weekend.",
+        "You can sit anywhere you like."
+      ]
+    ]
+  ],
+  "apart": [
+    [
+      "adverb",
+      "with a distance or a period of time between two people or things; not together",
+      "typical: far apart, live apart, two metres apart opposite: together, close NOT for: the two words a part (= one piece of something) and apart are different | place, end; forms: farther apart/farthest apart",
+      [
+        "My parents live far apart, so we only see them at weekends.",
+        "Keep the two dogs apart or they will fight."
+      ]
+    ],
+    [
+      "adverb",
+      "into separate pieces",
+      "typical: take apart, come apart, pull apart opposite: together NOT for: no common error | direction, end",
+      [
+        "He took the old radio apart to see how it worked.",
+        "The toy is cheap and it came apart in my hands."
+      ]
+    ],
+    [
+      "adjective",
+      "remote and separate physically or socially; ; - W.H.Hudson"
+    ]
+  ],
+  "apparently": [
+    [
+      "adverb",
+      "used to say that you have heard that something is true, although you are not completely sure",
+      "typical: apparently not, apparently she, apparently the opposite: none NOT for: apparently = obviously (apparently means it seems so, not that it is clear) | sentence, front/end",
+      [
+        "Apparently, the film starts at eight.",
+        "He is not coming today, apparently."
+      ]
+    ],
+    [
+      "adverb",
+      "according to how something looks or seems, although you cannot be sure",
+      "typical: apparently unaware, apparently happy, apparently without opposite: none NOT for: apparent unaware (use the adverb: apparently unaware) | sentence, mid/modifier",
+      [
+        "The two men were apparently unaware of the danger.",
+        "The driver was apparently asleep when the car hit the wall."
+      ]
+    ]
+  ],
+  "appropriately": [
+    [
+      "adverb",
+      "in a way that is right or suitable for the time, situation, or purpose",
+      "typical: appropriately dressed, act appropriately, respond appropriately opposite: inappropriately NOT for: appropriate dressed (use the adverb: appropriately dressed) | manner, mid/end; forms: more/most",
+      [
+        "Please dress appropriately for the interview.",
+        "She responded appropriately to the question."
+      ]
+    ]
+  ],
+  "approximately": [
+    [
+      "adverb",
+      "a little more or a little less than a number or amount",
+      "typical: approximately ten, approximately half, approximately two hours opposite: exactly NOT for: approximatelly (spelling: approximately) | degree, modifier/end",
+      [
+        "The journey takes approximately two hours.",
+        "We need approximately three eggs for this cake."
+      ]
+    ]
+  ],
+  "arguably": [
+    [
+      "adverb",
+      "used to say that you think something is probably true, and you can give reasons",
+      "typical: arguably the best, arguably the most, arguably true opposite: definitely NOT for: no common error | sentence, mid",
+      [
+        "This is arguably the best film of the year.",
+        "She is arguably the finest player in the team."
+      ]
+    ]
+  ],
+  "around": [
+    [
+      "adverb",
+      "in or to many different places or directions",
+      "typical: walk around, look around, travel around opposite: none NOT for: no common error | direction, end",
+      [
+        "We walked around the old town all afternoon.",
+        "She turned and looked around, but nobody was there."
+      ]
+    ],
+    [
+      "adverb",
+      "a little more or less than a number, time or amount, used when you do not know it exactly",
+      "typical: around ten o'clock, around fifty people, around noon opposite: exactly NOT for: around of fifty people (say around fifty people) | degree, modifier",
+      [
+        "There were around fifty people at the party.",
+        "I will call you around six o'clock."
+      ]
+    ]
+  ],
+  "astonishingly": [
+    [
+      "adverb",
+      "in a way that is very surprising",
+      "typical: astonishingly good, astonishingly quick, astonishingly beautiful opposite: unsurprisingly NOT for: astonishing good (use the adverb: astonishingly good) | degree, modifier/front",
+      [
+        "She has an astonishingly good voice.",
+        "Astonishingly, nobody noticed the mistake."
+      ]
+    ]
+  ],
+  "authentically": [
+    [
+      "adverb",
+      "in a real or true way, not copied",
+      "typical: authentically Italian, authentically made, authentically restored opposite: falsely NOT for: authentic restored (use the adverb: authentically restored) | manner, mid/modifier; forms: more/most",
+      [
+        "The restaurant is authentically Italian.",
+        "The house was authentically restored."
+      ]
+    ]
+  ],
+  "automatically": [
+    [
+      "adverb",
+      "as a result of a situation or action, without anyone having to do anything more",
+      "typical: automatically receive, automatically renew, automatically included opposite: manually NOT for: automaticly, automaticaly (spelling: automatically) | manner, mid/end",
+      [
+        "You will automatically receive an email when your order is ready.",
+        "The subscription renews automatically every year."
+      ]
+    ],
+    [
+      "adverb",
+      "by the action of a machine, without a person making it work",
+      "typical: open automatically, switch off automatically, turn on automatically opposite: manually NOT for: no common error | manner, end/mid",
+      [
+        "The lights turn on automatically when you walk in.",
+        "The doors close automatically after ten seconds."
+      ]
+    ],
+    [
+      "adverb",
+      "without thinking about what you are doing",
+      "typical: answer automatically, say automatically, react automatically opposite: deliberately NOT for: no common error | manner, mid/end",
+      [
+        "When she heard her name, she automatically turned round.",
+        "I automatically said yes before I had time to think."
+      ]
+    ]
+  ],
+  "away": [
+    [
+      "adverb",
+      "to a different place, or not near to a person or place",
+      "typical: go away, run away, stay away opposite: back NOT for: stay away the dog (say stay away from the dog) | direction, end",
+      [
+        "The cat ran away when the dog came.",
+        "Please keep the knife away from the baby."
+      ]
+    ],
+    [
+      "adverb",
+      "at a certain distance from a place, or at a certain time from now",
+      "typical: ten minutes away, far away, a week away opposite: nearby NOT for: five kilometres from away (put away after the distance: five kilometres away) | place, end",
+      [
+        "The station is ten minutes away.",
+        "My birthday is only a week away."
       ]
     ]
   ]

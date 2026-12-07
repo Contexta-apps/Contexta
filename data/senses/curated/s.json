@@ -1249,6 +1249,24 @@
         "The first group improved; similarly, the second did too.",
         "Prices rose last year. Similarly, wages went up."
       ]
+    ],
+    [
+      "adverb",
+      "in a similar way",
+      "typical: similarly priced, similarly dressed, similarly sized opposite: differently NOT for: similar dressed (use the adverb: similarly dressed) | manner, mid/modifier",
+      [
+        "The two sisters are similarly dressed.",
+        "Both books are similarly priced."
+      ]
+    ],
+    [
+      "adverb",
+      "used to add a second fact that is like the first one",
+      "typical: and similarly, similarly in, similarly here opposite: none NOT for: no common error | linking, front",
+      [
+        "Prices of food went up. Similarly, rents also rose.",
+        "Cats like warm places. Similarly, dogs enjoy sleeping in the sun."
+      ]
     ]
   ],
   "since": [
@@ -1814,6 +1832,15 @@
         "I asked for him specifically.",
         "The course is designed specifically for beginners.",
         "Specifically, we need three more people."
+      ]
+    ],
+    [
+      "adverb",
+      "for one particular person or thing only, or in a clear and exact way",
+      "typical: specifically designed, specifically asked, specifically for opposite: generally NOT for: specific designed (use the adverb: specifically designed) | focus, mid",
+      [
+        "This room is specifically designed for children.",
+        "I specifically asked you to be here at eight."
       ]
     ]
   ],
@@ -3020,6 +3047,350 @@
       [
         "Switch over to BBC 2.",
         "Let's switch over."
+      ]
+    ]
+  ],
+  "safely": [
+    [
+      "adverb",
+      "without being hurt, damaged, or lost, and without danger",
+      "typical: arrive safely, drive safely, get home safely opposite: dangerously NOT for: arrive safe, drive safe (after a verb use safely) | manner, end/mid; forms: more/most",
+      [
+        "Text me when you get home safely.",
+        "Please drive safely in the snow."
+      ]
+    ]
+  ],
+  "seemingly": [
+    [
+      "adverb",
+      "appearing to be so, though it may not be true",
+      "typical: seemingly impossible, seemingly endless, seemingly unaware opposite: really NOT for: seeming impossible (use the adverb: seemingly impossible) | degree, modifier",
+      [
+        "It was a seemingly impossible task.",
+        "She stood there, seemingly unaware of the noise."
+      ]
+    ]
+  ],
+  "separately": [
+    [
+      "adverb",
+      "not together, but one by one or in a different place",
+      "typical: live separately, pay separately, treated separately opposite: together NOT for: seperately (spelling: sep-a-rate-ly) | manner, end",
+      [
+        "We arrived separately, so we did not travel together.",
+        "Can we pay separately, please?"
+      ]
+    ]
+  ],
+  "seriously": [
+    [
+      "adverb",
+      "to a great degree, very much",
+      "typical: seriously ill, seriously injured, seriously damaged opposite: slightly NOT for: serious ill (use the adverb: seriously ill) | degree, modifier",
+      [
+        "Two people were seriously injured in the accident.",
+        "I am seriously worried about the exam."
+      ]
+    ],
+    [
+      "adverb",
+      "in a way that is not joking, because something is important",
+      "typical: talk seriously, think seriously, seriously consider opposite: jokingly NOT for: no common error | manner, end/mid; forms: more/most",
+      [
+        "We need to talk seriously about money.",
+        "She is seriously thinking about moving abroad."
+      ]
+    ]
+  ],
+  "significantly": [
+    [
+      "adverb",
+      "in an important way, to an important degree",
+      "typical: significantly different, increase significantly, significantly better opposite: slightly NOT for: significant different (use the adverb: significantly different) | degree, modifier/end",
+      [
+        "The price has risen significantly since last year.",
+        "Her work is significantly better this term."
+      ]
+    ],
+    [
+      "adverb",
+      "used to say that something is very important",
+      "typical: and significantly, significantly enough, significantly the opposite: none NOT for: no common error | sentence, front/mid",
+      [
+        "Significantly, the report did not mention costs.",
+        "The company, significantly, lost no customers."
+      ]
+    ]
+  ],
+  "simply": [
+    [
+      "adverb",
+      "used to emphasize what you are saying",
+      "typical: simply wonderful, simply not true, simply cannot opposite: none NOT for: It is simple wonderful (use simply before an adjective) | degree, mid/modifier",
+      [
+        "The view from the top was simply beautiful.",
+        "I simply cannot understand this question."
+      ]
+    ],
+    [
+      "adverb",
+      "only",
+      "typical: simply because, not simply a question of, simply a opposite: none NOT for: no common error | focus, mid",
+      [
+        "He left early simply because he was tired.",
+        "It is not simply a matter of money."
+      ]
+    ]
+  ],
+  "simultaneously": [
+    [
+      "adverb",
+      "at the same time",
+      "typical: simultaneously broadcast, happen simultaneously, work simultaneously opposite: separately, one after another NOT for: simultaneous happen (use the adverb: happen simultaneously) | time, end/mid",
+      [
+        "The two events happened simultaneously.",
+        "The film was shown simultaneously in ten cities."
+      ]
+    ]
+  ],
+  "slightly": [
+    [
+      "adverb",
+      "a little, to a small degree",
+      "typical: slightly different, slightly better, slightly tired opposite: very, greatly NOT for: slight different (use the adverb: slightly different) | degree, modifier/end",
+      [
+        "The new phone is slightly bigger than the old one.",
+        "He moved slightly to let me pass."
+      ]
+    ]
+  ],
+  "slowly": [
+    [
+      "adverb",
+      "at a slow speed",
+      "typical: walk slowly, speak slowly, drive slowly opposite: quickly NOT for: speak more slow (say more slowly) | manner, mid/end; forms: more/most",
+      [
+        "Could you speak more slowly, please?",
+        "The old man walked slowly up the hill."
+      ]
+    ]
+  ],
+  "sometimes": [
+    [
+      "adverb",
+      "on some occasions, but not always",
+      "typical: sometimes late, sometimes go, sometimes even opposite: never, always NOT for: some times (write sometimes as one word) | frequency, front/mid/end",
+      [
+        "Sometimes I walk to school, and sometimes I take the bus.",
+        "My sister is sometimes late for dinner."
+      ]
+    ]
+  ],
+  "somewhere": [
+    [
+      "noun",
+      "an indefinite or unknown location"
+    ],
+    [
+      "adverb",
+      "in or to a place that you do not know or do not name exactly",
+      "typical: somewhere else, somewhere near, somewhere warm opposite: nowhere NOT for: I can't find my pen somewhere (in negative sentences use anywhere: I can't find it anywhere) | place, end",
+      [
+        "I left my umbrella somewhere in the kitchen.",
+        "Let's go somewhere warm this winter."
+      ]
+    ]
+  ],
+  "soon": [
+    [
+      "adverb",
+      "in a short time from now, or a short time after something else",
+      "typical: see you soon, soon after, as soon as opposite: later NOT for: I get up soon in the morning (soon means a short time from now; say early) | time, mid/end; forms: sooner/soonest",
+      [
+        "The film will start soon.",
+        "She soon got used to the new school."
+      ]
+    ]
+  ],
+  "steadily": [
+    [
+      "adverb",
+      "gradually and without stopping",
+      "typical: increase steadily, grow steadily, improve steadily opposite: suddenly NOT for: steady increase (use the adverb: increase steadily) | manner, end/mid; forms: more/most",
+      [
+        "Prices have risen steadily since January.",
+        "The rain fell steadily all day."
+      ]
+    ],
+    [
+      "adverb",
+      "in a calm way, without stopping or moving suddenly",
+      "typical: look steadily, walk steadily, breathe steadily opposite: nervously NOT for: no common error | manner, end",
+      [
+        "She looked steadily at the teacher.",
+        "He walked steadily up the hill."
+      ]
+    ]
+  ],
+  "still": [
+    [
+      "adverb",
+      "continuing to now, or not yet finished",
+      "typical: still live, still here, still not opposite: no longer NOT for: Still I live in Prague (put still before the main verb: I still live) | duration, mid",
+      [
+        "My grandmother still lives in the same house.",
+        "It is still raining outside."
+      ]
+    ],
+    [
+      "adverb",
+      "in spite of what has just been said",
+      "typical: but still, still passed opposite: none NOT for: no common error | linking, front/mid",
+      [
+        "It was a hard test, but she still passed.",
+        "The hotel was old. Still, it was clean and cheap."
+      ]
+    ]
+  ],
+  "straight": [
+    [
+      "adverb",
+      "in a direct line, without bending or curving",
+      "typical: go straight, straight ahead, look straight at opposite: none NOT for: straightly (straight is also the adverb) | direction, end",
+      [
+        "Go straight until you see the bank.",
+        "She looked straight at me and smiled."
+      ]
+    ],
+    [
+      "adverb",
+      "immediately, without stopping anywhere else first",
+      "typical: straight home, straight after, straight away opposite: none NOT for: no common error | time, end",
+      [
+        "After school I went straight home.",
+        "I have a meeting straight after lunch."
+      ]
+    ],
+    [
+      "adjective",
+      "successive (without a break)"
+    ]
+  ],
+  "strategically": [
+    [
+      "adverb",
+      "in a way that is carefully planned to help you reach a goal",
+      "typical: strategically placed, think strategically, strategically important opposite: randomly NOT for: strategical (the adverb is strategically; the adjective is strategic) | manner, modifier/mid",
+      [
+        "The shops are strategically placed near the station.",
+        "The company is thinking strategically about the next five years."
+      ]
+    ]
+  ],
+  "strictly": [
+    [
+      "adverb",
+      "in a way that must be obeyed",
+      "typical: strictly forbidden, strictly enforced, strictly controlled opposite: loosely NOT for: strict forbidden (use the adverb: strictly forbidden) | manner, mid/modifier",
+      [
+        "Smoking is strictly forbidden here.",
+        "The law is strictly enforced."
+      ]
+    ],
+    [
+      "adverb",
+      "exactly and completely",
+      "typical: not strictly true, strictly legal, strictly necessary opposite: partly NOT for: no common error | degree, modifier",
+      [
+        "That is not strictly true.",
+        "The report was strictly accurate."
+      ]
+    ]
+  ],
+  "strongly": [
+    [
+      "adverb",
+      "in a very sure and serious way, when you feel or believe something",
+      "typical: strongly believe, strongly oppose, strongly agree opposite: weakly NOT for: believe strong (use the adverb: strongly believe) | manner, mid/end; forms: more/most",
+      [
+        "I strongly believe that you should tell the truth.",
+        "Many people strongly oppose the new law."
+      ]
+    ],
+    [
+      "adverb",
+      "in a way that is easy to notice",
+      "typical: smell strongly, feel strongly, strongly affected opposite: slightly NOT for: hold something strongly (say hold it tightly or firmly) | degree, end",
+      [
+        "The kitchen smelled strongly of coffee.",
+        "The wind blew strongly all night."
+      ]
+    ]
+  ],
+  "subsequently": [
+    [
+      "adverb",
+      "after something in the past, later",
+      "typical: subsequently became, subsequently published, subsequently found opposite: previously NOT for: subsequent became (use the adverb: subsequently became) | time, mid/front",
+      [
+        "The book was subsequently translated into ten languages.",
+        "He was arrested and subsequently released."
+      ]
+    ]
+  ],
+  "substantially": [
+    [
+      "adverb",
+      "by a large amount, very much",
+      "typical: substantially higher, increase substantially, differ substantially opposite: slightly NOT for: substantial higher (use the adverb: substantially higher) | degree, modifier/end",
+      [
+        "Prices have risen substantially this year.",
+        "The new road is substantially shorter."
+      ]
+    ]
+  ],
+  "successfully": [
+    [
+      "adverb",
+      "in a way that achieves what you wanted or planned",
+      "typical: successfully completed, successfully launched, deal successfully opposite: unsuccessfully NOT for: succesfully (spelling: two c and two s) | manner, mid/end; forms: more/most",
+      [
+        "She successfully passed her driving test.",
+        "The doctors treated the patient successfully."
+      ]
+    ]
+  ],
+  "sufficiently": [
+    [
+      "adverb",
+      "to the degree that is needed, enough",
+      "typical: sufficiently large, sufficiently clear, sufficiently high opposite: insufficiently NOT for: sufficient large (use the adverb: sufficiently large); sufficiently comes before the adjective, enough comes after it | degree, modifier",
+      [
+        "The room is sufficiently large for our meeting.",
+        "She was sufficiently well to go back to work."
+      ]
+    ]
+  ],
+  "surprisingly": [
+    [
+      "adverb",
+      "in a way that is unusual or not expected",
+      "typical: surprisingly easy, surprisingly good, not surprisingly opposite: unsurprisingly NOT for: surprising easy (use the adverb: surprisingly easy), not surprisingly means 'as you would expect' | degree, modifier/front",
+      [
+        "The test was surprisingly easy.",
+        "Surprisingly, nobody came to the meeting."
+      ]
+    ]
+  ],
+  "systematically": [
+    [
+      "adverb",
+      "in a carefully organized and thorough way",
+      "typical: systematically check, systematically search, systematically organized opposite: randomly NOT for: systematic check (use the adverb: systematically check) | manner, mid/end",
+      [
+        "The police searched the house systematically, room by room.",
+        "She systematically checked every answer before handing in the test."
       ]
     ]
   ]

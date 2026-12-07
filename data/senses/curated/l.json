@@ -823,6 +823,24 @@
         "Nice to meet you. – Likewise.",
         "Treat others well, and they will likewise treat you well."
       ]
+    ],
+    [
+      "adverb",
+      "in the same way, similarly",
+      "typical: do likewise, likewise the, and likewise opposite: differently NOT for: no common error | manner, end/front (formal)",
+      [
+        "She opened the door and he did likewise.",
+        "The soup was good. Likewise, the main course was excellent."
+      ]
+    ],
+    [
+      "adverb",
+      "said as a reply when someone says something polite to you, 'you too'",
+      "typical: Likewise!, Pleased to meet you. Likewise., and likewise opposite: none NOT for: no common error | sentence, front (spoken)",
+      [
+        "'Nice to meet you.' 'Likewise.'",
+        "'Have a good weekend.' 'Likewise!'"
+      ]
     ]
   ],
   "line up": [
@@ -1547,6 +1565,160 @@
       [
         "We really lucked out and got a parking space.",
         "She lucked out in the draw."
+      ]
+    ]
+  ],
+  "largely": [
+    [
+      "adverb",
+      "mainly, to a large degree",
+      "typical: largely because, largely responsible, depend largely opposite: partly NOT for: large depend (use the adverb: depend largely) | degree, mid/end",
+      [
+        "The town depends largely on tourism.",
+        "The problem is largely caused by traffic."
+      ]
+    ]
+  ],
+  "late": [
+    [
+      "adjective",
+      "being or occurring at an advanced period of time or after a usual or expected time"
+    ],
+    [
+      "adverb",
+      "after the usual or expected time",
+      "typical: come late, work late, arrive late opposite: early NOT for: I got up lately (lately means recently; say late) | time, end",
+      [
+        "We got home late last night.",
+        "The train arrived twenty minutes late."
+      ]
+    ],
+    [
+      "adverb",
+      "near the end of a day, month, year or other period of time",
+      "typical: late at night, late in the evening, late in May opposite: early NOT for: no common error | time, end/front",
+      [
+        "She often works late at night.",
+        "The wedding is late in June."
+      ]
+    ],
+    [
+      "adjective",
+      "after the expected or usual time; delayed"
+    ]
+  ],
+  "lately": [
+    [
+      "adverb",
+      "during the last few weeks or months",
+      "typical: been busy lately, haven't seen ... lately, lately I've opposite: none NOT for: I came lately (late = not on time; lately = recently) | time, end/front",
+      [
+        "I have been very tired lately.",
+        "Have you seen Tom lately?"
+      ]
+    ]
+  ],
+  "left": [
+    [
+      "noun",
+      "location near or direction toward the left side; i.e. the side to the north when a person or object faces east"
+    ],
+    [
+      "adjective",
+      "being or located on or directed toward the side of the body to the west when facing north"
+    ],
+    [
+      "adjective",
+      "not used up"
+    ],
+    [
+      "adverb",
+      "to or on the side that is opposite to the right",
+      "typical: turn left, look left, go left opposite: right NOT for: turn to left (say turn left) | direction, end",
+      [
+        "Go straight on and turn left after the bank.",
+        "Look left and right before you cross the street."
+      ]
+    ]
+  ],
+  "legitimately": [
+    [
+      "adverb",
+      "in a way that is fair, reasonable, or allowed by law",
+      "typical: legitimately elected, legitimately claim, legitimately ask opposite: illegitimately NOT for: no common error | manner, mid/end",
+      [
+        "The party was legitimately elected last spring.",
+        "You can legitimately ask for a refund if the product is broken."
+      ]
+    ]
+  ],
+  "literally": [
+    [
+      "adverb",
+      "according to the exact meaning of the words",
+      "typical: literally mean, translate literally, take literally opposite: figuratively NOT for: no common error | manner, mid/end",
+      [
+        "The word means 'sweet milk' literally.",
+        "Do not take his words literally."
+      ]
+    ],
+    [
+      "adverb",
+      "used to emphasize that something is really true, often a big number",
+      "typical: literally thousands, literally nothing, literally billions opposite: none NOT for: no common error | degree, modifier",
+      [
+        "Literally thousands of people came to the show.",
+        "We have literally nothing to eat."
+      ]
+    ]
+  ],
+  "logically": [
+    [
+      "adverb",
+      "in a way that follows clear reasoning and connected facts",
+      "typical: think logically, logically follow, logically possible opposite: illogically NOT for: logical think (use the adverb after the verb: think logically) | manner, end/front",
+      [
+        "She explained the problem logically, step by step.",
+        "Logically, if the shop is closed, we cannot buy bread today."
+      ]
+    ]
+  ],
+  "long": [
+    [
+      "adjective",
+      "primarily temporal sense; being or indicating a relatively great or greater than average duration or passage of time or a duration as specified"
+    ],
+    [
+      "adjective",
+      "primarily spatial sense; of relatively great or greater than average spatial extension or extension as specified"
+    ],
+    [
+      "adverb",
+      "for a great amount of time",
+      "typical: wait long, long ago, stay long opposite: briefly NOT for: I stayed there long (in positive sentences say for a long time) | duration, end; forms: longer/longest",
+      [
+        "Have you been waiting long?",
+        "They left long ago."
+      ]
+    ],
+    [
+      "adverb",
+      "used to ask or say how much time something takes or lasts",
+      "typical: how long, as long as, so long opposite: none NOT for: how long time (say how long) | duration, front/end",
+      [
+        "How long does the lesson last?",
+        "You can stay as long as you like."
+      ]
+    ]
+  ],
+  "luckily": [
+    [
+      "adverb",
+      "used to say that it is good that something happened, because without it there would be a problem",
+      "typical: luckily for, luckily no one, luckily it opposite: unluckily, unfortunately NOT for: Lucky, I had an umbrella (use the adverb Luckily,) | sentence, front/mid",
+      [
+        "Luckily, I had an umbrella with me when it started to rain.",
+        "The car hit the wall, but luckily the driver was not hurt."
       ]
     ]
   ]

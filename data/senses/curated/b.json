@@ -1589,5 +1589,76 @@
         "You can't blame him for failing, and by the same token you can't praise him for luck."
       ]
     ]
+  ],
+  "backwards": [
+    [
+      "adverb",
+      "towards the place behind you, not the direction you are facing",
+      "typical: step backwards, fall backwards, walk backwards opposite: forwards NOT for: I went backwards home (to return = go back; backwards = away from the direction you face) | direction, end",
+      [
+        "She stepped backwards to let the man pass.",
+        "The little boy fell backwards into the snow."
+      ]
+    ],
+    [
+      "adverb",
+      "starting at the end and finishing at the beginning",
+      "typical: say backwards, count backwards, read backwards opposite: forwards NOT for: no common error (American English also uses backward) | manner, end",
+      [
+        "Can you say the alphabet backwards?",
+        "He can count backwards from one hundred."
+      ]
+    ]
+  ],
+  "badly": [
+    [
+      "adverb",
+      "in a poor or unsuccessful way",
+      "typical: drive badly, sleep badly, play badly opposite: well NOT for: I speak English bad (the adverb is badly) | manner, end; forms: worse/worst",
+      [
+        "He drives badly in the rain.",
+        "The team played badly yesterday."
+      ]
+    ],
+    [
+      "adverb",
+      "very much, or to a serious degree",
+      "typical: badly hurt, badly need, badly damaged opposite: slightly NOT for: no common error | degree, mid/modifier; forms: worse/worst",
+      [
+        "I badly need a holiday.",
+        "The old car was badly damaged in the accident."
+      ]
+    ]
+  ],
+  "barely": [
+    [
+      "adverb",
+      "only with great difficulty, or only just",
+      "typical: barely able, barely enough, barely audible opposite: easily NOT for: I barely not understand (barely already means almost not: I could barely understand) | degree, mid",
+      [
+        "She was so tired that she could barely walk.",
+        "We had barely enough money for the taxi."
+      ]
+    ],
+    [
+      "adverb",
+      "almost not, almost none",
+      "typical: barely noticed, barely aware, barely speaking opposite: fully NOT for: no common error | degree, mid",
+      [
+        "He barely noticed the noise.",
+        "I barely know my neighbours."
+      ]
+    ]
+  ],
+  "beforehand": [
+    [
+      "adverb",
+      "at an earlier time than something else that happens or is done",
+      "typical: tell beforehand, prepare beforehand, check beforehand opposite: afterwards NOT for: beforehand the meeting (use before the meeting; beforehand stands alone) | time, end",
+      [
+        "Please call me beforehand if you are going to be late.",
+        "We bought the tickets beforehand, so we did not have to wait."
+      ]
+    ]
   ]
 }

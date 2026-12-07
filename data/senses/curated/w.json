@@ -1358,5 +1358,106 @@
         "The case was written up."
       ]
     ]
+  ],
+  "weekly": [
+    [
+      "noun",
+      "a magazine or newspaper that is published once a week",
+      "typical: a news weekly, a local weekly, a glossy weekly, read a weekly, weeklies and monthlies NOT for: weekly for a newspaper that comes out every day (use daily) | countable",
+      [
+        "She writes articles for a popular news weekly.",
+        "The town has a local weekly that comes out on Thursdays."
+      ]
+    ],
+    [
+      "adjective",
+      "of or occurring every seven days"
+    ],
+    [
+      "adverb",
+      "once a week, or every week",
+      "typical: meet weekly, published weekly, paid weekly opposite: none NOT for: weakly (a different word: weakly = not strongly) | frequency, end",
+      [
+        "The team meets weekly to talk about the project.",
+        "Staff are paid weekly, not monthly."
+      ]
+    ]
+  ],
+  "whatsoever": [
+    [
+      "adjective",
+      "one or some or every or all without specification"
+    ],
+    [
+      "adverb",
+      "at all, used after a negative to make it stronger",
+      "typical: no reason whatsoever, nothing whatsoever, none whatsoever opposite: some NOT for: whatsoever without a negative (use it with no, none, nothing, any: no reason whatsoever) | degree, end",
+      [
+        "I have no doubt whatsoever.",
+        "There is nothing whatsoever to worry about."
+      ]
+    ]
+  ],
+  "wholly": [
+    [
+      "adverb",
+      "completely, in every way",
+      "typical: wholly unacceptable, wholly different, not wholly opposite: partly NOT for: whole unacceptable (use the adverb: wholly unacceptable); the word is wholly, not wholely | degree, modifier (formal)",
+      [
+        "His behaviour was wholly unacceptable.",
+        "I am not wholly convinced by the plan."
+      ]
+    ]
+  ],
+  "widely": [
+    [
+      "adverb",
+      "in many places or by many people",
+      "typical: widely used, widely known, widely available opposite: narrowly NOT for: wide known (use the adverb: widely known) | degree, mid; forms: more/most",
+      [
+        "English is widely spoken in this country.",
+        "The new book is widely available in shops."
+      ]
+    ],
+    [
+      "adverb",
+      "to a large degree, used about differences",
+      "typical: vary widely, differ widely, widely different opposite: slightly NOT for: no common error | degree, end/modifier",
+      [
+        "Prices vary widely from shop to shop.",
+        "Their opinions differ widely."
+      ]
+    ]
+  ],
+  "willingly": [
+    [
+      "adverb",
+      "in a way that shows you want to do it and are ready to do it",
+      "typical: willingly help, willingly pay, willingly agree opposite: unwillingly, reluctantly NOT for: willing help (use the adverb: willingly help) | manner, mid; forms: more/most",
+      [
+        "She willingly helped us with the move.",
+        "Most people would not willingly give up their phones."
+      ]
+    ]
+  ],
+  "wrongly": [
+    [
+      "adverb",
+      "not correctly, or in a way that is not based on the facts",
+      "typical: wrongly spelled, wrongly assume, wrongly addressed opposite: rightly, correctly NOT for: was wrong accused (use wrongly before the past participle: wrongly accused) | manner, mid",
+      [
+        "The letter was wrongly addressed, so it never arrived.",
+        "I wrongly thought the shop was open."
+      ]
+    ],
+    [
+      "adverb",
+      "in a way that is unfair or morally wrong",
+      "typical: wrongly accused, wrongly imprisoned, wrongly blamed opposite: rightly NOT for: no common error | manner, mid",
+      [
+        "The man was wrongly accused of stealing a car.",
+        "She felt that she had been wrongly blamed."
+      ]
+    ]
   ]
 }

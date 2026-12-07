@@ -19,6 +19,15 @@
         "Ultimately, a good school depends on its teachers.",
         "Ultimately, all we want is a safe place to live."
       ]
+    ],
+    [
+      "adverb",
+      "finally, after everything else has been done or considered",
+      "typical: ultimately decide, ultimately responsible, ultimately successful opposite: at first NOT for: ultimate decide (use the adverb: ultimately decide) | time, front/mid",
+      [
+        "Ultimately, the choice is yours.",
+        "The long project was ultimately successful."
+      ]
     ]
   ],
   "unless": [
@@ -72,6 +81,162 @@
       [
         "A waiter ushered us in and gave us a table.",
         "She ushered the guests in and offered them tea."
+      ]
+    ]
+  ],
+  "unambiguously": [
+    [
+      "adverb",
+      "in a clear way that can only have one meaning",
+      "typical: unambiguously clear, state unambiguously, unambiguously worded opposite: ambiguously NOT for: no common error | manner, end/modifier",
+      [
+        "The sign states unambiguously that dogs are not allowed.",
+        "The rules are unambiguously written, so nobody can misunderstand them."
+      ]
+    ]
+  ],
+  "unanimously": [
+    [
+      "adverb",
+      "with all the people involved agreeing",
+      "typical: vote unanimously, decide unanimously, unanimously approved opposite: by a majority NOT for: unanimous voted (use the adverb: voted unanimously) | manner, mid/end",
+      [
+        "The committee unanimously approved the new budget.",
+        "The jury decided unanimously that he was not guilty."
+      ]
+    ]
+  ],
+  "undeniably": [
+    [
+      "adverb",
+      "in a way that is so clearly true that nobody can say it is not",
+      "typical: undeniably true, undeniably better, undeniably clear opposite: doubtfully NOT for: no common error | sentence, mid/modifier/front",
+      [
+        "The film is undeniably the best of the year.",
+        "Undeniably, the city has changed a lot in ten years."
+      ]
+    ]
+  ],
+  "undoubtedly": [
+    [
+      "adverb",
+      "used to say that something is certainly true",
+      "typical: undoubtedly true, undoubtedly the best, undoubtedly one of opposite: possibly NOT for: undoubtfully (not a word; use undoubtedly) | sentence, mid/front",
+      [
+        "This is undoubtedly the best film of the year.",
+        "Undoubtedly, she is an excellent teacher."
+      ]
+    ]
+  ],
+  "unequivocally": [
+    [
+      "adverb",
+      "in a completely clear way, with no doubt at all",
+      "typical: state unequivocally, unequivocally clear, unequivocally reject opposite: vaguely NOT for: no common error | manner, mid/end (formal)",
+      [
+        "The minister unequivocally rejected the proposal.",
+        "The evidence unequivocally shows that the water is safe to drink."
+      ]
+    ]
+  ],
+  "unexpectedly": [
+    [
+      "adverb",
+      "in a way that you did not expect",
+      "typical: die unexpectedly, arrive unexpectedly, unexpectedly large opposite: as expected NOT for: unexpected arrive (use the adverb: arrive unexpectedly) | manner, end/mid; forms: more/most",
+      [
+        "My uncle arrived unexpectedly last night.",
+        "The meeting ended unexpectedly early."
+      ]
+    ]
+  ],
+  "unfortunately": [
+    [
+      "adverb",
+      "used to say that you are sorry or disappointed about a fact",
+      "typical: unfortunately not, unfortunately I, unfortunately for opposite: fortunately, luckily NOT for: unfortunatelly (spelling: unfortunately) | sentence, front/mid/end",
+      [
+        "Unfortunately, the shop is closed on Sundays.",
+        "I would like to come, but unfortunately I am busy."
+      ]
+    ]
+  ],
+  "universally": [
+    [
+      "adverb",
+      "by everyone in the world, or by everyone in a particular group",
+      "typical: universally accepted, universally known, universally popular opposite: rarely, by few people NOT for: universal accepted (use the adverb before a participle: universally accepted) | degree, modifier/mid",
+      [
+        "These ideas are not universally accepted by scientists.",
+        "Pele is universally respected as a great footballer."
+      ]
+    ],
+    [
+      "adverb",
+      "in every situation or case",
+      "typical: apply universally, true universally, work universally opposite: in some cases NOT for: no common error | manner, end",
+      [
+        "No single rule can be applied universally.",
+        "The method works universally, in schools of every size."
+      ]
+    ]
+  ],
+  "unquestionably": [
+    [
+      "adverb",
+      "used to emphasize that something is certainly true",
+      "typical: unquestionably the best, unquestionably true, unquestionably one of opposite: doubtfully NOT for: unquestionable the best (use the adverb: unquestionably the best) | sentence, mid/modifier",
+      [
+        "She is unquestionably the best player in the team.",
+        "This is unquestionably one of the most important decisions of the year."
+      ]
+    ]
+  ],
+  "up": [
+    [
+      "verb",
+      "raise"
+    ],
+    [
+      "adverb",
+      "to a higher place or position",
+      "typical: go up, climb up, look up opposite: down NOT for: no common error | direction, end",
+      [
+        "The cat climbed up the tree.",
+        "Look up, and you will see the stars."
+      ]
+    ],
+    [
+      "adverb",
+      "to a higher level or a greater amount",
+      "typical: go up, turn up, prices up opposite: down NOT for: no common error | direction, end",
+      [
+        "Prices went up again last month.",
+        "Can you turn the music up, please?"
+      ]
+    ],
+    [
+      "adverb",
+      "into an upright or raised position",
+      "typical: stand up, get up, sit up opposite: down NOT for: no common error | direction, end",
+      [
+        "Please stand up when the teacher comes in.",
+        "He woke up at seven and got up at once."
+      ]
+    ],
+    [
+      "adjective",
+      "being or moving higher in position or greater in some value; being above a former position or level"
+    ]
+  ],
+  "usually": [
+    [
+      "adverb",
+      "in most cases, or on most occasions",
+      "typical: usually go, usually late, usually at weekends opposite: rarely, never NOT for: as usually (say as usual) | frequency, front/mid",
+      [
+        "I usually have breakfast at seven o'clock.",
+        "Usually, my brother cooks dinner."
       ]
     ]
   ]

@@ -418,6 +418,15 @@
         "Our rent is low, hence we can afford better equipment.",
         "Water expands when it freezes, hence the burst pipes in winter."
       ]
+    ],
+    [
+      "adverb",
+      "for this reason",
+      "typical: hence the name, and hence, hence the need opposite: although NOT for: hence therefore (use one only: hence the name, or therefore) | linking, front/mid (formal)",
+      [
+        "The area was full of smoke, hence the name 'Black Country'.",
+        "Costs rose sharply, hence the need for a new plan."
+      ]
     ]
   ],
   "higher education": [
@@ -829,6 +838,146 @@
       [
         "Hurry up, we'll miss the bus!",
         "I tried to hurry him up, but he kept talking."
+      ]
+    ]
+  ],
+  "hardly": [
+    [
+      "adverb",
+      "almost not, or almost nothing",
+      "typical: hardly ever, hardly any, hardly anyone opposite: completely NOT for: work hardly (means almost not at all; use work hard), I don't hardly (hardly already means not) | degree, mid",
+      [
+        "I could hardly hear the teacher at the back of the room.",
+        "There was hardly any food in the fridge."
+      ]
+    ]
+  ],
+  "here": [
+    [
+      "adverb",
+      "in this place",
+      "typical: come here, over here, up here opposite: there NOT for: come to here (say come here) | place, end/front",
+      [
+        "Please come here for a minute.",
+        "It is cold in here."
+      ]
+    ],
+    [
+      "adverb",
+      "used at the start of a sentence when you give or show something to someone",
+      "typical: here you are, here is, here are opposite: none NOT for: Here is my friends (with a plural noun say Here are my friends) | place, front",
+      [
+        "Here is your coffee.",
+        "Here are the photos from our holiday."
+      ]
+    ]
+  ],
+  "highly": [
+    [
+      "adverb",
+      "very, or to a high level or standard",
+      "typical: highly successful, highly unlikely, highly educated opposite: slightly NOT for: high successful (use the adverb: highly successful); high = at a high place (fly high), highly = very | degree, modifier",
+      [
+        "She is a highly skilled doctor.",
+        "It is highly unlikely that it will rain today."
+      ]
+    ]
+  ],
+  "home": [
+    [
+      "noun",
+      "the house, apartment or place where you live",
+      "typical: at home, leave home, a new home, work from home, stay at home NOT for: home for a hotel where you stay only for a short time | both",
+      [
+        "Last night we stayed at home and watched a film.",
+        "They bought a beautiful new home by the sea."
+      ]
+    ],
+    [
+      "noun",
+      "the place or country where you come from or where you feel you belong",
+      "typical: back home, make a home, feel at home, a long way from home, your home town NOT for: home for a place you are only visiting | both",
+      [
+        "People back home do not understand my life here.",
+        "She was born in Italy but she has made Prague her home."
+      ]
+    ],
+    [
+      "noun",
+      "a house or apartment that is thought of as property that you can buy or sell",
+      "typical: homes for sale, build new homes, a family home, a luxury home, affordable homes NOT for: home for a shop or an office building | countable",
+      [
+        "The company wants to build 500 new homes.",
+        "They sold the family home last year."
+      ]
+    ],
+    [
+      "noun",
+      "a place where people who are very old, sick, or children without a family are looked after",
+      "typical: a nursing home, an old people's home, a children's home, live in a home, a care home NOT for: home for a hospital where you stay a few days | countable",
+      [
+        "My grandfather lives in a nursing home near us.",
+        "The children's home needs more money for food."
+      ]
+    ],
+    [
+      "noun",
+      "the home of sth: the place where something first started or where a plant or animal lives",
+      "typical: the home of football, the home of jazz, the home of the tiger, the birthplace and home of NOT for: home for a shop that sells something | countable (singular)",
+      [
+        "England is the home of football.",
+        "India is the home of many wild tigers."
+      ]
+    ],
+    [
+      "adverb",
+      "to or at the place where you live",
+      "typical: go home, come home, stay home opposite: away NOT for: go to home (say go home) | direction, end",
+      [
+        "I'm going home now.",
+        "What time did you get home last night?"
+      ]
+    ]
+  ],
+  "honestly": [
+    [
+      "adverb",
+      "used to emphasize that what you say is true, even though it may seem surprising",
+      "typical: honestly think, honestly don't, can honestly say opposite: none NOT for: no common error | sentence, mid/front",
+      [
+        "I honestly don't know where my keys are.",
+        "Honestly, I did not see him at the party."
+      ]
+    ],
+    [
+      "adverb",
+      "in an honest way, telling the truth",
+      "typical: answer honestly, tell honestly, talk honestly opposite: dishonestly NOT for: answer honest (use the adverb: answer honestly) | manner, end; forms: more/most",
+      [
+        "Please answer the question honestly.",
+        "He spoke honestly about his mistakes."
+      ]
+    ]
+  ],
+  "hopefully": [
+    [
+      "adverb",
+      "used to say what you hope will happen",
+      "typical: hopefully not, hopefully tomorrow, hopefully soon opposite: none NOT for: hopefully = I hope that I (it says what you hope, not who is hopeful; some people think it is wrong in formal writing) | sentence, front/mid",
+      [
+        "Hopefully, the weather will be good tomorrow.",
+        "We will hopefully arrive before dark."
+      ]
+    ]
+  ],
+  "hypothetically": [
+    [
+      "adverb",
+      "used to talk about a situation that is not real but that could happen",
+      "typical: hypothetically speaking, hypothetically possible, hypothetically if opposite: in fact NOT for: no common error | sentence, front/mid",
+      [
+        "Hypothetically, what would you do if you won a million euros?",
+        "The plan could hypothetically work, but nobody has tried it."
       ]
     ]
   ]

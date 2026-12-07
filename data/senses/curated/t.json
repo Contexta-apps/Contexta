@@ -904,6 +904,15 @@
         "He lied; therefore, nobody trusts him.",
         "The data are clear and therefore convincing."
       ]
+    ],
+    [
+      "adverb",
+      "as a result of what has just been said",
+      "typical: and therefore, therefore it, we therefore opposite: because NOT for: therefore because (use one only: It rained, therefore we stayed in) | linking, front/mid (formal)",
+      [
+        "The road was closed. Therefore, we took the train.",
+        "The car is smaller and therefore cheaper to run."
+      ]
     ]
   ],
   "think about": [
@@ -2103,6 +2112,277 @@
       [
         "I need to type up my notes.",
         "She typed up the minutes."
+      ]
+    ]
+  ],
+  "technically": [
+    [
+      "adverb",
+      "according to the exact rules or details of something, even if it is not true in practice",
+      "typical: technically illegal, technically correct, technically speaking opposite: in practice NOT for: no common error | sentence, front/modifier",
+      [
+        "Technically, the shop is closed, but they will let you in.",
+        "What he did is technically illegal."
+      ]
+    ],
+    [
+      "adverb",
+      "concerning the special skills or knowledge needed for a sport, an art, or machines",
+      "typical: technically difficult, technically advanced, technically brilliant opposite: none NOT for: technical difficult (use the adverb before an adjective: technically difficult) | degree, modifier",
+      [
+        "The dance looks simple, but it is technically very difficult.",
+        "She is a technically brilliant pianist."
+      ]
+    ]
+  ],
+  "temporarily": [
+    [
+      "adverb",
+      "for a short time only, not for ever",
+      "typical: temporarily closed, temporarily unavailable, temporarily stop opposite: permanently NOT for: temporary closed (use the adverb: temporarily closed) | time, mid/end",
+      [
+        "The road is temporarily closed because of the snow.",
+        "She is working temporarily in our London office."
+      ]
+    ]
+  ],
+  "theoretically": [
+    [
+      "adverb",
+      "according to a rule or idea, although in real life it may not be true",
+      "typical: theoretically possible, theoretically speaking, theoretically in charge opposite: in practice NOT for: no common error | sentence, front/modifier",
+      [
+        "Theoretically, the train arrives at nine, but it is often late.",
+        "It is theoretically possible to walk there in an hour."
+      ]
+    ],
+    [
+      "adverb",
+      "according to a scientific idea that has not been proved in practice",
+      "typical: theoretically possible, theoretically capable, theoretically sound opposite: in practice NOT for: no common error | sentence, modifier",
+      [
+        "It is theoretically possible for computers to think like humans.",
+        "The method is theoretically sound, but nobody has tested it."
+      ]
+    ]
+  ],
+  "there": [
+    [
+      "adverb",
+      "in or to a place that is not where you are",
+      "typical: go there, over there, there and back opposite: here NOT for: go to there (say go there) | place, end",
+      [
+        "We went there by train last summer.",
+        "Who is that man over there?"
+      ]
+    ]
+  ],
+  "thereby": [
+    [
+      "adverb",
+      "as a result of that action",
+      "typical: thereby gaining, thereby saving, thereby avoiding opposite: none NOT for: therefore (a different word: it starts a sentence; thereby joins an action with its result) | linking, mid (formal)",
+      [
+        "She saved money, thereby avoiding a loan.",
+        "He joined the club, thereby gaining many new friends."
+      ]
+    ]
+  ],
+  "thoroughly": [
+    [
+      "adverb",
+      "completely, to the greatest degree",
+      "typical: thoroughly enjoy, thoroughly confused, thoroughly cooked opposite: partly NOT for: thorough enjoy (use the adverb: thoroughly enjoy) | degree, modifier/mid",
+      [
+        "I thoroughly enjoyed the film.",
+        "The meat must be thoroughly cooked."
+      ]
+    ],
+    [
+      "adverb",
+      "carefully, so that nothing is forgotten",
+      "typical: clean thoroughly, check thoroughly, thoroughly examined opposite: carelessly NOT for: no common error | manner, end/mid; forms: more/most",
+      [
+        "Wash your hands thoroughly before eating.",
+        "The doctor examined her thoroughly."
+      ]
+    ]
+  ],
+  "today": [
+    [
+      "noun",
+      "the day that is happening now",
+      "typical: today is, today's date, today's weather, what is today, a day like today NOT for: today for the day before (use yesterday) or the day after (use tomorrow) | uncountable",
+      [
+        "Today is my sister's birthday.",
+        "Today's lesson is about the past tense."
+      ]
+    ],
+    [
+      "noun",
+      "the present period of time",
+      "typical: today's world, the young people of today, today's computers, the music of today, the news of today NOT for: today for a time long ago (use the past) or the time to come (use the future) | uncountable",
+      [
+        "Today's computers are much smaller than the old ones.",
+        "The cities of today are very different from those of a hundred years ago."
+      ]
+    ],
+    [
+      "adverb",
+      "on this day",
+      "typical: later today, today is, see you today opposite: none NOT for: today morning (say this morning) | time, front/end",
+      [
+        "I have a music lesson today.",
+        "Today, we are going to the beach."
+      ]
+    ],
+    [
+      "adverb",
+      "at the present time, in these days",
+      "typical: people today, kids today, young people today opposite: in the past NOT for: no common error | time, end/front",
+      [
+        "Young people today use their phones a lot.",
+        "Today, most families have a computer."
+      ]
+    ]
+  ],
+  "together": [
+    [
+      "adverb",
+      "with each other, or with another person",
+      "typical: work together, live together, go together opposite: alone, separately NOT for: all together (all together means all at once; altogether means completely) | manner, end",
+      [
+        "We always do our homework together.",
+        "They live together in a small flat."
+      ]
+    ],
+    [
+      "adverb",
+      "joined to each other, or in one place",
+      "typical: put together, mix together, stick together opposite: apart NOT for: no common error | manner, end",
+      [
+        "Mix the eggs and the sugar together.",
+        "She put all the books together on one shelf."
+      ]
+    ]
+  ],
+  "tomorrow": [
+    [
+      "noun",
+      "the day after today",
+      "typical: tomorrow's meeting, tomorrow's weather, tomorrow is, until tomorrow, wait for tomorrow NOT for: tomorrow for the day before today (use yesterday) | uncountable",
+      [
+        "Tomorrow is a holiday, so the shops will be closed.",
+        "I will bring the book to tomorrow's class."
+      ]
+    ],
+    [
+      "noun",
+      "the future, especially the near future",
+      "typical: the cars of tomorrow, the leaders of tomorrow, a better tomorrow, the world of tomorrow, the technology of tomorrow NOT for: tomorrow for the day that is happening now (use today) | uncountable",
+      [
+        "These children are the leaders of tomorrow.",
+        "The scientists are building the machines of tomorrow."
+      ]
+    ],
+    [
+      "adverb",
+      "on the day after today",
+      "typical: tomorrow morning, see you tomorrow, tomorrow night opposite: yesterday NOT for: tomorrow's morning (say tomorrow morning) | time, end/front",
+      [
+        "We are playing tennis tomorrow.",
+        "Tomorrow, I will visit my aunt."
+      ]
+    ]
+  ],
+  "too": [
+    [
+      "adverb",
+      "more than is good or possible",
+      "typical: too big, too much, too hot opposite: enough NOT for: too much expensive (use too before an adjective: too expensive) | degree, modifier",
+      [
+        "This coffee is too hot to drink.",
+        "She is too young to drive a car."
+      ]
+    ],
+    [
+      "adverb",
+      "also, in addition",
+      "typical: me too, and you too, cheaper too opposite: either NOT for: I don't like it too (in a negative sentence say either: I don't like it either) | focus, end",
+      [
+        "'I'm hungry.' 'Me too!'",
+        "Can I come with you too?"
+      ]
+    ]
+  ],
+  "transparently": [
+    [
+      "adverb",
+      "in a clear and open way, with nothing hidden",
+      "typical: act transparently, transparently honest, report transparently opposite: secretly NOT for: transparent report (use the adverb after the verb: report transparently) | manner, end/modifier",
+      [
+        "The council must act transparently when it spends public money.",
+        "Her excuse was transparently false, and nobody believed it."
+      ]
+    ]
+  ],
+  "truly": [
+    [
+      "adverb",
+      "used to emphasize that what you say is really true",
+      "typical: truly amazing, truly great, truly remarkable opposite: none NOT for: true amazing (use the adverb: truly amazing); do not drop the e: truly, not truely | degree, modifier",
+      [
+        "It was a truly wonderful day.",
+        "She is a truly talented singer."
+      ]
+    ],
+    [
+      "adverb",
+      "sincerely, in a way that shows you really mean it",
+      "typical: truly sorry, truly believe, truly grateful opposite: falsely NOT for: no common error | manner, mid",
+      [
+        "I am truly sorry for the mistake.",
+        "He truly believed that he could win."
+      ]
+    ]
+  ],
+  "twice": [
+    [
+      "adverb",
+      "two times",
+      "typical: twice a week, only twice, twice a day opposite: none NOT for: two times a day (say twice a day) | frequency, end",
+      [
+        "I brush my teeth twice a day.",
+        "He has only been to Paris twice."
+      ]
+    ],
+    [
+      "adverb",
+      "two times as much, as many, or as big as something else",
+      "typical: twice as much, twice as many, twice as big opposite: none NOT for: twice more than me (say twice as much as me) | degree, modifier",
+      [
+        "My new room is twice as big as my old one.",
+        "She earns twice as much money as her brother."
+      ]
+    ]
+  ],
+  "typically": [
+    [
+      "adverb",
+      "in the way that something usually happens",
+      "typical: typically cost, typically take, typically happen opposite: rarely NOT for: no common error | frequency, mid/front",
+      [
+        "A letter typically takes three days to arrive.",
+        "Typically, we have dinner at seven o'clock."
+      ]
+    ],
+    [
+      "adverb",
+      "in a way that shows the usual features of a person or thing",
+      "typical: typically English, typically cheerful, typically warm opposite: untypically NOT for: typical English (use the adverb: typically English) | degree, modifier",
+      [
+        "It is a typically English garden.",
+        "The weather was typically cold for January."
       ]
     ]
   ]

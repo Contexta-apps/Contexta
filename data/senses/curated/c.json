@@ -2037,6 +2037,15 @@
         "He missed the bus and consequently arrived late.",
         "Sales fell sharply; consequently, prices were cut."
       ]
+    ],
+    [
+      "adverb",
+      "as a result of something",
+      "typical: and consequently, consequently there, consequently we opposite: none NOT for: consequently = konzistentně (Czech false friend; consequently means 'as a result', for 'in a steady way' use consistently) | linking, front/mid (formal)",
+      [
+        "He did not study. Consequently, he failed the test.",
+        "There was a lot of rain and consequently the river rose."
+      ]
     ]
   ],
   "consist of": [
@@ -2081,6 +2090,15 @@
         "Some people work best in silence. Conversely, others need music.",
         "High taxes reduce spending; conversely, low taxes can increase it.",
         "Rain helps the farmers. Conversely, it ruins the tourist season."
+      ]
+    ],
+    [
+      "adverb",
+      "used to say that something is the opposite of what you have just said",
+      "typical: conversely, and conversely, but conversely opposite: similarly NOT for: no common error | linking, front/mid (formal)",
+      [
+        "Warm weather is good for tourism; conversely, rain is bad for it.",
+        "Some people like noise; conversely, others need quiet."
       ]
     ]
   ],
@@ -2592,6 +2610,432 @@
       [
         "A van cut me up on the motorway.",
         "Someone cut her up."
+      ]
+    ]
+  ],
+  "carefully": [
+    [
+      "adverb",
+      "in a way that shows you pay attention so that you do not make mistakes or cause problems",
+      "typical: listen carefully, drive carefully, carefully chosen opposite: carelessly NOT for: drive careful (the adverb is carefully) | manner, mid/end; forms: more carefully/most carefully",
+      [
+        "Please read the question carefully before you answer.",
+        "She carefully carried the full cup to the table."
+      ]
+    ]
+  ],
+  "carelessly": [
+    [
+      "adverb",
+      "in a way that shows you are not paying enough attention to what you are doing",
+      "typical: carelessly left, carelessly written, drive carelessly opposite: carefully NOT for: write careless (use the adverb: write carelessly) | manner, mid/end; forms: more/most",
+      [
+        "He carelessly left his bag on the train.",
+        "The report was carelessly written and full of mistakes."
+      ]
+    ]
+  ],
+  "categorically": [
+    [
+      "adverb",
+      "in a very sure way, with no doubt at all",
+      "typical: categorically deny, categorically refuse, categorically state opposite: vaguely NOT for: categorical deny (use the adverb: categorically deny) | manner, mid",
+      [
+        "He categorically denied the story.",
+        "I am categorically opposed to the plan."
+      ]
+    ]
+  ],
+  "certainly": [
+    [
+      "adverb",
+      "without any doubt",
+      "typical: certainly not, almost certainly, certainly true opposite: possibly NOT for: surely (surely means 'I think this must be true', not 'without doubt') | sentence, mid/front",
+      [
+        "She is certainly the best player in our team.",
+        "It will almost certainly rain tomorrow."
+      ]
+    ],
+    [
+      "adverb",
+      "used in speech to say yes or to give permission politely",
+      "typical: Certainly, sir; Certainly not; Yes, certainly opposite: certainly not NOT for: Certainly! used between friends sounds too formal (say: Sure, Of course) | sentence, front (spoken)",
+      [
+        "'Can I use your phone?' 'Certainly.'",
+        "'Could you open the window?' 'Certainly, madam.'"
+      ]
+    ]
+  ],
+  "clearly": [
+    [
+      "adverb",
+      "in a way that is easy to see, hear, or understand",
+      "typical: speak clearly, think clearly, clearly visible opposite: none NOT for: speak clear (use the adverb clearly) | manner, end/mid; forms: more clearly/most clearly",
+      [
+        "Please speak clearly so that everybody can hear you.",
+        "The map clearly shows where the hotel is."
+      ]
+    ],
+    [
+      "adverb",
+      "without any doubt, as everyone can see",
+      "typical: clearly wrong, clearly not, clearly true opposite: none NOT for: Clearly! as a reply meaning yes (use: Of course!) | sentence, front/mid",
+      [
+        "Clearly, we need more time to finish the work.",
+        "He was clearly tired after the long journey."
+      ]
+    ]
+  ],
+  "closely": [
+    [
+      "adverb",
+      "very carefully, with a lot of attention",
+      "typical: watch closely, listen closely, examine closely opposite: none NOT for: watch close (use closely; close means near: stand close to me) | manner, end/mid; forms: more/most",
+      [
+        "The doctor looked closely at the picture.",
+        "Please listen closely to the instructions."
+      ]
+    ],
+    [
+      "adverb",
+      "with a strong connection between people or things",
+      "typical: closely related, closely connected, work closely opposite: none NOT for: no common error | degree, mid/modifier",
+      [
+        "These two subjects are closely related.",
+        "Our company works closely with local schools."
+      ]
+    ],
+    [
+      "adverb",
+      "with only a short time or distance between things",
+      "typical: closely followed, closely packed, closely spaced opposite: none NOT for: no common error | degree, mid/modifier",
+      [
+        "The thunder closely followed the flash of light.",
+        "The houses in this street are built closely together."
+      ]
+    ]
+  ],
+  "coherently": [
+    [
+      "adverb",
+      "in a clear and logical way that is easy to understand",
+      "typical: think coherently, speak coherently, argue coherently opposite: confusedly NOT for: coherent speak (use the adverb: speak coherently) | manner, end/mid; forms: more/most",
+      [
+        "She could not think coherently after the shock.",
+        "He explained the plan coherently."
+      ]
+    ]
+  ],
+  "collectively": [
+    [
+      "adverb",
+      "all together as a group, not one by one",
+      "typical: collectively responsible, collectively known, collectively own opposite: individually NOT for: no common error | manner, mid/front",
+      [
+        "The members are collectively responsible for the decision.",
+        "Rain, snow and hail are collectively known as precipitation."
+      ]
+    ]
+  ],
+  "comfortably": [
+    [
+      "adverb",
+      "in a way that feels physically relaxed, with no pain and without being too hot or cold",
+      "typical: sit comfortably, sleep comfortably, comfortably furnished opposite: uncomfortably NOT for: sit comfortable (use the adverb: sit comfortably) | manner, end/mid; forms: more/most",
+      [
+        "Are you sitting comfortably?",
+        "The room is comfortably warm in winter."
+      ]
+    ],
+    [
+      "adverb",
+      "with enough money to live without worrying about paying for things",
+      "typical: live comfortably, comfortably off, afford comfortably opposite: none NOT for: no common error | manner, end/mid",
+      [
+        "They earn enough to live comfortably.",
+        "My grandparents are comfortably off now."
+      ]
+    ],
+    [
+      "adverb",
+      "easily, without problems or difficulty",
+      "typical: win comfortably, comfortably ahead, deal with comfortably opposite: narrowly NOT for: no common error | manner, end/mid",
+      [
+        "Our team won the match comfortably.",
+        "I can comfortably finish this work by Friday."
+      ]
+    ]
+  ],
+  "commonly": [
+    [
+      "adverb",
+      "by many people or in many places, or usually",
+      "typical: commonly known as, commonly used, commonly found opposite: rarely NOT for: common used (use the adverb: commonly used) | frequency, mid/end; forms: more/most",
+      [
+        "Salt is commonly used to keep food fresh.",
+        "These mistakes are commonly made by beginners."
+      ]
+    ]
+  ],
+  "comparatively": [
+    [
+      "adverb",
+      "when you compare it with other things or with what is usual",
+      "typical: comparatively rare, comparatively few, comparatively speaking opposite: extremely NOT for: comparative easy (use the adverb: comparatively easy) | degree, modifier",
+      [
+        "Houses here are comparatively cheap.",
+        "Comparatively few students failed the exam."
+      ]
+    ]
+  ],
+  "completely": [
+    [
+      "adverb",
+      "in every way or to the greatest degree",
+      "typical: completely different, completely forget, completely sure opposite: partly NOT for: completly (spelling: the adjective ends with -e, so completely) | degree, modifier/mid",
+      [
+        "Her new house is completely different from the old one.",
+        "I completely forgot about the meeting this morning."
+      ]
+    ]
+  ],
+  "comprehensively": [
+    [
+      "adverb",
+      "completely and in detail, including everything important",
+      "typical: comprehensively cover, comprehensively defeated, comprehensively tested opposite: partly NOT for: comprehensive cover (use the adverb: comprehensively cover) | degree, mid/end",
+      [
+        "The report comprehensively covers the topic.",
+        "The team was comprehensively beaten."
+      ]
+    ]
+  ],
+  "conceivably": [
+    [
+      "adverb",
+      "possibly, though it seems unlikely",
+      "typical: conceivably be, could conceivably, might conceivably opposite: certainly NOT for: conceivable be (use the adverb: could conceivably be) | degree, mid",
+      [
+        "It could conceivably rain tomorrow.",
+        "You might conceivably find a hotel on the day you arrive."
+      ]
+    ]
+  ],
+  "conclusively": [
+    [
+      "adverb",
+      "in a way that proves something completely, so there is no doubt",
+      "typical: prove conclusively, show conclusively, conclusively demonstrate opposite: tentatively NOT for: conclusive prove (use the adverb: prove conclusively) | manner, end/mid; forms: more/most",
+      [
+        "The tests proved conclusively that he was right.",
+        "Nobody has shown conclusively how it works."
+      ]
+    ]
+  ],
+  "concurrently": [
+    [
+      "adverb",
+      "at the same time, together",
+      "typical: run concurrently, work concurrently, happening concurrently opposite: separately NOT for: concurrent run (use the adverb: run concurrently) | time, end/mid",
+      [
+        "The two courses run concurrently.",
+        "Both teams worked concurrently on the project."
+      ]
+    ]
+  ],
+  "confidentially": [
+    [
+      "adverb",
+      "in a secret way, so that other people do not know",
+      "typical: speak confidentially, confidentially told, treat confidentially opposite: publicly NOT for: confidential speak (use the adverb: speak confidentially) | manner, end/mid",
+      [
+        "She told me confidentially about the plan.",
+        "All answers will be treated confidentially."
+      ]
+    ]
+  ],
+  "confidently": [
+    [
+      "adverb",
+      "in a way that shows you believe in yourself or are sure about something",
+      "typical: speak confidently, answer confidently, walk confidently opposite: nervously, hesitantly NOT for: confidently vs confidentially (confidentially means secretly) | manner, end/mid; forms: more/most",
+      [
+        "She answered the teacher's question confidently.",
+        "He walked confidently onto the stage."
+      ]
+    ]
+  ],
+  "consciously": [
+    [
+      "adverb",
+      "in a way that you notice and know about",
+      "typical: consciously aware, consciously try, consciously decide opposite: unconsciously NOT for: conscious decide (use the adverb: consciously decide) | manner, mid",
+      [
+        "I am not consciously trying to copy her.",
+        "He consciously avoided the question."
+      ]
+    ]
+  ],
+  "considerably": [
+    [
+      "adverb",
+      "by a large amount, much",
+      "typical: considerably better, improve considerably, considerably more opposite: slightly NOT for: considerable better (use the adverb: considerably better) | degree, modifier/end",
+      [
+        "The price has risen considerably since last year.",
+        "It is considerably colder today."
+      ]
+    ]
+  ],
+  "consistently": [
+    [
+      "adverb",
+      "in a way that stays the same, every time or over a long time",
+      "typical: consistently high, consistently good, consistently fail opposite: inconsistently NOT for: consistent high (use the adverb: consistently high) | frequency, mid; forms: more/most",
+      [
+        "She has consistently played well all season.",
+        "Prices have been consistently high this year."
+      ]
+    ]
+  ],
+  "constantly": [
+    [
+      "adverb",
+      "all the time, or very often",
+      "typical: constantly changing, constantly ask, constantly complain opposite: rarely NOT for: constantly does not mean at the same level (for that use steadily) | frequency, mid/end",
+      [
+        "My phone is constantly ringing at work.",
+        "He constantly asks me for money."
+      ]
+    ]
+  ],
+  "constructively": [
+    [
+      "adverb",
+      "in a helpful way that leads to a good result",
+      "typical: work constructively, criticize constructively, discuss constructively opposite: destructively NOT for: constructive work (use the adverb: work constructively) | manner, end/mid; forms: more/most",
+      [
+        "We must work constructively together.",
+        "She responded constructively to the criticism."
+      ]
+    ]
+  ],
+  "contextually": [
+    [
+      "adverb",
+      "in relation to the situation or text around something",
+      "typical: contextually appropriate, understood contextually, contextually relevant opposite: in isolation NOT for: contextual appropriate (use the adverb: contextually appropriate) | manner, mid/modifier",
+      [
+        "The word must be understood contextually.",
+        "The example is contextually appropriate."
+      ]
+    ]
+  ],
+  "continually": [
+    [
+      "adverb",
+      "again and again, over a long time",
+      "typical: continually ask, continually change, continually improve opposite: rarely NOT for: no common error | frequency, mid",
+      [
+        "The phone rang continually all morning.",
+        "We are continually looking for ways to improve."
+      ]
+    ]
+  ],
+  "controversially": [
+    [
+      "adverb",
+      "in a way that makes many people argue or disagree",
+      "typical: controversially decided, controversially claimed, controversially chose opposite: uncontroversially NOT for: controversial decided (use the adverb: controversially decided) | sentence, front/mid",
+      [
+        "Controversially, the club sold its best player.",
+        "The judge controversially refused the request."
+      ]
+    ]
+  ],
+  "conveniently": [
+    [
+      "adverb",
+      "in a way that is easy and saves you time or trouble",
+      "typical: conveniently packed, conveniently available, conveniently placed opposite: inconveniently NOT for: convenient packed (use the adverb: conveniently packed) | manner, mid/end; forms: more/most",
+      [
+        "The tickets can be conveniently bought online.",
+        "Everything you need is conveniently packed in one box."
+      ]
+    ],
+    [
+      "adverb",
+      "in a place that is close or easy to reach",
+      "typical: conveniently located, conveniently situated, conveniently close opposite: inconveniently NOT for: no common error | place, mid",
+      [
+        "Our flat is conveniently close to the metro.",
+        "The shop is conveniently located next to the bus stop."
+      ]
+    ]
+  ],
+  "convincingly": [
+    [
+      "adverb",
+      "in a way that makes people believe or accept it",
+      "typical: argue convincingly, convincingly win, convincingly show opposite: unconvincingly NOT for: convincing argue (use the adverb: argue convincingly) | manner, mid/end; forms: more/most",
+      [
+        "She argued convincingly for a change.",
+        "The team convincingly won the match."
+      ]
+    ]
+  ],
+  "correctly": [
+    [
+      "adverb",
+      "in a way that has no mistakes",
+      "typical: answer correctly, spell correctly, pronounce correctly opposite: incorrectly, wrongly NOT for: answer correct (use: answer correctly) | manner, end/mid; forms: more correctly/most correctly",
+      [
+        "Only half of the students answered the question correctly.",
+        "He correctly guessed the age of my sister."
+      ]
+    ]
+  ],
+  "credibly": [
+    [
+      "adverb",
+      "in a way that people can believe or trust",
+      "typical: credibly argue, credibly claim, credibly explain opposite: unconvincingly NOT for: credible argue (use the adverb: credibly argue) | manner, mid/end; forms: more/most",
+      [
+        "Nobody could credibly deny the facts.",
+        "She explained credibly why she was late."
+      ]
+    ]
+  ],
+  "critically": [
+    [
+      "adverb",
+      "in a very serious way, with danger of death",
+      "typical: critically ill, critically injured, critically important opposite: slightly NOT for: critical ill (use the adverb: critically ill) | degree, modifier",
+      [
+        "He is critically ill in hospital.",
+        "Ten people were critically injured in the crash."
+      ]
+    ]
+  ],
+  "crucially": [
+    [
+      "adverb",
+      "in a way that is extremely important, because everything else depends on it",
+      "typical: crucially important, crucially depends on, crucially different opposite: marginally NOT for: crucial important (use the adverb before an adjective: crucially important) | sentence, front/mid/modifier (formal)",
+      [
+        "Crucially, the team must finish the report before Friday.",
+        "The results depend crucially on how the data were collected."
+      ]
+    ]
+  ],
+  "currently": [
+    [
+      "adverb",
+      "at the present time, now",
+      "typical: currently available, currently working, currently living opposite: previously NOT for: actually = aktuálně (Czech false friend; actually means 'in fact', for 'now' use currently) | time, mid/front",
+      [
+        "She is currently working in Prague.",
+        "The offer is currently available online."
       ]
     ]
   ]

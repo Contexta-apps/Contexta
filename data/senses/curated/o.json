@@ -181,6 +181,24 @@
         "She called a taxi. Otherwise, she would have missed her flight.",
         "Luckily, the doctor came quickly; otherwise, it could have been serious."
       ]
+    ],
+    [
+      "adverb",
+      "used to say what bad thing will happen, or would have happened, if something is not done",
+      "typical: otherwise you will, otherwise we would have, otherwise it opposite: none NOT for: no common error | linking, front/mid",
+      [
+        "Hurry up, otherwise we will miss the train.",
+        "Take your umbrella, otherwise you will get wet."
+      ]
+    ],
+    [
+      "adverb",
+      "apart from what has just been mentioned",
+      "typical: otherwise fine, otherwise quiet, an otherwise opposite: none NOT for: no common error | linking, front/modifier",
+      [
+        "The room was small, but otherwise the hotel was very nice.",
+        "It was an otherwise boring day."
+      ]
     ]
   ],
   "overall": [
@@ -213,6 +231,183 @@
       [
         "Nobody owned up to breaking the window.",
         "He owned up and said sorry."
+      ]
+    ]
+  ],
+  "objectively": [
+    [
+      "adverb",
+      "in a way that is based on facts and not influenced by your own feelings or opinions",
+      "typical: look objectively, judge objectively, objectively true opposite: subjectively NOT for: objective speaking (say objectively speaking) | manner, end/front",
+      [
+        "It is hard to judge your own work objectively.",
+        "Objectively, the new design is better than the old one."
+      ]
+    ]
+  ],
+  "obviously": [
+    [
+      "adverb",
+      "used to say that something is easy to see or understand",
+      "typical: obviously true, obviously wrong, obviously tired opposite: none NOT for: It is obviously that (say: it is obvious that), obviously = apparently (obviously is certain; apparently is not) | sentence, front/mid",
+      [
+        "Obviously, we need more time to finish the work.",
+        "She was obviously tired after the long trip."
+      ]
+    ]
+  ],
+  "occasionally": [
+    [
+      "adverb",
+      "sometimes, but not often",
+      "typical: occasionally visit, occasionally see, very occasionally opposite: often, frequently NOT for: ocasionally, occasionaly (spelling: occasionally) | frequency, front/mid/end",
+      [
+        "We occasionally eat out on Fridays.",
+        "My brother visits us only very occasionally."
+      ]
+    ]
+  ],
+  "officially": [
+    [
+      "adverb",
+      "publicly and formally, in an official way",
+      "typical: officially open, officially announce, officially confirmed opposite: unofficially NOT for: official open (use the adverb: officially open) | manner, mid/end",
+      [
+        "The new library was officially opened in May.",
+        "The company has not officially confirmed the news."
+      ]
+    ]
+  ],
+  "offline": [
+    [
+      "adverb",
+      "not connected to the Internet",
+      "typical: work offline, go offline, read offline opposite: online NOT for: no common error | manner, end",
+      [
+        "I can read my emails offline on the plane.",
+        "Many students work offline when the Wi-Fi is bad."
+      ]
+    ]
+  ],
+  "often": [
+    [
+      "adverb",
+      "many times, or regularly",
+      "typical: often go, often late, how often opposite: never, rarely NOT for: go often to the cinema (put often before the main verb: I often go) | frequency, mid/end; forms: more/most",
+      [
+        "We often eat dinner at my grandmother's house.",
+        "How often do you go swimming?"
+      ]
+    ]
+  ],
+  "once": [
+    [
+      "adverb",
+      "one time only",
+      "typical: once a week, only once, once a month opposite: none NOT for: one time a week (say once a week) | frequency, end",
+      [
+        "I go to the dentist once a year.",
+        "She has only been to London once."
+      ]
+    ],
+    [
+      "adverb",
+      "at some time in the past, but not now",
+      "typical: once lived, once owned, once said opposite: now NOT for: no common error | time, mid",
+      [
+        "My grandfather once worked on a ship.",
+        "They once lived in a small village by the sea."
+      ]
+    ]
+  ],
+  "online": [
+    [
+      "adjective",
+      "on a regular route of a railroad or bus or airline system"
+    ],
+    [
+      "adjective",
+      "connected to a computer network or accessible by computer"
+    ],
+    [
+      "adjective",
+      "being in progress now"
+    ],
+    [
+      "adverb",
+      "connected to the Internet, or using the Internet",
+      "typical: go online, shop online, buy online opposite: offline NOT for: I bought it on online (use: online, or on the Internet) | manner, end",
+      [
+        "I bought my new shoes online.",
+        "You can check the bus times online."
+      ]
+    ]
+  ],
+  "only": [
+    [
+      "adverb",
+      "and nothing or no one more than that",
+      "typical: only one, only a few, only for opposite: none NOT for: I only can see two people (put only after can: I can only see) | focus, mid/modifier",
+      [
+        "I only have two brothers.",
+        "The shop is only five minutes from my house."
+      ]
+    ],
+    [
+      "adverb",
+      "in one situation or for one reason and no other",
+      "typical: only if, only when, only because opposite: none NOT for: no common error | focus, modifier",
+      [
+        "You can come in only if you take off your shoes.",
+        "I called him only because I was worried."
+      ]
+    ]
+  ],
+  "ostensibly": [
+    [
+      "adverb",
+      "according to what is said or shown, but not really true",
+      "typical: ostensibly to, ostensibly because, ostensibly for opposite: really NOT for: no common error | sentence, mid/end",
+      [
+        "He went to Rome, ostensibly to study art.",
+        "She stayed late, ostensibly to finish her work."
+      ]
+    ]
+  ],
+  "outdoors": [
+    [
+      "adverb",
+      "outside, not inside a building",
+      "typical: play outdoors, eat outdoors, work outdoors opposite: indoors NOT for: go to outdoors, in outdoors (outdoors is an adverb: play outdoors) | place, end",
+      [
+        "We eat outdoors when the weather is warm.",
+        "Children should play outdoors more often."
+      ]
+    ]
+  ],
+  "outside": [
+    [
+      "noun",
+      "the region that is outside of something"
+    ],
+    [
+      "adverb",
+      "not in a building, but in the open air",
+      "typical: play outside, wait outside, go outside opposite: inside NOT for: go to outside (say go outside) | place, end/front",
+      [
+        "The children are playing outside.",
+        "Outside, it was cold and dark."
+      ]
+    ]
+  ],
+  "overwhelmingly": [
+    [
+      "adverb",
+      "by a very large amount or to a very large degree",
+      "typical: overwhelmingly positive, vote overwhelmingly, overwhelmingly in favour opposite: slightly NOT for: overwhelming positive (use the adverb: overwhelmingly positive) | degree, modifier/mid",
+      [
+        "The response was overwhelmingly positive.",
+        "Voters overwhelmingly rejected the plan."
       ]
     ]
   ]

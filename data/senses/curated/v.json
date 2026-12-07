@@ -1,22 +1,81 @@
 {
- "vouch for": [
-  [
-   "verb",
-   "say that you firmly believe something is true or good because of your experience",
-   "typical: vouch for sth/sb. NOT for: doubting.",
-   [
-    "I'll vouch for the quality of the report.",
-    "My wife can vouch for that."
-   ]
+  "vouch for": [
+    [
+      "verb",
+      "say that you firmly believe something is true or good because of your experience",
+      "typical: vouch for sth/sb. NOT for: doubting.",
+      [
+        "I'll vouch for the quality of the report.",
+        "My wife can vouch for that."
+      ]
+    ],
+    [
+      "verb",
+      "say that you believe someone is honest and will behave well",
+      "typical: vouch for sb. NOT for: distrusting.",
+      [
+        "I can vouch for him.",
+        "Will anyone vouch for her?"
+      ]
+    ]
   ],
-  [
-   "verb",
-   "say that you believe someone is honest and will behave well",
-   "typical: vouch for sb. NOT for: distrusting.",
-   [
-    "I can vouch for him.",
-    "Will anyone vouch for her?"
-   ]
+  "very": [
+    [
+      "adverb",
+      "used to make an adjective or adverb stronger",
+      "typical: very good, very quickly, very much opposite: none NOT for: I very like it (say I like it very much) | degree, modifier",
+      [
+        "The test was very difficult.",
+        "My grandfather walks very slowly."
+      ]
+    ],
+    [
+      "adverb",
+      "not very, used to say that something is not at all or only slightly",
+      "typical: not very good, not very big, not very often opposite: none NOT for: no common error | degree, modifier",
+      [
+        "The garden is not very big.",
+        "I'm not very good at maths."
+      ]
+    ],
+    [
+      "adjective",
+      "precisely as stated"
+    ],
+    [
+      "adjective",
+      "being the exact same one; not any other:"
+    ]
+  ],
+  "virtually": [
+    [
+      "adverb",
+      "almost, nearly",
+      "typical: virtually all, virtually impossible, virtually nothing opposite: completely NOT for: no common error | degree, modifier",
+      [
+        "Virtually everyone in the village came to the party.",
+        "The town was virtually empty at night."
+      ]
+    ],
+    [
+      "adverb",
+      "on a computer or over the internet, not in the real world",
+      "typical: meet virtually, attend virtually, work virtually opposite: in person NOT for: no common error | manner, end",
+      [
+        "The class meets virtually every Monday.",
+        "You can visit the museum virtually from home."
+      ]
+    ]
+  ],
+  "visibly": [
+    [
+      "adverb",
+      "in a way that people can easily see or notice",
+      "typical: visibly shaken, visibly upset, visibly tired opposite: invisibly NOT for: visible shaken (use the adverb: visibly shaken) | degree, modifier",
+      [
+        "She was visibly shaken by the news.",
+        "He was visibly angry after the meeting."
+      ]
+    ]
   ]
- ]
 }

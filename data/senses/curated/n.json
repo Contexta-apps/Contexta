@@ -9,6 +9,15 @@
         "The course covers three skills, namely speaking, writing and listening.",
         "There was one problem, namely the cost."
       ]
+    ],
+    [
+      "adverb",
+      "used to name exactly which people or things you mean",
+      "typical: namely the, namely that, namely John opposite: none NOT for: no common error | linking, mid (formal)",
+      [
+        "Two students were late, namely Tom and Ann.",
+        "Only one thing matters, namely safety."
+      ]
     ]
   ],
   "narrow down": [
@@ -53,6 +62,15 @@
         "The exam was hard. Nevertheless, everyone passed.",
         "It was a risky plan. Nevertheless, the team decided to go ahead.",
         "The route was long; we arrived, nevertheless, on time."
+      ]
+    ],
+    [
+      "adverb",
+      "in spite of what has just been said",
+      "typical: but nevertheless, nevertheless we, and nevertheless opposite: because NOT for: nevertheless but (use only one: It was hard. Nevertheless, we won; or It was hard but we won) | linking, front/mid (formal)",
+      [
+        "It was raining. Nevertheless, we went for a walk.",
+        "The test was difficult, but she passed it nevertheless."
       ]
     ]
   ],
@@ -100,6 +118,15 @@
         "The job pays badly, but I enjoy it nonetheless.",
         "The results were disappointing. The team, nonetheless, stayed positive."
       ]
+    ],
+    [
+      "adverb",
+      "in spite of what has just been said",
+      "typical: nonetheless, but nonetheless, is nonetheless opposite: because NOT for: no common error | linking, front/mid (formal)",
+      [
+        "It was late. Nonetheless, we decided to go.",
+        "The test was hard but she passed nonetheless."
+      ]
     ]
   ],
   "normative framework": [
@@ -123,6 +150,24 @@
         "The book has many strengths, notably its clear style.",
         "Some artists, notably Picasso, changed their style many times."
       ]
+    ],
+    [
+      "adverb",
+      "used to give the most important example of something",
+      "typical: most notably, notably France, notably in Europe opposite: none NOT for: no common error | focus, mid/modifier",
+      [
+        "Several countries, notably France, agreed with the plan.",
+        "Many animals, notably birds, can see colours."
+      ]
+    ],
+    [
+      "adverb",
+      "in a way that is clearly different or important",
+      "typical: notably different, notably absent, notably better opposite: slightly NOT for: notable different (use the adverb: notably different) | degree, modifier (formal)",
+      [
+        "The air is notably cleaner than last year.",
+        "One name was notably absent from the list."
+      ]
     ]
   ],
   "note down": [
@@ -145,6 +190,151 @@
         "Notwithstanding the bad weather, the festival went ahead.",
         "The proposal was approved, objections notwithstanding.",
         "Her age notwithstanding, she finished the marathon."
+      ]
+    ],
+    [
+      "adverb",
+      "in spite of something, even so",
+      "typical: notwithstanding, that notwithstanding, this notwithstanding opposite: because of NOT for: notwithstanding of (it has no 'of': in spite of this, notwithstanding) | linking, end/mid (formal)",
+      [
+        "The rules are strict. We will, notwithstanding, try to help.",
+        "Fame and money notwithstanding, he stayed the same man."
+      ]
+    ]
+  ],
+  "naturally": [
+    [
+      "adverb",
+      "used to say that something is what you would expect and is not a surprise",
+      "typical: Naturally, naturally enough, naturally want opposite: surprisingly NOT for: no common error | sentence, front/mid",
+      [
+        "Naturally, she was upset when she lost the game.",
+        "Parents naturally want the best for their children."
+      ]
+    ],
+    [
+      "adverb",
+      "in a way that comes from nature or from your own character, without trying or pretending",
+      "typical: naturally curly, speak naturally, behave naturally opposite: unnaturally NOT for: no common error | manner, modifier/end",
+      [
+        "My sister has naturally curly hair.",
+        "Just relax and speak naturally."
+      ]
+    ]
+  ],
+  "near": [
+    [
+      "verb",
+      "move towards"
+    ],
+    [
+      "adjective",
+      "not far distant in time or space or degree or circumstances"
+    ],
+    [
+      "adverb",
+      "a short distance away",
+      "typical: live near, come near, near here opposite: far NOT for: live nearly (nearly means almost; say live near) | place, end; forms: nearer/nearest",
+      [
+        "Does your friend live near?",
+        "Please come nearer, I can't hear you."
+      ]
+    ]
+  ],
+  "nearly": [
+    [
+      "adverb",
+      "almost, but not completely or not quite",
+      "typical: nearly always, nearly finished, nearly two hours opposite: none NOT for: nearly nothing, nearly no (use: almost nothing, almost no) | degree, mid/modifier",
+      [
+        "It took nearly two hours to get there.",
+        "I nearly forgot my keys this morning."
+      ]
+    ]
+  ],
+  "necessarily": [
+    [
+      "adverb",
+      "not necessarily: possibly, but not certainly",
+      "typical: not necessarily true, not necessarily mean, not necessarily the best opposite: none NOT for: not necessary true (use the adverb: not necessarily true) | degree, mid/modifier",
+      [
+        "Expensive shoes are not necessarily better.",
+        "'Will he win?' 'Not necessarily.'"
+      ]
+    ],
+    [
+      "adverb",
+      "in a way that cannot be different or be avoided",
+      "typical: necessarily involve, necessarily limited, necessarily complicated opposite: none NOT for: no common error | degree, mid (formal)",
+      [
+        "Learning a language necessarily takes time.",
+        "A small budget is necessarily a limit on what we can do."
+      ]
+    ]
+  ],
+  "never": [
+    [
+      "adverb",
+      "not at any time, or not even once",
+      "typical: never late, never again, have never opposite: always NOT for: I don't never go (never already makes the sentence negative: I never go) | frequency, mid",
+      [
+        "I have never seen snow.",
+        "He never eats meat."
+      ]
+    ]
+  ],
+  "normally": [
+    [
+      "adverb",
+      "usually, in most cases",
+      "typical: normally take, normally work, normally eat opposite: rarely NOT for: Normal, I get up at seven (use the adverb Normally,) | frequency, mid/front",
+      [
+        "I normally get up at seven o'clock.",
+        "Normally, the bus arrives at ten past eight."
+      ]
+    ],
+    [
+      "adverb",
+      "in the usual way, without any problem",
+      "typical: work normally, breathe normally, behave normally opposite: strangely NOT for: no common error | manner, end",
+      [
+        "My phone is working normally again.",
+        "After the long illness, he could breathe normally."
+      ]
+    ]
+  ],
+  "now": [
+    [
+      "adverb",
+      "at the present time",
+      "typical: live now, right now, from now on opposite: then NOT for: from now (say from now on) | time, mid/end",
+      [
+        "My brother now lives in Brno.",
+        "I can't talk to you right now."
+      ]
+    ],
+    [
+      "adverb",
+      "immediately, without waiting",
+      "typical: do it now, leave now, stop now opposite: later NOT for: no common error | time, end",
+      [
+        "Please put your phone away now.",
+        "If we leave now, we will be home before dark."
+      ]
+    ]
+  ],
+  "nowadays": [
+    [
+      "noun",
+      "the period of time that is happening now; any continuous stretch of time including the moment of speech"
+    ],
+    [
+      "adverb",
+      "at the present time, compared with the past",
+      "typical: nowadays people, nowadays most, these days opposite: in the past NOT for: now days (one word: nowadays; these days is two words) | time, front/end",
+      [
+        "Nowadays, most people have a mobile phone.",
+        "Children spend a lot of time online nowadays."
       ]
     ]
   ]
