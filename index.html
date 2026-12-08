@@ -12013,6 +12013,15 @@ function _sensesLookup(intent) {
     var verbsOnly = res.filter(function (x) { return x && x[0] === 'verb'; });
     if (verbsOnly.length) return verbsOnly;
   }
+  // slovo vylosované z kategorie příslovce/přídavná jména -> jen významy tohoto slovního druhu;
+  // slovo napsané ručně (i stejné) se bere se všemi významy
+  if (res && _lastRandomPos && _lastRandomWord && keys.length &&
+      keys[0] === String(_lastRandomWord).toLowerCase().replace(/\s+/g, ' ').trim().replace(/^to /, '')) {
+    var posOnly = res.filter(function (x) {
+      return x && typeof x[0] === 'string' && x[0].split('/').indexOf(_lastRandomPos) !== -1;
+    });
+    if (posOnly.length) return posOnly;   // když v datech tento druh není, vezmou se všechny významy
+  }
   return res;
 }
 
@@ -12933,6 +12942,7 @@ function _pickFromList(list) {
 function _insertWord(word) {
   var input = document.getElementById('practiceInput');
   if (input && word) {
+    _lastRandomPos = '';
     input.value = word;
     if (typeof onIntentInput === 'function') onIntentInput(input);
     input.focus();
@@ -12941,10 +12951,22 @@ function _insertWord(word) {
 
 // Náhodné slovo + téma: v poli jsou obě hodnoty ("slovo, téma"), téma jde do promptu i jako "Context:"
 var _lastRandomWord = '';
-function _insertWordWithTopic(word) {
+var _lastRandomPos = '';   // 'adverb' | 'adjective' | '' (slovní druh kategorie, ze které se slovo vylosovalo)
+function _srcPos(source) {
+  var s = String(source || '').toLowerCase();
+  if (s.indexOf('adverbs_') === 0) return 'adverb';
+  if (s.indexOf('adjectives_') === 0) return 'adjective';
+  return '';
+}
+// ruční psaní do pole zruší filtr slovního druhu (isTrusted = skutečný zásah uživatele, ne vložení slova kódem)
+document.addEventListener('input', function (e) {
+  if (e.isTrusted && e.target && e.target.id === 'practiceInput') _lastRandomPos = '';
+}, true);
+function _insertWordWithTopic(word, pos) {
   var input = document.getElementById('practiceInput');
   if (!input || !word) return;
   _lastRandomWord = word;
+  _lastRandomPos = pos || '';
   input.value = selectedTopic ? word + ', ' + selectedTopic : word;
   if (typeof onIntentInput === 'function') onIntentInput(input);
   input.focus();
@@ -13118,7 +13140,7 @@ function insertRandomInspiration() {
   if (!source) { source = (typeof _qlLevel === 'string' && _qlLevel) ? _qlLevel.toUpperCase() : 'A1'; }
 
   if (_wordSourceCache[source]) {
-    _insertWordWithTopic(_applyVerbPrefix(_pickFromList(_wordSourceCache[source]), source));
+    _insertWordWithTopic(_applyVerbPrefix(_pickFromList(_wordSourceCache[source]), source), _srcPos(source));
     return;
   }
 
@@ -13137,7 +13159,7 @@ function insertRandomInspiration() {
       console.log('[WordSource] data:', data);
       if (Array.isArray(data) && data.length) {
         _wordSourceCache[source] = data;
-        _insertWordWithTopic(_applyVerbPrefix(_pickFromList(data), source));
+        _insertWordWithTopic(_applyVerbPrefix(_pickFromList(data), source), _srcPos(source));
       } else {
         console.log('[WordSource] empty or invalid, fallback');
         _insertFromTopics(lang);
