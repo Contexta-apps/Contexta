@@ -2199,5 +2199,154 @@
         "The cost has greatly increased in recent years."
       ]
     ]
+  ],
+  "generous": [
+    [
+      "adjective",
+      "willing to give money, time or help to other people",
+      "typical: generous to sb, generous with sth, a generous person opposite: mean, selfish NOT for: generous for sb (use generous to sb), generous with sb (use generous to sb) | gradable, both positions; forms: more/most",
+      [
+        "She is very generous to her friends.",
+        "He is generous with his time."
+      ]
+    ],
+    [
+      "adjective",
+      "larger than the usual size or amount",
+      "typical: a generous portion, a generous offer, a generous amount opposite: small, tiny NOT for: no common error | gradable, before noun; forms: more/most",
+      [
+        "The restaurant serves generous portions.",
+        "They made us a generous offer."
+      ]
+    ]
+  ],
+  "glad": [
+    [
+      "adjective",
+      "pleased and happy about something",
+      "typical: glad about sth, glad to do sth, glad that opposite: sad, sorry NOT for: glad from sth, a glad child (use a happy child) | non-gradable, after verb",
+      [
+        "I'm glad that you could come.",
+        "She was glad to see her friends again."
+      ]
+    ]
+  ],
+  "global": [
+    [
+      "adjective",
+      "affecting or including the whole world",
+      "typical: global warming, a global problem, the global economy opposite: local NOT for: no common error | non-gradable, both positions",
+      [
+        "Global warming is a serious problem for everyone.",
+        "The company has a global network of offices."
+      ]
+    ]
+  ],
+  "golden": [
+    [
+      "adjective",
+      "having a bright yellow colour like gold",
+      "typical: golden hair, golden sand, a golden sunset opposite: none NOT for: no common error | non-gradable, both positions",
+      [
+        "The children played on the golden sand.",
+        "Her hair was long and golden."
+      ]
+    ],
+    [
+      "adjective",
+      "very good, or very valuable, as in a chance or a period of time",
+      "typical: a golden opportunity, a golden age opposite: none NOT for: no common error | non-gradable, before noun",
+      [
+        "This job is a golden opportunity for you.",
+        "It was the golden age of the film industry."
+      ]
+    ]
+  ],
+  "good": [
+    [
+      "adjective",
+      "of a high standard, or pleasant and enjoyable",
+      "typical: a good hotel, a good time, good news opposite: bad, poor NOT for: more good, the most good (use better, the best); I speak English good (use well) | gradable, both positions; forms: better/best",
+      [
+        "We stayed in a good hotel near the beach.",
+        "Did you have a good weekend?"
+      ]
+    ],
+    [
+      "adjective",
+      "able to do something well",
+      "typical: good at (doing) sth, good with sb, a good player opposite: bad, poor NOT for: good in sth, good on sth (use good at sth) | gradable, both positions; forms: better/best",
+      [
+        "My sister is very good at languages.",
+        "He is good with children."
+      ]
+    ]
+  ],
+  "great": [
+    [
+      "adjective",
+      "very good, or very enjoyable",
+      "typical: great for doing sth, a great day, feel great opposite: terrible, awful NOT for: a very great job (use a really great job; great is not used with very in this meaning) | non-gradable, both positions (spoken)",
+      [
+        "The weather here is great.",
+        "Email is great for keeping in touch."
+      ]
+    ],
+    [
+      "adjective",
+      "very large in amount or degree",
+      "typical: a great success, a great deal of sth, great care opposite: slight NOT for: no common error | gradable, before noun; forms: greater/greatest",
+      [
+        "The film was a great success.",
+        "She takes great care over her work."
+      ]
+    ]
+  ],
+  "green": [
+    [
+      "noun",
+      "green color or pigment; resembling the color of growing grass"
+    ],
+    [
+      "noun",
+      "a piece of open land for recreational use in an urban area"
+    ],
+    [
+      "adjective",
+      "having the colour of grass or leaves",
+      "typical: a green dress, green eyes, dark/light green opposite: none NOT for: no common error | non-gradable, both positions",
+      [
+        "She has beautiful green eyes.",
+        "The bananas are still green."
+      ]
+    ],
+    [
+      "adjective",
+      "connected with protecting the environment, or harming it as little as possible",
+      "typical: green politics, a green product, go green opposite: none NOT for: no common error | gradable, both positions; forms: greener/greenest",
+      [
+        "We need to find greener ways to travel.",
+        "The company wants to go green."
+      ]
+    ]
+  ],
+  "grey": [
+    [
+      "noun",
+      "United States writer of western adventure novels (1875-1939)"
+    ],
+    [
+      "noun",
+      "Queen of England for nine days in 1553; she was quickly replaced by Mary Tudor and beheaded for treason (1537-1554)"
+    ],
+    [
+      "adjective",
+      "having the colour between black and white, like ash or rain clouds",
+      "typical: a grey sky, grey hair, a grey suit opposite: none NOT for: no common error | gradable, both positions; forms: greyer/greyest",
+      [
+        "The sky was grey all morning.",
+        "My grandfather has short grey hair."
+      ]
+    ]
   ]
 }

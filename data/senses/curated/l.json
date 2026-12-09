@@ -1582,7 +1582,21 @@
   "late": [
     [
       "adjective",
-      "being or occurring at an advanced period of time or after a usual or expected time"
+      "arriving, happening or done after the expected time",
+      "typical: late for sth, a late train, late again opposite: early, on time NOT for: late to school, late to work (use late for school, late for work) | gradable, both positions; forms: later/latest",
+      [
+        "I was late for school this morning.",
+        "The train was twenty minutes late."
+      ]
+    ],
+    [
+      "adjective",
+      "near the end of a period of time",
+      "typical: late afternoon, late at night, the late 1990s opposite: early NOT for: no common error | non-gradable, before noun",
+      [
+        "We had a quiet walk in the late afternoon.",
+        "He wrote most of his books in the late 1990s."
+      ]
     ],
     [
       "adverb",
@@ -1601,10 +1615,6 @@
         "She often works late at night.",
         "The wedding is late in June."
       ]
-    ],
-    [
-      "adjective",
-      "after the expected or usual time; delayed"
     ]
   ],
   "lately": [
@@ -1686,11 +1696,21 @@
   "long": [
     [
       "adjective",
-      "primarily temporal sense; being or indicating a relatively great or greater than average duration or passage of time or a duration as specified"
+      "measuring a great length from one end to the other, or from the beginning to the end of a distance",
+      "typical: a long road, long hair, two metres long opposite: short NOT for: a long man, a long boy (use tall for people) | gradable, both positions; forms: longer/longest",
+      [
+        "She has long dark hair.",
+        "This is the longest bridge in the country."
+      ]
     ],
     [
       "adjective",
-      "primarily spatial sense; of relatively great or greater than average spatial extension or extension as specified"
+      "continuing for a large amount of time",
+      "typical: a long time, a long day, a long wait opposite: short NOT for: for long time (use for a long time) | gradable, both positions; forms: longer/longest",
+      [
+        "It was a long day at work.",
+        "We had to wait a long time for the bus."
+      ]
     ],
     [
       "adverb",
@@ -1719,6 +1739,322 @@
       [
         "Luckily, I had an umbrella with me when it started to rain.",
         "The car hit the wall, but luckily the driver was not hurt."
+      ]
+    ]
+  ],
+  "large": [
+    [
+      "noun",
+      "a garment size for a large person"
+    ],
+    [
+      "adjective",
+      "big in size, amount or number",
+      "typical: a large house, a large number of, a large amount of opposite: small NOT for: a large man (means big and heavy; use tall for height) | gradable, both positions; forms: larger/largest",
+      [
+        "They live in a large house near the park.",
+        "A large number of students came to the meeting."
+      ]
+    ]
+  ],
+  "legal": [
+    [
+      "adjective",
+      "allowed or required by law",
+      "typical: legal to do sth, a legal right, perfectly legal opposite: illegal NOT for: no common error | non-gradable, both positions",
+      [
+        "It is legal to drive at the age of seventeen here.",
+        "Everyone has a legal right to a fair trial."
+      ]
+    ],
+    [
+      "adjective",
+      "concerned with or relating to the law",
+      "typical: legal advice, the legal system, legal action opposite: none NOT for: law system, law advice (use legal system, legal advice) | non-gradable, before noun",
+      [
+        "You should get legal advice before you sign.",
+        "The legal system is very slow."
+      ]
+    ]
+  ],
+  "legitimate": [
+    [
+      "adjective",
+      "fair or reasonable",
+      "typical: a legitimate question, a legitimate concern, a legitimate reason opposite: unreasonable, unfair NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "That is a legitimate question.",
+        "She has a legitimate reason for being late."
+      ]
+    ],
+    [
+      "adjective",
+      "acceptable or allowed by law",
+      "typical: a legitimate business, a legitimate government, a legitimate claim opposite: illegal, illegitimate NOT for: legitimate for legal (legal is the usual word for 'allowed by law') | non-gradable, both positions",
+      [
+        "He runs a legitimate business.",
+        "The court decided that her claim was legitimate."
+      ]
+    ]
+  ],
+  "light": [
+    [
+      "noun",
+      "the energy from the sun, a flame or a lamp that lets you see things",
+      "typical: natural light, bright light, dim light, the light of the sun, in the light NOT for: light for a lamp | uncountable",
+      [
+        "The room was full of light.",
+        "She read by the light of a candle."
+      ]
+    ],
+    [
+      "noun",
+      "something that gives light, such as an electric lamp",
+      "typical: turn on the light, switch off the light, a ceiling light, a street light, leave a light on NOT for: light for the light itself coming from the sun | countable",
+      [
+        "Please switch off the light when you leave.",
+        "We could see the lights of the town from the hill."
+      ]
+    ],
+    [
+      "noun",
+      "one of the set of red, yellow and green lights that control traffic",
+      "typical: traffic lights, a red light, wait for the lights, the lights change, turn at the lights NOT for: light for a street lamp | countable (usually plural)",
+      [
+        "We waited for the lights to change.",
+        "He drove through a red light."
+      ]
+    ],
+    [
+      "noun",
+      "one of the lights on a car, bicycle or other vehicle",
+      "typical: the lights of a car, turn on your lights, car lights, bicycle lights, headlights NOT for: light for a light inside a house | countable (usually plural)",
+      [
+        "You have left your lights on.",
+        "The lights of the car came closer."
+      ]
+    ],
+    [
+      "verb",
+      "to start to burn, or to make something start to burn",
+      "typical: light a fire, a candle, a cigarette NOT for: giving light to a room",
+      [
+        "He stopped to light a cigarette.",
+        "I couldn't get the candles to light."
+      ]
+    ],
+    [
+      "verb",
+      "to provide light for a place",
+      "typical: a room lit by a lamp, well lit, poorly lit NOT for: setting fire to something",
+      [
+        "The room was lit by one large, central light.",
+        "The kitchen was warm and brightly lit."
+      ]
+    ],
+    [
+      "adjective",
+      "not weighing very much",
+      "typical: a light bag, a light jacket, light as a feather opposite: heavy NOT for: no common error | gradable, both positions; forms: lighter/lightest",
+      [
+        "My new laptop is very light.",
+        "She was wearing a light jacket."
+      ]
+    ],
+    [
+      "adjective",
+      "pale in colour, or full of natural brightness from the sun",
+      "typical: light blue, a light room, light green opposite: dark NOT for: no common error | gradable, both positions; forms: lighter/lightest",
+      [
+        "She was wearing a light blue dress.",
+        "The kitchen is nice and light in the morning."
+      ]
+    ]
+  ],
+  "likely": [
+    [
+      "adjective",
+      "probably going to happen or probably true",
+      "typical: likely to do sth, likely that, a likely result opposite: unlikely NOT for: probable to win (use likely to win); It is likely to that (use It is likely that) | gradable, both positions; forms: likelier/likeliest",
+      [
+        "It is likely to rain this afternoon.",
+        "She is likely to win the race."
+      ]
+    ],
+    [
+      "adjective",
+      "suitable for a particular purpose",
+      "typical: a likely place, a likely candidate, a likely choice opposite: unlikely NOT for: no common error | gradable, before noun; forms: likelier/likeliest",
+      [
+        "This looks like a likely place for a picnic.",
+        "He is a likely candidate for the job."
+      ]
+    ],
+    [
+      "adverb",
+      "with considerable certainty; without much doubt"
+    ]
+  ],
+  "literary": [
+    [
+      "adjective",
+      "relating to literature",
+      "typical: literary criticism, a literary prize, a literary work opposite: none NOT for: literary for literate (literate means able to read and write) | non-gradable, before noun",
+      [
+        "She won a literary prize for her first novel.",
+        "He studies literary criticism at university."
+      ]
+    ],
+    [
+      "adjective",
+      "typical of the style of writing used in literature, not of ordinary speech",
+      "typical: a literary style, a literary word, literary language opposite: colloquial, ordinary NOT for: no common error | non-gradable, before noun",
+      [
+        "The word is very literary and rarely used in speech.",
+        "His writing has a literary style."
+      ]
+    ]
+  ],
+  "little": [
+    [
+      "adjective",
+      "small in size",
+      "typical: a little dog, a little house, a little town opposite: big, large NOT for: The house is very little (use small after be) | non-gradable, before noun",
+      [
+        "They live in a little house by the river.",
+        "She has a little dog called Max."
+      ]
+    ],
+    [
+      "adjective",
+      "young, used about children or younger brothers and sisters",
+      "typical: my little brother, little children, a little girl opposite: big, older NOT for: no common error | non-gradable, before noun",
+      [
+        "My little brother is six years old.",
+        "The little children were playing in the garden."
+      ]
+    ],
+    [
+      "adverb",
+      "not much"
+    ]
+  ],
+  "local": [
+    [
+      "noun",
+      "public transport consisting of a bus or train that stops at all stations or stops"
+    ],
+    [
+      "adjective",
+      "relating to the area where you live or the area you are talking about",
+      "typical: a local shop, local news, a local person opposite: national, international NOT for: no common error | non-gradable, before noun",
+      [
+        "I buy my bread at the local bakery.",
+        "The local people were very friendly."
+      ]
+    ]
+  ],
+  "logical": [
+    [
+      "adjective",
+      "seeming reasonable and sensible",
+      "typical: a logical conclusion, a logical choice, it is logical that opposite: illogical NOT for: logic for logical (a logic explanation, use a logical explanation) | gradable, both positions; forms: more/most",
+      [
+        "It is logical to ask for advice first.",
+        "That is the only logical explanation."
+      ]
+    ],
+    [
+      "adjective",
+      "using clear thinking in which facts and ideas are connected correctly",
+      "typical: a logical mind, logical thinking, a logical argument opposite: illogical NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "She has a very logical mind.",
+        "He gave a logical answer to the question."
+      ]
+    ]
+  ],
+  "lonely": [
+    [
+      "adjective",
+      "unhappy because you are alone or have nobody to talk to",
+      "typical: feel lonely, lonely to do sth, a lonely child opposite: none NOT for: lonely when you only mean 'alone' (use alone) | gradable, both positions; forms: lonelier/loneliest",
+      [
+        "She felt lonely in the big city.",
+        "He was a lonely man with no friends."
+      ]
+    ],
+    [
+      "adjective",
+      "about a place that is far from where people live",
+      "typical: a lonely road, a lonely house opposite: busy NOT for: no common error | gradable, both positions; forms: lonelier/loneliest",
+      [
+        "They live in a lonely house in the mountains.",
+        "The road was long and lonely."
+      ]
+    ]
+  ],
+  "loud": [
+    [
+      "adjective",
+      "making a lot of noise",
+      "typical: a loud noise, loud music, loud voice opposite: quiet NOT for: speak loud (use speak loudly) | gradable, both positions; forms: louder/loudest",
+      [
+        "The music was too loud, so I went home.",
+        "She has a very loud voice."
+      ]
+    ],
+    [
+      "adjective",
+      "talking too loudly or too confidently",
+      "typical: a loud person, loud and rude opposite: quiet NOT for: no common error | gradable, both positions; forms: louder/loudest",
+      [
+        "He is loud and always talks about himself.",
+        "They were a loud group of tourists."
+      ]
+    ],
+    [
+      "adverb",
+      "with relatively high volume"
+    ]
+  ],
+  "low": [
+    [
+      "adjective",
+      "small, or smaller than usual, in amount, level or value",
+      "typical: a low price, low temperatures, a low speed opposite: high NOT for: a small price, a small temperature (use a low price, a low temperature) | gradable, both positions; forms: lower/lowest",
+      [
+        "The shop has very low prices.",
+        "The temperature was low last night."
+      ]
+    ],
+    [
+      "adjective",
+      "not far above the ground",
+      "typical: a low wall, a low ceiling, a low table opposite: high NOT for: a low man, a low girl (use short for people) | gradable, both positions; forms: lower/lowest",
+      [
+        "He hit his head on the low ceiling.",
+        "There is a low wall around the garden."
+      ]
+    ]
+  ],
+  "lucky": [
+    [
+      "adjective",
+      "having good luck",
+      "typical: lucky to do sth, lucky that, a lucky person opposite: unlucky NOT for: I have lucky (use I am lucky) | gradable, both positions; forms: luckier/luckiest",
+      [
+        "You are lucky to have such good friends.",
+        "We were lucky that it didn't rain."
+      ]
+    ],
+    [
+      "adjective",
+      "bringing good luck",
+      "typical: a lucky number, a lucky day, a lucky charm opposite: unlucky NOT for: no common error | gradable, before noun; forms: luckier/luckiest",
+      [
+        "Seven is my lucky number.",
+        "He wears a lucky hat to every match."
       ]
     ]
   ]

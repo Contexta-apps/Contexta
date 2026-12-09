@@ -906,5 +906,174 @@
         "These two plans are mutually exclusive, so we must choose one."
       ]
     ]
+  ],
+  "marginal": [
+    [
+      "adjective",
+      "too small to be important",
+      "typical: a marginal difference, a marginal improvement, a marginal gain opposite: significant, major NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "There was only a marginal improvement in her results.",
+        "The difference between the two prices is marginal."
+      ]
+    ],
+    [
+      "adjective",
+      "marginal people or groups are not considered powerful or important",
+      "typical: marginal groups, marginal voices, a marginal position opposite: mainstream NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "The party is a marginal group in the country.",
+        "Marginal voices are often ignored."
+      ]
+    ]
+  ],
+  "maximum": [
+    [
+      "noun",
+      "the largest possible quantity"
+    ],
+    [
+      "noun",
+      "the greatest possible degree"
+    ],
+    [
+      "adjective",
+      "the largest or highest possible",
+      "typical: maximum speed, a maximum penalty, the maximum number opposite: minimum NOT for: no common error | non-gradable, before noun",
+      [
+        "The maximum speed on this road is fifty kilometres an hour.",
+        "The bus can carry a maximum number of forty passengers."
+      ]
+    ]
+  ],
+  "medical": [
+    [
+      "adjective",
+      "relating to medicine and to the treatment of illness and injuries",
+      "typical: medical care, a medical student, medical treatment opposite: none NOT for: medicine student, medicine school (use medical student, medical school) | non-gradable, before noun",
+      [
+        "She is a medical student in Prague.",
+        "You can get free medical care at the hospital."
+      ]
+    ]
+  ],
+  "mental": [
+    [
+      "adjective",
+      "relating to the health or state of your mind",
+      "typical: mental health, mental illness, mental ability opposite: physical NOT for: no common error | non-gradable, before noun",
+      [
+        "Exercise is good for your mental health.",
+        "He suffers from a mental illness."
+      ]
+    ],
+    [
+      "adjective",
+      "done, imagined or happening only in the mind",
+      "typical: a mental picture, mental arithmetic, a mental note opposite: written, physical NOT for: no common error | non-gradable, before noun",
+      [
+        "I can still see a mental picture of the house.",
+        "She did the sum by mental arithmetic."
+      ]
+    ]
+  ],
+  "metaphorical": [
+    [
+      "adjective",
+      "a metaphorical use of a word is about ideas and not about real objects or physical events",
+      "typical: a metaphorical sense, metaphorical meaning, metaphorical language opposite: literal NOT for: metaphor language (use metaphorical language; metaphor is a noun) | non-gradable, both positions",
+      [
+        "The word 'bridge' has a metaphorical meaning here.",
+        "The poem is full of metaphorical language."
+      ]
+    ],
+    [
+      "adjective",
+      "used to show that you are using a metaphor",
+      "typical: in a metaphorical sense, a metaphorical wall, metaphorically speaking opposite: literal NOT for: no common error | non-gradable, before noun",
+      [
+        "There is a metaphorical wall between the two families.",
+        "He fell in a metaphorical sense, not a physical one."
+      ]
+    ]
+  ],
+  "minimum": [
+    [
+      "noun",
+      "the smallest amount or number of something that is possible or necessary",
+      "typical: a minimum of, the bare minimum, at a minimum, keep to a minimum, reduce to a minimum NOT for: minimum for the average amount (use average) | countable (singular, with the or a)",
+      [
+        "You need a minimum of two hours to cook the dish.",
+        "We try to keep costs to a minimum."
+      ]
+    ],
+    [
+      "adjective",
+      "the smallest or lowest possible or allowed",
+      "typical: the minimum wage, a minimum age, the minimum amount opposite: maximum NOT for: no common error | non-gradable, before noun",
+      [
+        "The minimum age for the course is sixteen.",
+        "Workers must be paid at least the minimum wage."
+      ]
+    ]
+  ],
+  "missing": [
+    [
+      "verb",
+      "fail to perceive or to catch with the senses or the mind"
+    ],
+    [
+      "verb",
+      "feel or suffer from the lack of"
+    ],
+    [
+      "adjective",
+      "not in the usual place, so that you cannot find it",
+      "typical: a missing key, go missing, missing from sth opposite: found NOT for: missing for 'absent' (He is missing from class means nobody knows where he is; use absent) | non-gradable, both positions",
+      [
+        "My phone is missing from my bag.",
+        "Two of the books have gone missing."
+      ]
+    ],
+    [
+      "adjective",
+      "having disappeared, so that nobody knows where the person is or whether they are alive",
+      "typical: a missing child, a missing person, reported missing opposite: found NOT for: no common error | non-gradable, both positions",
+      [
+        "The police are looking for a missing child.",
+        "The boy was reported missing on Monday."
+      ]
+    ]
+  ],
+  "modern": [
+    [
+      "adjective",
+      "belonging to the present time or to the most recent period",
+      "typical: modern life, modern times, a modern building opposite: ancient, old-fashioned NOT for: no common error | gradable, before noun; forms: more/most",
+      [
+        "Modern life is very fast and busy.",
+        "Our school is in a modern building."
+      ]
+    ],
+    [
+      "adjective",
+      "using the newest designs or methods",
+      "typical: modern equipment, modern technology, a modern kitchen opposite: old-fashioned NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "The hospital has modern equipment.",
+        "They bought a modern kitchen."
+      ]
+    ]
+  ],
+  "multifaceted": [
+    [
+      "adjective",
+      "having many different parts, features or sides",
+      "typical: a multifaceted problem, a multifaceted approach, a multifaceted personality opposite: simple, one-sided NOT for: multifacetted, multi-faceted (spelling: multifaceted, one word) | gradable, both positions; forms: more/most",
+      [
+        "Poverty is a multifaceted problem with no simple answer.",
+        "She has a multifaceted career as a writer and a teacher."
+      ]
+    ]
   ]
 }

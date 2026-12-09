@@ -95,5 +95,49 @@
         "I'm not quite sure where she lives."
       ]
     ]
+  ],
+  "quick": [
+    [
+      "adjective",
+      "lasting or taking only a short time",
+      "typical: a quick look, a quick shower, a quick question opposite: slow, long NOT for: He walks quick (use quickly or fast) | gradable, both positions; forms: quicker/quickest",
+      [
+        "Can I ask you a quick question?",
+        "The meeting was quick, so we finished early."
+      ]
+    ],
+    [
+      "adjective",
+      "moving or doing something at high speed",
+      "typical: quick to do sth, a quick learner, a quick runner opposite: slow NOT for: no common error | gradable, both positions; forms: quicker/quickest",
+      [
+        "Anna is quick to learn new words.",
+        "He is a quick runner, so he often wins races."
+      ]
+    ],
+    [
+      "adverb",
+      "with little or no delay"
+    ]
+  ],
+  "quiet": [
+    [
+      "adjective",
+      "making little or no noise",
+      "typical: a quiet room, quiet music, be quiet opposite: loud, noisy NOT for: quiet/quite (quiet = not noisy, quite = rather) | gradable, both positions; forms: quieter/quietest",
+      [
+        "Please be quiet, the baby is sleeping.",
+        "The library is the quietest place in town."
+      ]
+    ],
+    [
+      "adjective",
+      "with little activity and few people around",
+      "typical: a quiet street, a quiet village, a quiet day opposite: busy NOT for: no common error | gradable, both positions; forms: quieter/quietest",
+      [
+        "We live in a quiet village near the forest.",
+        "Tuesday is usually a quiet day at the shop."
+      ]
+    ]
   ]
 }

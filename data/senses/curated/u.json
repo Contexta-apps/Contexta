@@ -239,5 +239,147 @@
         "Usually, my brother cooks dinner."
       ]
     ]
+  ],
+  "unambiguous": [
+    [
+      "adjective",
+      "so clear that the meaning cannot be mistaken or doubted",
+      "typical: an unambiguous message, an unambiguous statement, unambiguous evidence opposite: ambiguous, vague NOT for: unambigous, unambigious (spelling: unambiguous) | gradable, both positions; forms: more/most",
+      [
+        "The president made an unambiguous statement about taxes.",
+        "Safety rules need to be plain and unambiguous."
+      ]
+    ]
+  ],
+  "underlying": [
+    [
+      "verb",
+      "be or form the base for"
+    ],
+    [
+      "verb",
+      "lie underneath"
+    ],
+    [
+      "adjective",
+      "important and basic, but not obvious at first",
+      "typical: the underlying cause, an underlying problem, an underlying principle opposite: obvious, surface NOT for: underline cause, underline problem (use underlying cause; underline is a verb) | non-gradable, before noun",
+      [
+        "The underlying cause of the problem is poverty.",
+        "We need to understand the underlying principle."
+      ]
+    ]
+  ],
+  "unequivocal": [
+    [
+      "adjective",
+      "completely clear, with no possibility of doubt (formal)",
+      "typical: an unequivocal answer, unequivocal support, unequivocal evidence opposite: equivocal, ambiguous NOT for: unequivical (spelling: unequivocal); unequivocal for equal (unequivocal means clear and certain) | non-gradable, both positions (formal)",
+      [
+        "The answer to our request was an unequivocal no.",
+        "The party gave the plan its unequivocal support."
+      ]
+    ]
+  ],
+  "unique": [
+    [
+      "adjective",
+      "being the only one of its kind",
+      "typical: a unique opportunity, a unique style, a unique experience opposite: ordinary, common NOT for: very unique, more unique (use truly unique; unique already means only one) | non-gradable, both positions",
+      [
+        "This is a unique opportunity to see the old castle.",
+        "Every snowflake is unique."
+      ]
+    ],
+    [
+      "adjective",
+      "existing only in a particular place or in relation to a particular person or thing",
+      "typical: unique to sb/sth, unique to Australia opposite: common NOT for: unique for sth (use unique to sth) | non-gradable, after verb",
+      [
+        "This bird is unique to the island.",
+        "The problem is not unique to our school."
+      ]
+    ]
+  ],
+  "universal": [
+    [
+      "noun",
+      "(linguistics) a grammatical rule (or other linguistic feature) that is found in all languages"
+    ],
+    [
+      "noun",
+      "(logic) a proposition that asserts something of all members of a class"
+    ],
+    [
+      "adjective",
+      "involving everyone in the world or in a particular group",
+      "typical: universal access, universal agreement, universal health care opposite: local, limited NOT for: universal for university (universal means involving everyone; a place of study is a university) | non-gradable, both positions",
+      [
+        "There is universal agreement on this point.",
+        "Many countries have universal health care."
+      ]
+    ],
+    [
+      "adjective",
+      "true or suitable in every situation",
+      "typical: a universal truth, a universal language, a universal problem opposite: specific, local NOT for: no common error | non-gradable, both positions",
+      [
+        "Music is a universal language.",
+        "Hunger is a universal problem."
+      ]
+    ]
+  ],
+  "unlikely": [
+    [
+      "adjective",
+      "not likely to happen, or not likely to be true",
+      "typical: unlikely to do sth, unlikely that, an unlikely event opposite: likely NOT for: unprobable (use unlikely or improbable) | gradable, both positions; forms: more/most",
+      [
+        "It is unlikely to snow in May.",
+        "She is unlikely to come to the party."
+      ]
+    ],
+    [
+      "adjective",
+      "strange and not what you would expect",
+      "typical: an unlikely place, an unlikely hero, unlikely friends opposite: expected NOT for: no common error | gradable, before noun; forms: more/most",
+      [
+        "The two of them were unlikely friends.",
+        "A farm is an unlikely place for a concert."
+      ]
+    ]
+  ],
+  "unprecedented": [
+    [
+      "adjective",
+      "never having happened or existed before",
+      "typical: unprecedented success, an unprecedented number, on an unprecedented scale opposite: usual, normal NOT for: unprecidented, unprecedent (spelling: unprecedented) | non-gradable, both positions",
+      [
+        "There has been an unprecedented demand for second-hand furniture.",
+        "The police took the unprecedented step of publishing the photograph."
+      ]
+    ]
+  ],
+  "useful": [
+    [
+      "adjective",
+      "helping you to do or achieve something",
+      "typical: useful to sb, useful for (doing) sth, useful advice opposite: useless NOT for: useful for do sth (use useful for doing sth, or useful to do), an useful tip (use a useful tip) | gradable, both positions; forms: more/most",
+      [
+        "This dictionary is very useful for learning new words.",
+        "She gave me some useful advice."
+      ]
+    ]
+  ],
+  "usual": [
+    [
+      "adjective",
+      "happening, done or existing most of the time or in most situations",
+      "typical: as usual, the usual time, it's usual to do sth opposite: unusual NOT for: the usual as an adverb: He usual comes late (use usually) | gradable, both positions; forms: more/most",
+      [
+        "He came home at the usual time.",
+        "It is usual to shake hands when you meet someone."
+      ]
+    ]
   ]
 }

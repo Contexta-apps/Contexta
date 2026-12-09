@@ -3038,5 +3038,887 @@
         "The offer is currently available online."
       ]
     ]
+  ],
+  "capable": [
+    [
+      "adjective",
+      "having the ability, power or qualities needed to do something",
+      "typical: capable of (doing) sth, capable of a lot, fully capable opposite: incapable NOT for: capable to do sth (use capable of doing sth) | gradable, after verb; forms: more/most",
+      [
+        "She is capable of winning the race.",
+        "I don't think he is capable of lying to us."
+      ]
+    ],
+    [
+      "adjective",
+      "able to do things well and effectively",
+      "typical: a capable teacher, a capable leader, a capable person opposite: incompetent NOT for: no common error | gradable, before noun; forms: more/most",
+      [
+        "Our new manager is a very capable woman.",
+        "The company needs a capable leader."
+      ]
+    ]
+  ],
+  "careful": [
+    [
+      "adjective",
+      "trying hard to avoid doing anything wrong, or to avoid damage, danger or loss",
+      "typical: careful with sth, careful about sth, careful not to do sth opposite: careless NOT for: careful for sth (use careful with sth or careful about sth) | gradable, both positions; forms: more/most",
+      [
+        "Be careful with that hot pan.",
+        "She is a careful driver."
+      ]
+    ],
+    [
+      "adjective",
+      "paying a lot of attention to details so that something is done correctly",
+      "typical: careful work, careful planning, a careful check opposite: careless NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "The teacher gave us some careful advice about the exam.",
+        "After a careful check, he found the mistake."
+      ]
+    ]
+  ],
+  "careless": [
+    [
+      "adjective",
+      "not paying enough attention to what you are doing, so that you make mistakes or damage things",
+      "typical: a careless mistake, careless with sth, careless driving opposite: careful NOT for: careless for carefree (careless means not careful, not without worries) | gradable, both positions; forms: more/most",
+      [
+        "I made a careless mistake in the last question.",
+        "He was careless with his phone and dropped it."
+      ]
+    ]
+  ],
+  "categorical": [
+    [
+      "adjective",
+      "completely definite and clear, allowing no doubt",
+      "typical: a categorical denial, a categorical statement, a categorical refusal opposite: tentative, vague NOT for: category denial, category refusal (use categorical denial, categorical refusal) | non-gradable, before noun",
+      [
+        "The minister issued a categorical denial.",
+        "She gave a categorical refusal to move."
+      ]
+    ]
+  ],
+  "central": [
+    [
+      "noun",
+      "a workplace that serves as a telecommunications facility where lines from telephones can be connected together to permit communication"
+    ],
+    [
+      "adjective",
+      "in the middle of an area or an object",
+      "typical: central Europe, a central station, the central part opposite: outer NOT for: the central of the city (use the centre of the city) | non-gradable, before noun",
+      [
+        "We live in central London.",
+        "The central part of the town is closed to cars."
+      ]
+    ],
+    [
+      "adjective",
+      "near the middle of a town or area, so that it is easy to reach",
+      "typical: a central hotel, a central location, very central opposite: remote NOT for: no common error | gradable, after verb; forms: more/most",
+      [
+        "Our hotel is very central, so we can walk everywhere.",
+        "The flat is cheap, but it is not very central."
+      ]
+    ]
+  ],
+  "certain": [
+    [
+      "adjective",
+      "confident and sure, without any doubts",
+      "typical: certain about sth, certain that, certain of sth opposite: unsure, uncertain NOT for: certain with sth, certain for sth (use certain about sth or certain of sth) | gradable, after verb; forms: more/most",
+      [
+        "I'm certain that I locked the door.",
+        "She is not certain about the answer."
+      ]
+    ],
+    [
+      "adjective",
+      "definitely going to happen or definitely true",
+      "typical: certain to do sth, it is certain that, a certain win opposite: uncertain NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "Our team is certain to win the match.",
+        "It is certain that prices will go up next year."
+      ]
+    ],
+    [
+      "adjective",
+      "used to talk about a particular person or thing without naming or describing it exactly",
+      "typical: a certain person, a certain time, a certain kind of sth opposite: none NOT for: no common error | non-gradable, before noun",
+      [
+        "A certain person in this room forgot to wash the cups.",
+        "There is a certain kind of music that I don't like."
+      ]
+    ]
+  ],
+  "cheap": [
+    [
+      "adjective",
+      "costing little money, or less than you expected",
+      "typical: cheap to run, a cheap hotel, cheap flights opposite: expensive NOT for: a cheap price (use a low price) | gradable, both positions; forms: cheaper/cheapest",
+      [
+        "These shoes were really cheap.",
+        "We found a cheap hotel near the station."
+      ]
+    ],
+    [
+      "adjective",
+      "low in price and also low in quality",
+      "typical: a cheap watch, a cheap suit, cheap plastic opposite: expensive, high-quality NOT for: cheap when you mean good value (use inexpensive) | gradable, both positions; forms: cheaper/cheapest",
+      [
+        "The toy was so cheap that it broke after a day.",
+        "He wore a cheap suit that did not fit him."
+      ]
+    ]
+  ],
+  "clean": [
+    [
+      "verb",
+      "to remove dirt from something by washing or rubbing",
+      "typical: cars, windows, shoes, floors NOT for: tidying things away",
+      [
+        "I need to clean the kitchen before the guests arrive.",
+        "He cleaned the mud off his boots."
+      ]
+    ],
+    [
+      "verb",
+      "to clean buildings or other people's homes as a job",
+      "typical: cleaner, office, houses NOT for: cleaning your own things once",
+      [
+        "She cleans offices in the evening.",
+        "A woman comes in twice a week to clean."
+      ]
+    ],
+    [
+      "verb",
+      "to make your teeth clean with a brush and toothpaste (British)",
+      "typical: clean your teeth NOT for: other body parts",
+      [
+        "Remember to clean your teeth before bed.",
+        "The dentist showed me how to clean my teeth properly."
+      ]
+    ],
+    [
+      "verb",
+      "to remove the inside parts of an animal, bird or fish before cooking it",
+      "typical: fish, chicken NOT for: washing dishes",
+      [
+        "He caught the fish and cleaned them by the river.",
+        "She cleaned the chicken and put it in the oven."
+      ]
+    ],
+    [
+      "adjective",
+      "free from dirt, marks, or stains",
+      "typical: clean clothes, a clean room, clean hands opposite: dirty NOT for: no common error | gradable, both positions; forms: cleaner/cleanest",
+      [
+        "Please put on a clean shirt.",
+        "The kitchen is very clean now."
+      ]
+    ],
+    [
+      "adjective",
+      "not polluted and not harmful to the environment",
+      "typical: clean air, clean water, clean energy opposite: dirty, polluted NOT for: no common error | gradable, both positions; forms: cleaner/cleanest",
+      [
+        "The air in the mountains is clean.",
+        "Many countries want to use more clean energy."
+      ]
+    ]
+  ],
+  "clear": [
+    [
+      "verb",
+      "rid of obstructions"
+    ],
+    [
+      "adjective",
+      "easy to understand, or easy to hear or see",
+      "typical: clear instructions, a clear answer, clear to sb opposite: unclear, confusing NOT for: speak clear (use speak clearly), clear for me (use clear to me) | gradable, both positions; forms: clearer/clearest",
+      [
+        "Her instructions were short and clear.",
+        "Please give me a clear answer."
+      ]
+    ],
+    [
+      "adjective",
+      "obvious and impossible to doubt",
+      "typical: clear that, a clear sign, perfectly clear opposite: unclear, doubtful NOT for: It is clear for me that (use It is clear to me that) | gradable, both positions; forms: clearer/clearest",
+      [
+        "It is clear that she is not happy here.",
+        "The test gave a clear result."
+      ]
+    ]
+  ],
+  "closed": [
+    [
+      "adjective",
+      "shut, so that people or things cannot go in or out",
+      "typical: a closed door, closed on Sundays, closed to sb opposite: open NOT for: The shop is close (use closed) | non-gradable, both positions",
+      [
+        "The bank is closed on Sundays.",
+        "She knocked on the closed door."
+      ]
+    ]
+  ],
+  "coherent": [
+    [
+      "adjective",
+      "clear, logical and easy to understand, used about writing, ideas or plans",
+      "typical: a coherent argument, a coherent plan, a coherent strategy opposite: incoherent NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "She gave a coherent explanation of the problem.",
+        "The essay is not very coherent."
+      ]
+    ],
+    [
+      "adjective",
+      "talking in a way that is clear and easy to understand",
+      "typical: not very coherent, barely coherent, a coherent answer opposite: incoherent NOT for: no common error | gradable, after verb; forms: more/most",
+      [
+        "After the accident he was barely coherent.",
+        "The patient is awake and coherent."
+      ]
+    ]
+  ],
+  "coincidental": [
+    [
+      "adjective",
+      "happening by chance at the same time as something else, without being planned",
+      "typical: purely coincidental, a coincidental meeting, coincidental events opposite: deliberate, planned NOT for: coincidential (spelling: coincidental) | non-gradable, both positions",
+      [
+        "The similarity between the two names is purely coincidental.",
+        "Our meeting at the airport was coincidental."
+      ]
+    ]
+  ],
+  "cold": [
+    [
+      "noun",
+      "a mild viral infection involving the nose and respiratory passages (but not the lungs)"
+    ],
+    [
+      "adjective",
+      "having a low temperature",
+      "typical: cold water, a cold day, cold weather opposite: hot, warm NOT for: I have cold (use I am cold or I feel cold), it is cold to me | gradable, both positions; forms: colder/coldest",
+      [
+        "The water in the lake is very cold.",
+        "Take a coat because it's a cold day."
+      ]
+    ],
+    [
+      "adjective",
+      "unfriendly, or without normal human feelings",
+      "typical: a cold look, a cold voice opposite: warm NOT for: no common error | gradable, both positions; forms: colder/coldest",
+      [
+        "She gave me a cold look and walked away.",
+        "His voice sounded cold on the phone."
+      ]
+    ]
+  ],
+  "comfortable": [
+    [
+      "adjective",
+      "making you feel physically relaxed, without pain or being too hot or cold, used about furniture, places and clothes",
+      "typical: a comfortable chair, a comfortable bed, comfortable shoes opposite: uncomfortable NOT for: confortable, comfort chair (use comfortable) | gradable, both positions; forms: more/most",
+      [
+        "This sofa is very comfortable.",
+        "I always wear comfortable shoes to walk in the city."
+      ]
+    ],
+    [
+      "adjective",
+      "feeling physically relaxed, without pain or being too hot or cold",
+      "typical: feel comfortable, be comfortable, make yourself comfortable opposite: uncomfortable NOT for: no common error | gradable, after verb; forms: more/most",
+      [
+        "Are you comfortable in that seat?",
+        "Sit down and make yourself comfortable."
+      ]
+    ]
+  ],
+  "common": [
+    [
+      "adjective",
+      "happening often, or existing in large numbers",
+      "typical: common in sth, a common problem, it is common to do sth opposite: rare, unusual NOT for: more commoner (use more common or commoner) | gradable, both positions; forms: more/most",
+      [
+        "Colds are very common in winter.",
+        "It is common to see children playing here."
+      ]
+    ],
+    [
+      "adjective",
+      "shared by several people or groups",
+      "typical: common interests, a common language, a common aim opposite: none NOT for: no common error | non-gradable, before noun",
+      [
+        "We have a lot of common interests.",
+        "Spanish is the common language of these countries."
+      ]
+    ]
+  ],
+  "compelling": [
+    [
+      "verb",
+      "force somebody to do something"
+    ],
+    [
+      "verb",
+      "necessitate or exact"
+    ],
+    [
+      "adjective",
+      "making you feel certain that something is true or that you must do something",
+      "typical: a compelling argument, a compelling reason, a compelling case opposite: weak, unconvincing NOT for: compelling for compulsory (compulsory means required by rule) | gradable, both positions; forms: more/most",
+      [
+        "There is a compelling reason to change the law.",
+        "She made a compelling case for more money."
+      ]
+    ],
+    [
+      "adjective",
+      "so interesting or exciting that you have to pay attention",
+      "typical: a compelling story, a compelling film, compelling viewing opposite: boring, dull NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "The book tells a compelling story.",
+        "His performance was compelling."
+      ]
+    ]
+  ],
+  "competitive": [
+    [
+      "adjective",
+      "determined or trying very hard to be more successful than other people",
+      "typical: a competitive person, competitive sport, very competitive opposite: easy-going NOT for: competition spirit (use competitive spirit) | gradable, both positions; forms: more/most",
+      [
+        "My sister is very competitive at school.",
+        "Football is a competitive sport."
+      ]
+    ],
+    [
+      "adjective",
+      "cheap compared with others but still of good quality, used about prices or products",
+      "typical: competitive prices, a competitive salary, a competitive market opposite: expensive, uncompetitive NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "The shop offers competitive prices.",
+        "The company offers a competitive salary."
+      ]
+    ]
+  ],
+  "complementary": [
+    [
+      "adjective",
+      "complementary things go well together, although they are usually different",
+      "typical: complementary skills, complementary colours, complementary to sth opposite: conflicting NOT for: complementary for complimentary (complimentary means free or praising) | non-gradable, both positions",
+      [
+        "Their skills are complementary, so they work well together.",
+        "Red wine and cheese are complementary flavours."
+      ]
+    ]
+  ],
+  "complete": [
+    [
+      "verb",
+      "to finish doing or making something, especially after a long time",
+      "typical: a course, a building, a task NOT for: starting",
+      [
+        "She completed the course in two years.",
+        "The bridge will be completed next spring."
+      ]
+    ],
+    [
+      "verb",
+      "to make something whole by adding what is missing",
+      "typical: complete a set, a sentence, a team NOT for: finishing a task",
+      [
+        "I need one more card to complete the collection.",
+        "Complete the sentences with the correct verb."
+      ]
+    ],
+    [
+      "verb",
+      "to write the information that is needed on a form",
+      "typical: complete a form, a questionnaire NOT for: other writing",
+      [
+        "Please complete the form in black ink.",
+        "Over a thousand people completed the survey."
+      ]
+    ],
+    [
+      "adjective",
+      "including all parts, details or facts, with nothing missing",
+      "typical: a complete set, a complete list, a complete story opposite: incomplete NOT for: no common error | non-gradable, both positions",
+      [
+        "I bought the complete set of books.",
+        "Is the list complete, or is anything missing?"
+      ]
+    ],
+    [
+      "adjective",
+      "used to say that a quality or situation is as great as it could possibly be",
+      "typical: a complete stranger, a complete mess, complete silence opposite: none NOT for: I am complete sure (use completely sure) | non-gradable, before noun",
+      [
+        "He was a complete stranger to me.",
+        "The room was in a complete mess."
+      ]
+    ]
+  ],
+  "complex": [
+    [
+      "noun",
+      "a conceptual whole made up of complicated and related parts"
+    ],
+    [
+      "noun",
+      "a compound described in terms of the central atom to which other atoms are bound or coordinated"
+    ],
+    [
+      "adjective",
+      "consisting of many different parts and often difficult to understand",
+      "typical: a complex problem, a complex system, complex rules opposite: simple NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "The tax rules are very complex.",
+        "It is a complex problem with no easy answer."
+      ]
+    ]
+  ],
+  "comprehensive": [
+    [
+      "noun",
+      "an intensive examination testing a student's proficiency in some special field of knowledge"
+    ],
+    [
+      "adjective",
+      "including all the necessary facts, details or problems",
+      "typical: a comprehensive guide, comprehensive information, a comprehensive review opposite: limited, partial NOT for: comprehensive for comprehensible (a comprehensive text is complete, a comprehensible text is easy to understand) | gradable, both positions; forms: more/most",
+      [
+        "The book gives a comprehensive guide to the city.",
+        "We need comprehensive information about the product."
+      ]
+    ],
+    [
+      "adjective",
+      "used about motor insurance that pays for damage however it was caused (BrE)",
+      "typical: comprehensive insurance, comprehensive cover, a comprehensive policy opposite: none NOT for: no common error | non-gradable, before noun",
+      [
+        "I have comprehensive insurance for my car.",
+        "A comprehensive policy costs more than a basic one."
+      ]
+    ]
+  ],
+  "conceptual": [
+    [
+      "adjective",
+      "relating to ideas or concepts rather than to practical details (formal)",
+      "typical: a conceptual framework, conceptual art, conceptual thinking opposite: practical, concrete NOT for: concept framework (use conceptual framework) | non-gradable, before noun (formal)",
+      [
+        "The report uses a conceptual framework to explain the results.",
+        "Conceptual art is more about ideas than about beauty."
+      ]
+    ]
+  ],
+  "conclusive": [
+    [
+      "adjective",
+      "proving something completely, so that there is no doubt left",
+      "typical: conclusive evidence, conclusive proof, a conclusive result opposite: inconclusive NOT for: conclusive remarks (use concluding remarks for 'at the end') | non-gradable, both positions",
+      [
+        "The police found conclusive evidence against him.",
+        "The test results were not conclusive."
+      ]
+    ]
+  ],
+  "confident": [
+    [
+      "adjective",
+      "sure that you have the ability to do things well or deal with situations successfully",
+      "typical: feel confident, confident about sth, a confident person opposite: shy, nervous NOT for: confidence (noun) for confident (adjective): He is very confidence (use confident) | gradable, both positions; forms: more/most",
+      [
+        "She is a confident speaker.",
+        "I feel confident about the exam."
+      ]
+    ],
+    [
+      "adjective",
+      "sure that something will happen or is true",
+      "typical: confident that, confident of success, be confident about sth opposite: doubtful, unsure NOT for: confident for do sth (use confident that / confident about) | gradable, after verb; forms: more/most",
+      [
+        "We are confident that the plan will work.",
+        "He is confident of winning the match."
+      ]
+    ]
+  ],
+  "conscious": [
+    [
+      "adjective",
+      "noticing or realizing something",
+      "typical: conscious of sth, conscious that, fully conscious opposite: unaware NOT for: conscious about sth (use conscious of sth); conscience (noun) for conscious (adjective) | gradable, after verb; forms: more/most",
+      [
+        "She was conscious of everyone looking at her.",
+        "I am conscious that I have made a mistake."
+      ]
+    ],
+    [
+      "adjective",
+      "awake and able to understand what is happening around you",
+      "typical: stay conscious, remain conscious, fully conscious opposite: unconscious NOT for: no common error | non-gradable, after verb",
+      [
+        "The patient was still conscious after the accident.",
+        "He remained conscious during the operation."
+      ]
+    ],
+    [
+      "adjective",
+      "done deliberately and intended",
+      "typical: a conscious decision, a conscious effort, a conscious choice opposite: unconscious, accidental NOT for: no common error | non-gradable, before noun",
+      [
+        "She made a conscious decision to leave.",
+        "He made a conscious effort to speak slowly."
+      ]
+    ]
+  ],
+  "considerable": [
+    [
+      "adjective",
+      "fairly large in amount, size or importance",
+      "typical: a considerable amount, considerable time, considerable effort opposite: slight NOT for: considerable for considerate (considerate means kind and thoughtful) | non-gradable, before noun",
+      [
+        "The project took a considerable amount of time.",
+        "He has considerable experience in sales."
+      ]
+    ]
+  ],
+  "consistent": [
+    [
+      "adjective",
+      "always behaving in the same way, or continuing in the same way",
+      "typical: a consistent player, consistent quality, consistent results opposite: inconsistent, erratic NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "She is a consistent player who rarely makes mistakes.",
+        "The company has shown consistent growth."
+      ]
+    ],
+    [
+      "adjective",
+      "matching or agreeing with something else",
+      "typical: consistent with sth, be consistent with the facts opposite: inconsistent NOT for: consistent to sth (use consistent with sth) | gradable, after verb; forms: more/most",
+      [
+        "His story is consistent with the evidence.",
+        "The results are consistent with our expectations."
+      ]
+    ]
+  ],
+  "constant": [
+    [
+      "noun",
+      "a quantity that does not vary"
+    ],
+    [
+      "adjective",
+      "happening regularly or all the time",
+      "typical: constant noise, constant pain, constant change opposite: occasional NOT for: no common error | non-gradable, before noun",
+      [
+        "The constant noise made it difficult to sleep.",
+        "She lives in constant fear."
+      ]
+    ],
+    [
+      "adjective",
+      "staying the same and not changing",
+      "typical: a constant temperature, constant speed, a constant level opposite: changing, variable NOT for: no common error | non-gradable, both positions",
+      [
+        "The car was travelling at a constant speed.",
+        "The temperature in the room stays constant."
+      ]
+    ]
+  ],
+  "contemporary": [
+    [
+      "noun",
+      "a person of nearly the same age as another"
+    ],
+    [
+      "adjective",
+      "belonging to the present time",
+      "typical: contemporary art, contemporary music, contemporary life opposite: traditional, ancient NOT for: contemporary for 'temporary' (a contemporary job; use temporary job) | non-gradable, before noun",
+      [
+        "She loves contemporary art.",
+        "The museum shows contemporary music and film."
+      ]
+    ],
+    [
+      "adjective",
+      "happening or existing in the same period of time as something else",
+      "typical: a contemporary account, contemporary writers, contemporary records opposite: later NOT for: no common error | non-gradable, before noun",
+      [
+        "There are contemporary accounts of the fire in old newspapers.",
+        "The book uses contemporary letters from the time of the war."
+      ]
+    ]
+  ],
+  "contextual": [
+    [
+      "adjective",
+      "relating to the situation or text in which a word or event happens",
+      "typical: contextual information, contextual meaning, contextual clues opposite: none NOT for: contexual (spelling: contextual) | non-gradable, before noun",
+      [
+        "The dictionary gives contextual information about each word.",
+        "Students use contextual clues to guess new words."
+      ]
+    ]
+  ],
+  "contradictory": [
+    [
+      "adjective",
+      "contradictory things disagree with each other so that both cannot be true",
+      "typical: contradictory statements, contradictory evidence, contradictory results opposite: consistent NOT for: contrary for contradictory (contrary means opposite, as in 'on the contrary') | gradable, both positions; forms: more/most",
+      [
+        "The two witnesses gave contradictory accounts.",
+        "The test results were contradictory."
+      ]
+    ]
+  ],
+  "controversial": [
+    [
+      "adjective",
+      "causing a lot of disagreement and argument",
+      "typical: a controversial decision, a controversial issue, highly controversial opposite: uncontroversial NOT for: contraversial (spelling: controversial) | gradable, both positions; forms: more/most",
+      [
+        "The government's plan is very controversial.",
+        "He made a controversial speech about immigration."
+      ]
+    ]
+  ],
+  "convenient": [
+    [
+      "adjective",
+      "useful to you because it saves time or does not cause problems",
+      "typical: convenient for sb, a convenient time, convenient to do sth opposite: inconvenient NOT for: comfortable for convenient (a convenient chair is not the same as a comfortable chair) | gradable, both positions; forms: more/most",
+      [
+        "Is Friday convenient for you?",
+        "It's convenient to pay by card."
+      ]
+    ],
+    [
+      "adjective",
+      "close and easy to reach",
+      "typical: a convenient location, convenient for the station opposite: inconvenient NOT for: convenient to the station (use convenient for the station) | gradable, both positions; forms: more/most",
+      [
+        "The hotel is convenient for the airport.",
+        "We live in a convenient part of the city."
+      ]
+    ]
+  ],
+  "conventional": [
+    [
+      "adjective",
+      "used for a long time and considered the usual or standard way",
+      "typical: conventional methods, conventional medicine, a conventional approach opposite: unconventional, alternative NOT for: convention methods (use conventional methods) | non-gradable, before noun",
+      [
+        "Doctors use conventional medicine first.",
+        "The farm uses conventional methods."
+      ]
+    ],
+    [
+      "adjective",
+      "following the behaviour and attitudes that most people consider normal, sometimes in a boring way",
+      "typical: a conventional family, conventional ideas, quite conventional opposite: unconventional NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "She comes from a very conventional family.",
+        "His ideas are quite conventional."
+      ]
+    ],
+    [
+      "adjective",
+      "conventional weapons and wars do not use nuclear explosives",
+      "typical: conventional weapons, a conventional war, conventional forces opposite: nuclear NOT for: no common error | non-gradable, before noun",
+      [
+        "The army has only conventional weapons.",
+        "It was a conventional war with tanks and planes."
+      ]
+    ]
+  ],
+  "convoluted": [
+    [
+      "adjective",
+      "complicated and difficult to understand",
+      "typical: a convoluted plot, a convoluted explanation, a convoluted argument opposite: straightforward, clear NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "The film has a convoluted plot that is hard to follow.",
+        "His explanation was long and convoluted."
+      ]
+    ],
+    [
+      "adjective",
+      "having many twists and bends (formal)",
+      "typical: a convoluted path, a convoluted passage, convoluted tunnels opposite: straight NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "The path through the forest was long and convoluted.",
+        "The cave has a convoluted system of tunnels."
+      ]
+    ]
+  ],
+  "correct": [
+    [
+      "verb",
+      "to make something right or make it work the way it should",
+      "typical: correct a mistake, a problem, eyesight NOT for: pointing out someone's error",
+      [
+        "Some eyesight problems are relatively easy to correct.",
+        "You have the right to correct any mistakes in your file."
+      ]
+    ],
+    [
+      "verb",
+      "to show someone that something they said or did is wrong, and make it right",
+      "typical: correct someone, correct yourself NOT for: fixing a problem",
+      [
+        "Correct my pronunciation if it's wrong.",
+        "\"She's in Ireland now.\" \"She was,\" Farrell corrected him."
+      ]
+    ],
+    [
+      "verb",
+      "if a teacher corrects a student's written work, they write marks on it to show the mistakes in it",
+      "typical: correct homework, tests, essays NOT for: correcting speech",
+      [
+        "The teacher spent the whole weekend correcting exam papers.",
+        "I still have thirty essays to correct."
+      ]
+    ],
+    [
+      "adjective",
+      "having no mistakes, or right for a particular situation",
+      "typical: the correct answer, correct spelling, the correct way opposite: wrong, incorrect NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "Choose the correct answer.",
+        "Your spelling is correct."
+      ]
+    ]
+  ],
+  "crazy": [
+    [
+      "adjective",
+      "very strange or not sensible",
+      "typical: a crazy idea, crazy to do sth, it's crazy that opposite: sensible NOT for: calling a person with a mental illness crazy (it can offend) | gradable, both positions; forms: crazier/craziest",
+      [
+        "It's crazy to go out in this weather.",
+        "That's the craziest idea I've ever heard."
+      ]
+    ],
+    [
+      "adjective",
+      "liking someone very much, or being very interested in something",
+      "typical: crazy about sb, crazy about sth opposite: none NOT for: crazy on sth, crazy for sth (use crazy about sth) | gradable, after verb; forms: crazier/craziest",
+      [
+        "My little brother is crazy about football.",
+        "She is crazy about her new puppy."
+      ]
+    ]
+  ],
+  "credible": [
+    [
+      "adjective",
+      "able to be believed or trusted",
+      "typical: a credible story, a credible witness, credible evidence opposite: unbelievable, incredible NOT for: credible for creditable (creditable means deserving praise) | gradable, both positions; forms: more/most",
+      [
+        "Her story was not very credible.",
+        "The police need a credible witness."
+      ]
+    ]
+  ],
+  "critical": [
+    [
+      "adjective",
+      "saying that someone or something is bad or has faults",
+      "typical: critical of sb/sth, a critical review, critical remarks opposite: approving, uncritical NOT for: critical to sb, critical for sb (use critical of sb) | gradable, both positions; forms: more/most",
+      [
+        "He is very critical of his own work.",
+        "The newspaper published a critical review of the film."
+      ]
+    ],
+    [
+      "adjective",
+      "extremely important because future events depend on it",
+      "typical: critical to sth, a critical moment, a critical decision opposite: minor, unimportant NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "Water is critical to the survival of the plants.",
+        "This is a critical moment for the company."
+      ]
+    ],
+    [
+      "adjective",
+      "very serious and dangerous, so that things could suddenly get worse, or so ill that you might die",
+      "typical: in critical condition, a critical situation, critically ill opposite: stable NOT for: no common error | non-gradable, both positions",
+      [
+        "The patient is in critical condition.",
+        "The situation at the border is critical."
+      ]
+    ]
+  ],
+  "crucial": [
+    [
+      "adjective",
+      "extremely important, because everything else depends on it",
+      "typical: crucial to/for sth, a crucial role, a crucial decision opposite: minor, unimportant NOT for: very crucial, more crucial (use absolutely crucial; crucial is already very strong) | non-gradable, both positions",
+      [
+        "Sleep is crucial to your health.",
+        "She played a crucial role in the project."
+      ]
+    ]
+  ],
+  "cultural": [
+    [
+      "adjective",
+      "belonging or relating to a particular society and its way of life",
+      "typical: cultural differences, cultural heritage, cultural identity opposite: none NOT for: culture differences, culture heritage (use cultural differences, cultural heritage) | non-gradable, before noun",
+      [
+        "There are many cultural differences between the two countries.",
+        "The old town is part of our cultural heritage."
+      ]
+    ],
+    [
+      "adjective",
+      "relating to art, literature, music and similar activities",
+      "typical: cultural events, a cultural centre, cultural life opposite: none NOT for: no common error | non-gradable, before noun",
+      [
+        "The city has a rich cultural life.",
+        "We visited a cultural centre on Saturday."
+      ]
+    ]
+  ],
+  "cumulative": [
+    [
+      "adjective",
+      "increasing gradually by one addition after another",
+      "typical: a cumulative effect, a cumulative total, a cumulative score opposite: none NOT for: accumulative effect (use cumulative effect) | non-gradable, before noun",
+      [
+        "The cumulative effect of small mistakes can be serious.",
+        "Her cumulative score after three tests was 240."
+      ]
+    ]
+  ],
+  "curious": [
+    [
+      "adjective",
+      "wanting to know about something",
+      "typical: curious about sth, curious to see/know, a curious child opposite: uninterested NOT for: curious for sth (use curious about sth) | gradable, both positions; forms: more/most",
+      [
+        "The children were curious about the new teacher.",
+        "I am curious to know what happened."
+      ]
+    ],
+    [
+      "adjective",
+      "strange or unusual",
+      "typical: a curious sight, a curious feeling, it is curious that opposite: ordinary, normal NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "He had a curious habit of talking to himself.",
+        "It is curious that nobody noticed."
+      ]
+    ]
   ]
 }

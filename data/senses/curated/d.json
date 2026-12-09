@@ -739,7 +739,21 @@
     ],
     [
       "adjective",
-      "of or belonging to or occurring every day"
+      "happening or done every day",
+      "typical: a daily newspaper, daily exercise, daily life opposite: none NOT for: a newspaper that is daily (use a daily newspaper) | non-gradable, before noun",
+      [
+        "I read a daily newspaper on the train.",
+        "Daily exercise is good for your health."
+      ]
+    ],
+    [
+      "adjective",
+      "relating to a single day",
+      "typical: a daily rate, a daily limit, daily temperatures opposite: none NOT for: no common error | non-gradable, before noun",
+      [
+        "The hotel has a daily rate of fifty euros.",
+        "There is a daily limit on how much you can take out."
+      ]
     ]
   ],
   "decisively": [
@@ -896,6 +910,431 @@
       [
         "She dramatically opened the door.",
         "He paused dramatically before he answered."
+      ]
+    ]
+  ],
+  "dangerous": [
+    [
+      "adjective",
+      "able or likely to harm or kill you",
+      "typical: dangerous for sb, a dangerous animal, a dangerous road opposite: safe NOT for: It's danger (use dangerous) | gradable, both positions; forms: more/most",
+      [
+        "The road is dangerous for cyclists.",
+        "Some snakes are very dangerous."
+      ]
+    ],
+    [
+      "adjective",
+      "involving a lot of risk, or likely to cause problems",
+      "typical: dangerous to do sth, a dangerous job, a dangerous situation opposite: safe NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "It is dangerous to swim here.",
+        "Firefighters do a dangerous job."
+      ]
+    ]
+  ],
+  "dark": [
+    [
+      "adjective",
+      "with little or no light",
+      "typical: a dark room, a dark street, get dark opposite: light, bright NOT for: no common error | gradable, both positions; forms: darker/darkest",
+      [
+        "It gets dark early in winter.",
+        "We walked through a dark forest."
+      ]
+    ],
+    [
+      "adjective",
+      "close to black in colour, also used about hair, eyes, or skin that is brown or black",
+      "typical: dark blue, dark hair, dark clothes opposite: light, pale NOT for: no common error | gradable, both positions; forms: darker/darkest",
+      [
+        "She wore a dark blue coat.",
+        "He has dark hair and brown eyes."
+      ]
+    ]
+  ],
+  "dead": [
+    [
+      "noun",
+      "people who are no longer living"
+    ],
+    [
+      "adjective",
+      "no longer alive",
+      "typical: a dead body, a dead animal, dead or alive opposite: alive, living NOT for: He is died (use He is dead or He has died) | non-gradable, both positions",
+      [
+        "The dead bird was lying in the garden.",
+        "Her grandfather has been dead for ten years."
+      ]
+    ],
+    [
+      "adjective",
+      "not working because there is no power",
+      "typical: the phone is dead, the line is dead, the battery is dead opposite: working NOT for: no common error | non-gradable, after verb",
+      [
+        "I can't call you. My phone is dead.",
+        "The line went dead in the middle of the call."
+      ]
+    ]
+  ],
+  "dear": [
+    [
+      "noun",
+      "a beloved person; used as terms of endearment"
+    ],
+    [
+      "adjective",
+      "used before a name at the start of a letter or email",
+      "typical: Dear Anna, Dear Sir or Madam opposite: none NOT for: Dear Mr John (use Dear Mr Brown or Dear John), dear with a small d at the start of a letter | non-gradable, before noun",
+      [
+        "Dear Anna, thank you for your letter.",
+        "Dear Sir or Madam, I am writing about the job."
+      ]
+    ],
+    [
+      "adjective",
+      "loved and very important to you",
+      "typical: a dear friend, dear to sb opposite: none NOT for: no common error | gradable, both positions; forms: dearer/dearest",
+      [
+        "She is a dear friend of mine.",
+        "His family is very dear to him."
+      ]
+    ]
+  ],
+  "decisive": [
+    [
+      "adjective",
+      "having a big effect on the way something develops, or leaving no doubt",
+      "typical: a decisive moment, a decisive factor, a decisive victory opposite: minor, unclear NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "The goal was the decisive moment of the match.",
+        "She won a decisive victory in the election."
+      ]
+    ],
+    [
+      "adjective",
+      "good at making decisions quickly and with confidence",
+      "typical: a decisive person, a decisive leader, decisive action opposite: indecisive NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "We need a decisive leader in this crisis.",
+        "He is not very decisive when he orders food."
+      ]
+    ]
+  ],
+  "deep": [
+    [
+      "adjective",
+      "going far down from the top or surface, or measuring a certain distance downwards",
+      "typical: deep water, deep enough, two metres deep opposite: shallow NOT for: more deeper (use deeper) | gradable, both positions; forms: deeper/deepest",
+      [
+        "The lake is very deep in the middle.",
+        "The pool is two metres deep."
+      ]
+    ],
+    [
+      "adjective",
+      "used about a breath or sigh in which you take in or let out a lot of air",
+      "typical: a deep breath, a deep sigh opposite: shallow NOT for: do a deep breath (use take a deep breath) | non-gradable, before noun",
+      [
+        "She took a deep breath and opened the door.",
+        "He gave a deep sigh and sat down."
+      ]
+    ]
+  ],
+  "definitive": [
+    [
+      "adjective",
+      "a definitive book or description is considered the best and cannot be improved on",
+      "typical: the definitive guide, the definitive book, a definitive account opposite: incomplete NOT for: definitive for definite (definitive means final; definite means certain or clear) | non-gradable, before noun",
+      [
+        "This is the definitive guide to the city.",
+        "She wrote the definitive biography of the poet."
+      ]
+    ],
+    [
+      "adjective",
+      "a definitive agreement or statement will not be changed",
+      "typical: a definitive answer, a definitive decision, a definitive agreement opposite: provisional, tentative NOT for: no common error | non-gradable, both positions",
+      [
+        "We still need a definitive answer from the director.",
+        "The court's ruling is definitive."
+      ]
+    ]
+  ],
+  "deliberate": [
+    [
+      "adjective",
+      "intended or planned, and not an accident",
+      "typical: a deliberate attempt, a deliberate lie, a deliberate decision opposite: accidental, unintentional NOT for: He did it deliberate (use deliberately as an adverb) | non-gradable, both positions",
+      [
+        "It was a deliberate attempt to hurt her.",
+        "The mistake was deliberate, not an accident."
+      ]
+    ],
+    [
+      "adjective",
+      "slow and careful, used about speech, thought or movement",
+      "typical: deliberate speech, in a deliberate way, deliberate movement opposite: hasty, quick NOT for: no common error | gradable, before noun; forms: more/most",
+      [
+        "She spoke in a slow and deliberate voice.",
+        "He took a deliberate step forward."
+      ]
+    ]
+  ],
+  "delicious": [
+    [
+      "noun",
+      "variety of sweet eating apples"
+    ],
+    [
+      "adjective",
+      "very pleasant to taste or smell",
+      "typical: a delicious meal, smell delicious, taste delicious opposite: disgusting NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "The soup smells delicious.",
+        "We had a delicious dinner at her house."
+      ]
+    ]
+  ],
+  "delighted": [
+    [
+      "verb",
+      "give pleasure to or be pleasing to"
+    ],
+    [
+      "verb",
+      "take delight in"
+    ],
+    [
+      "adjective",
+      "very happy because something good has happened",
+      "typical: delighted with sth, delighted to do sth, delighted that opposite: disappointed NOT for: delighted from sth, delighted of sth (use delighted with/about sth) | non-gradable, after verb",
+      [
+        "We were delighted with the news.",
+        "I'm delighted to meet you."
+      ]
+    ]
+  ],
+  "dependent": [
+    [
+      "noun",
+      "a person who relies on another person for support (especially financial support)"
+    ],
+    [
+      "adjective",
+      "needing someone or something in order to exist, be healthy or be successful",
+      "typical: dependent on sb/sth, financially dependent, dependent children opposite: independent NOT for: dependent from sth (use dependent on sth); dependant (noun, BrE) for dependent (adjective) | gradable, after verb; forms: more/most",
+      [
+        "The company is dependent on a few big customers.",
+        "He is still financially dependent on his parents."
+      ]
+    ],
+    [
+      "adjective",
+      "directly affected or decided by something else",
+      "typical: dependent on sth, dependent on the weather, it is dependent on opposite: independent NOT for: dependent for sth (use dependent on sth) | non-gradable, after verb",
+      [
+        "The price is dependent on the size of the room.",
+        "Our trip is dependent on the weather."
+      ]
+    ]
+  ],
+  "different": [
+    [
+      "adjective",
+      "not the same as someone or something else, or not the same as before",
+      "typical: different from sth, very different, completely different opposite: same, similar NOT for: different of sth, different with sb (use different from) | gradable, both positions; forms: more/most",
+      [
+        "My sister is very different from me.",
+        "This town is different from how I remembered it."
+      ]
+    ],
+    [
+      "adjective",
+      "used about separate things of the same kind",
+      "typical: different kinds of sth, different countries, different ways opposite: same NOT for: no common error | non-gradable, before noun",
+      [
+        "We visited three different cities last summer.",
+        "There are different ways to learn a language."
+      ]
+    ]
+  ],
+  "direct": [
+    [
+      "verb",
+      "command with authority"
+    ],
+    [
+      "verb",
+      "intend (something) to move towards a certain goal"
+    ],
+    [
+      "adjective",
+      "going straight from one place to another without stopping or changing direction",
+      "typical: a direct flight, a direct train, a direct route opposite: indirect NOT for: a directly flight, a directly train (use a direct flight) | gradable, both positions; forms: more/most",
+      [
+        "There is a direct train to Prague.",
+        "We took the most direct route."
+      ]
+    ],
+    [
+      "adjective",
+      "done without other people or things coming between, or saying exactly what you mean",
+      "typical: direct contact, a direct answer, direct experience opposite: indirect NOT for: direct for 'rude' (a direct answer is honest and clear, not impolite) | gradable, both positions; forms: more/most",
+      [
+        "He gave me a direct answer.",
+        "Have you had direct contact with the customer?"
+      ]
+    ]
+  ],
+  "dirty": [
+    [
+      "adjective",
+      "covered with dirt or marks",
+      "typical: dirty hands, dirty clothes, dirty dishes opposite: clean NOT for: no common error | gradable, both positions; forms: dirtier/dirtiest",
+      [
+        "Your shoes are dirty.",
+        "Put the dirty plates in the sink."
+      ]
+    ]
+  ],
+  "disproportionate": [
+    [
+      "adjective",
+      "too large or too small when compared with something else",
+      "typical: disproportionate to sth, a disproportionate amount, a disproportionate response opposite: proportionate, fair NOT for: disproportionate with sth (use disproportionate to sth) | gradable, both positions; forms: more/most",
+      [
+        "The punishment was disproportionate to the crime.",
+        "The poorest people pay a disproportionate share of the tax."
+      ]
+    ]
+  ],
+  "diverse": [
+    [
+      "adjective",
+      "including many different kinds of people or things",
+      "typical: diverse cultures, a diverse range, a diverse group opposite: uniform NOT for: diverse for 'different' (two things are different; diverse means many kinds together) | gradable, both positions; forms: more/most",
+      [
+        "The city has a diverse population.",
+        "The school offers a diverse range of subjects."
+      ]
+    ]
+  ],
+  "dominant": [
+    [
+      "noun",
+      "(music) the fifth note of the diatonic scale"
+    ],
+    [
+      "noun",
+      "an allele that produces the same phenotype whether its paired allele is identical or different"
+    ],
+    [
+      "adjective",
+      "more powerful, important or noticeable than other people or things",
+      "typical: a dominant position, the dominant role, a dominant colour opposite: minor, secondary NOT for: dominating for dominant (dominating describes the act of controlling; dominant describes the position) | gradable, both positions; forms: more/most",
+      [
+        "English is the dominant language in the region.",
+        "The company holds a dominant position in the market."
+      ]
+    ],
+    [
+      "adjective",
+      "controlling or trying to control other people, used to show disapproval",
+      "typical: a dominant father, a dominant personality, too dominant opposite: submissive NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "He has a very dominant personality.",
+        "She is too dominant in the group."
+      ]
+    ]
+  ],
+  "double": [
+    [
+      "noun",
+      "a base hit on which the batter stops safely at second base"
+    ],
+    [
+      "verb",
+      "increase twofold"
+    ],
+    [
+      "adjective",
+      "twice as big, twice as much, or twice as many as usual",
+      "typical: a double portion, double the price, a double whisky opposite: half NOT for: no common error | non-gradable, before noun",
+      [
+        "I'd like a double portion of rice, please.",
+        "The shop sells it at double the price."
+      ]
+    ],
+    [
+      "adjective",
+      "made for two people to use",
+      "typical: a double room, a double bed opposite: single NOT for: no common error | non-gradable, before noun",
+      [
+        "We booked a double room for two nights.",
+        "They bought a new double bed."
+      ]
+    ]
+  ],
+  "dry": [
+    [
+      "verb",
+      "to make something dry, or to become dry",
+      "typical: dry your hair, your hands, clothes drying NOT for: drying dishes",
+      [
+        "Mrs Brown hung the washing on the line to dry.",
+        "Leave the first coat of paint to dry before adding another."
+      ]
+    ],
+    [
+      "verb",
+      "to rub plates, dishes and so on dry with a cloth after they have been washed",
+      "typical: dry dishes, glasses, plates NOT for: drying yourself",
+      [
+        "You wash and I'll dry.",
+        "Shall I dry these glasses?"
+      ]
+    ],
+    [
+      "adjective",
+      "without water or liquid on the surface or inside",
+      "typical: dry clothes, a dry towel, dry hair opposite: wet NOT for: no common error | gradable, both positions; forms: drier/driest",
+      [
+        "Use a dry towel.",
+        "The clothes are almost dry."
+      ]
+    ],
+    [
+      "adjective",
+      "about weather with very little rain",
+      "typical: a dry summer, dry weather, a dry climate opposite: wet, rainy NOT for: no common error | gradable, both positions; forms: drier/driest",
+      [
+        "It was a dry summer with very little rain.",
+        "The weather has been dry this week."
+      ]
+    ]
+  ],
+  "dynamic": [
+    [
+      "noun",
+      "an efficient incentive"
+    ],
+    [
+      "adjective",
+      "full of energy and new ideas, and determined to succeed",
+      "typical: a dynamic leader, a dynamic personality, a dynamic company opposite: passive, dull NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "She is a dynamic young manager.",
+        "The company needs dynamic leadership."
+      ]
+    ],
+    [
+      "adjective",
+      "always moving or changing",
+      "typical: a dynamic market, a dynamic process, a dynamic system opposite: static NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "The city has a dynamic economy.",
+        "Language is a dynamic system that changes all the time."
       ]
     ]
   ]

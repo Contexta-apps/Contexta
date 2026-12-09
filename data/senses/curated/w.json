@@ -580,11 +580,11 @@
     ],
     [
       "adjective",
-      "healthy",
-      "typical: feel/look/be well, get well soon. NOT for: before a noun.",
+      "in good health",
+      "typical: feel well, look well, get well opposite: ill, sick NOT for: a well man (use a healthy man) | gradable, after verb; forms: better/best",
       [
-        "I don't feel well today.",
-        "Are you well?"
+        "I don't feel well today, so I'm staying at home.",
+        "She was ill last week, but she is well again now."
       ]
     ]
   ],
@@ -1457,6 +1457,223 @@
       [
         "The man was wrongly accused of stealing a car.",
         "She felt that she had been wrongly blamed."
+      ]
+    ]
+  ],
+  "warm": [
+    [
+      "adjective",
+      "pleasantly hot, but not too hot",
+      "typical: warm weather, a warm day, feel warm opposite: cool, cold NOT for: no common error | gradable, both positions; forms: warmer/warmest",
+      [
+        "It's a warm day, so we are going to the beach.",
+        "Is the water warm enough for swimming?"
+      ]
+    ],
+    [
+      "adjective",
+      "keeping heat in so that you feel comfortable",
+      "typical: warm clothes, a warm coat, a warm room opposite: none NOT for: no common error | gradable, both positions; forms: warmer/warmest",
+      [
+        "Take a warm jacket because it will be cold.",
+        "The house is warmer since we changed the windows."
+      ]
+    ],
+    [
+      "adjective",
+      "friendly and kind, making people feel welcome",
+      "typical: a warm welcome, a warm smile, a warm person opposite: cold, unfriendly NOT for: no common error | gradable, before noun; forms: warmer/warmest",
+      [
+        "The hotel staff gave us a warm welcome.",
+        "She has a warm smile and a kind voice."
+      ]
+    ]
+  ],
+  "weak": [
+    [
+      "adjective",
+      "not physically strong",
+      "typical: weak from sth, feel weak, weak muscles opposite: strong NOT for: more weak (use weaker) | gradable, both positions; forms: weaker/weakest",
+      [
+        "After the illness, he was too weak to walk.",
+        "She felt weak from hunger."
+      ]
+    ],
+    [
+      "adjective",
+      "not good at a skill or subject",
+      "typical: weak in sth, a weak student, weak grammar opposite: strong NOT for: no common error | gradable, both positions; forms: weaker/weakest",
+      [
+        "He is weak in history, so he studies a lot.",
+        "Her writing is good, but her grammar is weak."
+      ]
+    ],
+    [
+      "adjective",
+      "containing a lot of water and having little taste",
+      "typical: weak tea, weak coffee, a weak drink opposite: strong NOT for: no common error | gradable, before noun; forms: weaker/weakest",
+      [
+        "I don't like weak tea.",
+        "This coffee is too weak for me."
+      ]
+    ]
+  ],
+  "wet": [
+    [
+      "noun",
+      "wetness caused by water"
+    ],
+    [
+      "verb",
+      "cause to become wet"
+    ],
+    [
+      "adjective",
+      "covered with or full of water or another liquid",
+      "typical: wet with sth, wet hair, wet clothes opposite: dry NOT for: no common error | gradable, both positions; forms: wetter/wettest",
+      [
+        "My shoes are wet because I walked in the rain.",
+        "Her face was wet with tears."
+      ]
+    ],
+    [
+      "adjective",
+      "with a lot of rain",
+      "typical: wet weather, a wet day, a wet summer opposite: dry, sunny NOT for: no common error | gradable, both positions; forms: wetter/wettest",
+      [
+        "It was a cold, wet day, so we stayed at home.",
+        "This has been the wettest summer for years."
+      ]
+    ]
+  ],
+  "white": [
+    [
+      "noun",
+      "a member of the Caucasoid race"
+    ],
+    [
+      "adjective",
+      "having the colour of snow or milk",
+      "typical: a white shirt, white paper, white teeth opposite: black NOT for: no common error | gradable, both positions; forms: whiter/whitest",
+      [
+        "He wore a white shirt and a blue tie.",
+        "The mountains were white with snow."
+      ]
+    ],
+    [
+      "adjective",
+      "looking pale because of illness or a strong feeling",
+      "typical: white with fear, white with anger, a white face opposite: red NOT for: no common error | gradable, both positions; forms: whiter/whitest",
+      [
+        "She went white when she heard the news.",
+        "His face was white with fear."
+      ]
+    ]
+  ],
+  "whole": [
+    [
+      "noun",
+      "all of something including all its component elements or parts"
+    ],
+    [
+      "adjective",
+      "all of something, with no part missing",
+      "typical: the whole day, the whole country, the whole world opposite: partial NOT for: the whole day without the (whole day, use the whole day or a whole day) | non-gradable, before noun",
+      [
+        "We spent the whole day at the beach.",
+        "The whole class laughed at his joke."
+      ]
+    ],
+    [
+      "adjective",
+      "complete and not broken or divided into pieces",
+      "typical: a whole cake, a whole loaf, still whole opposite: broken, divided NOT for: no common error | non-gradable, both positions",
+      [
+        "She ate a whole cake by herself.",
+        "The cup was still whole after the fall."
+      ]
+    ],
+    [
+      "adverb",
+      "to a complete degree or to the full or entire extent (`whole' is often used informally for `wholly')"
+    ]
+  ],
+  "wide": [
+    [
+      "adjective",
+      "measuring a large distance from one side to the other",
+      "typical: a wide river, a wide road, a wide smile opposite: narrow NOT for: The road is wide 3 metres (use 3 metres wide) | gradable, both positions; forms: wider/widest",
+      [
+        "The river is very wide here.",
+        "The road is six metres wide."
+      ]
+    ],
+    [
+      "adjective",
+      "including many different kinds of people or things",
+      "typical: a wide choice, a wide range, a wide variety opposite: narrow, limited NOT for: no common error | gradable, before noun; forms: wider/widest",
+      [
+        "The shop has a wide choice of shoes.",
+        "She has a wide range of interests."
+      ]
+    ]
+  ],
+  "wooden": [
+    [
+      "adjective",
+      "made of wood",
+      "typical: a wooden door, a wooden table, a wooden spoon opposite: none NOT for: wood (noun) for wooden: a wood table (use a wooden table) | non-gradable, both positions",
+      [
+        "They sat on a wooden bench in the garden.",
+        "The old house has wooden floors."
+      ]
+    ]
+  ],
+  "worried": [
+    [
+      "verb",
+      "be worried, concerned, anxious, troubled, or uneasy"
+    ],
+    [
+      "verb",
+      "be concerned with"
+    ],
+    [
+      "adjective",
+      "unhappy because you keep thinking about a problem, or about something bad that might happen",
+      "typical: worried about sth, worried that, a worried look opposite: relaxed, calm NOT for: I am worrying / worrying about (use worried when it is your feeling), worried from sth (use worried about sth) | gradable, both positions; forms: more/most",
+      [
+        "She is worried about her exams.",
+        "His mother looked very worried when he did not come home."
+      ]
+    ]
+  ],
+  "wrong": [
+    [
+      "adjective",
+      "not correct",
+      "typical: the wrong answer, wrong about sth, a wrong number opposite: right, correct NOT for: I have wrong (use I am wrong) | non-gradable, both positions",
+      [
+        "You are wrong about the date.",
+        "I gave the wrong answer."
+      ]
+    ],
+    [
+      "adjective",
+      "not the one that you wanted or meant",
+      "typical: the wrong bus, the wrong way, the wrong person opposite: right NOT for: no common error | non-gradable, before noun",
+      [
+        "I got on the wrong bus this morning.",
+        "You have the wrong number."
+      ]
+    ],
+    [
+      "adjective",
+      "having a problem, or not working properly",
+      "typical: wrong with sth, something wrong, what's wrong opposite: none NOT for: no common error | non-gradable, after verb",
+      [
+        "There is something wrong with my phone.",
+        "What's wrong with your leg?"
       ]
     ]
   ]

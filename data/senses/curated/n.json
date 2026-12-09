@@ -84,6 +84,15 @@
         "Next, we visited the old castle.",
         "What happens next?"
       ]
+    ],
+    [
+      "adjective",
+      "coming immediately after the present one, or after the one you have just mentioned",
+      "typical: next week, the next day, the next train opposite: previous, last NOT for: in next week, on next Monday (use next week, next Monday without a preposition) | non-gradable, before noun",
+      [
+        "I'll see you next week.",
+        "We went to the beach and the next day we visited a museum."
+      ]
     ]
   ],
   "nod off": [
@@ -335,6 +344,224 @@
       [
         "Nowadays, most people have a mobile phone.",
         "Children spend a lot of time online nowadays."
+      ]
+    ]
+  ],
+  "national": [
+    [
+      "adjective",
+      "relating to a whole nation, not to a part of it",
+      "typical: national news, a national holiday, the national team opposite: local, regional NOT for: no common error | non-gradable, before noun",
+      [
+        "Independence Day is a national holiday.",
+        "The national team won the match."
+      ]
+    ],
+    [
+      "adjective",
+      "relating to one particular nation, as opposed to other nations",
+      "typical: national food, a national hero, a national flag opposite: international NOT for: no common error | non-gradable, before noun",
+      [
+        "Goulash is a national dish in Hungary.",
+        "The national flag is on every government building."
+      ]
+    ]
+  ],
+  "natural": [
+    [
+      "adjective",
+      "existing in nature, not made or controlled by people",
+      "typical: natural resources, a natural lake, natural beauty opposite: artificial, man-made NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "The lake is a natural lake, not an artificial one.",
+        "Oil and gas are natural resources."
+      ]
+    ],
+    [
+      "adjective",
+      "normal and what you would expect",
+      "typical: a natural reaction, it is natural to do sth opposite: unnatural, abnormal NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "It is natural to feel nervous before an exam.",
+        "That is a natural reaction to bad news."
+      ]
+    ]
+  ],
+  "necessary": [
+    [
+      "noun",
+      "anything indispensable"
+    ],
+    [
+      "adjective",
+      "needed in order to do something, or what you must have",
+      "typical: necessary to do sth, necessary for sth, a necessary step opposite: unnecessary NOT for: necessary for to do sth (use necessary to do sth) | non-gradable, both positions",
+      [
+        "It is necessary to book a table early.",
+        "Water is necessary for plants to grow."
+      ]
+    ]
+  ],
+  "negative": [
+    [
+      "noun",
+      "a reply of denial"
+    ],
+    [
+      "adjective",
+      "bad, harmful or unpleasant",
+      "typical: a negative effect, a negative result, negative feelings opposite: positive NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "Too much stress can have a negative effect on your health.",
+        "The news had a negative result for the company."
+      ]
+    ],
+    [
+      "adjective",
+      "thinking only about the bad qualities of a situation or person",
+      "typical: negative about sth, a negative attitude, negative thinking opposite: positive NOT for: negative to sth, negative for sth (use negative about sth) | gradable, both positions; forms: more/most",
+      [
+        "He is very negative about his job.",
+        "A negative attitude will not help you."
+      ]
+    ],
+    [
+      "adjective",
+      "showing no sign of the illness or substance that a test was looking for",
+      "typical: a negative result, a negative test, test negative opposite: positive NOT for: no common error | non-gradable, both positions",
+      [
+        "The doctor said the test was negative.",
+        "He tested negative for the virus."
+      ]
+    ]
+  ],
+  "nervous": [
+    [
+      "adjective",
+      "worried or frightened about something and unable to relax",
+      "typical: nervous about sth, nervous before sth, a nervous smile opposite: calm, relaxed NOT for: nervous from sth, nervous of the exam (use nervous about) | gradable, both positions; forms: more/most",
+      [
+        "I always feel nervous before an exam.",
+        "He gave a nervous smile."
+      ]
+    ]
+  ],
+  "neutral": [
+    [
+      "adjective",
+      "not supporting any of the people or groups in an argument",
+      "typical: a neutral position, stay neutral, a neutral observer opposite: biased, partisan NOT for: neutral to sth (use neutral about sth) | gradable, both positions; forms: more/most",
+      [
+        "The teacher stayed neutral during the argument.",
+        "We need a neutral person to judge the contest."
+      ]
+    ],
+    [
+      "adjective",
+      "a neutral country does not support any side in a war",
+      "typical: a neutral country, a neutral state, stay neutral opposite: allied NOT for: no common error | non-gradable, both positions",
+      [
+        "Switzerland remained neutral during the war.",
+        "Sweden is a neutral country."
+      ]
+    ],
+    [
+      "adjective",
+      "neutral language and words are chosen to avoid showing strong feelings",
+      "typical: neutral language, a neutral tone, neutral words opposite: emotive NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "The report is written in a neutral tone.",
+        "Try to use neutral language in your email."
+      ]
+    ]
+  ],
+  "new": [
+    [
+      "adjective",
+      "recently made, bought or started, and not old",
+      "typical: a new car, a new idea, a new job opposite: old NOT for: no common error | gradable, both positions; forms: newer/newest",
+      [
+        "I bought a new phone last week.",
+        "She has a new job in a bank."
+      ]
+    ],
+    [
+      "adjective",
+      "not known or experienced before",
+      "typical: new to sb, a new experience, a new place opposite: old, familiar NOT for: new for me (use new to me) | gradable, both positions; forms: newer/newest",
+      [
+        "Everything in this city is new to me.",
+        "Learning to swim was a new experience for her."
+      ]
+    ]
+  ],
+  "nice": [
+    [
+      "adjective",
+      "pleasant, attractive or enjoyable",
+      "typical: a nice day, a nice time, nice weather opposite: horrible, nasty NOT for: no common error | gradable, both positions; forms: nicer/nicest",
+      [
+        "We had a nice time at the beach.",
+        "It was a nice day, so we went for a walk."
+      ]
+    ],
+    [
+      "adjective",
+      "friendly, kind or polite",
+      "typical: nice to sb, a nice person, nice of you to do sth opposite: nasty, unkind NOT for: nice for sb, nice with sb (use nice to sb) | gradable, both positions; forms: nicer/nicest",
+      [
+        "Everyone at the new school was very nice to me.",
+        "It was nice of you to call."
+      ]
+    ]
+  ],
+  "normal": [
+    [
+      "noun",
+      "something regarded as a normative example"
+    ],
+    [
+      "adjective",
+      "usual, typical, or expected",
+      "typical: a normal day, it is normal to do sth, normal life opposite: unusual, abnormal NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "It is normal to feel tired after a long trip.",
+        "I had a normal day at work."
+      ]
+    ],
+    [
+      "adjective",
+      "healthy in mind and body, and not behaving in a strange way",
+      "typical: a normal child, a normal person opposite: abnormal, strange NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "She seemed completely normal.",
+        "He is a normal child who likes football."
+      ]
+    ]
+  ],
+  "normative": [
+    [
+      "adjective",
+      "setting or relating to standards of correct behaviour or rules (formal)",
+      "typical: normative standards, a normative approach, a normative statement opposite: descriptive NOT for: normative for normal (normal means usual; normative relates to norms or standards) | non-gradable, before noun (formal)",
+      [
+        "The book takes a normative approach to grammar.",
+        "A normative statement says what people should do."
+      ]
+    ]
+  ],
+  "notable": [
+    [
+      "noun",
+      "a celebrity who is an inspiration to others"
+    ],
+    [
+      "adjective",
+      "important, interesting or unusual enough to be noticed",
+      "typical: a notable achievement, a notable exception, notable for sth opposite: ordinary, unremarkable NOT for: notable by sth (use notable for sth) | gradable, before noun; forms: more/most",
+      [
+        "The town is notable for its beautiful old churches.",
+        "She made a notable contribution to science."
       ]
     ]
   ]

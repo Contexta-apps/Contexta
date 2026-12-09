@@ -596,5 +596,456 @@
         "The new drug was extensively tested before it was sold."
       ]
     ]
+  ],
+  "eastern": [
+    [
+      "adjective",
+      "in or from the east of a country or area",
+      "typical: eastern Europe, the eastern coast, eastern France opposite: western NOT for: the east part (use the eastern part) | non-gradable, before noun",
+      [
+        "He lives in the eastern part of the country.",
+        "The eastern coast has the best beaches."
+      ]
+    ],
+    [
+      "adjective",
+      "in or from the countries of east Asia, or of eastern Europe",
+      "typical: Eastern Europe, Eastern culture, an Eastern language opposite: western NOT for: no common error | non-gradable, before noun",
+      [
+        "She studies Eastern languages at university.",
+        "Many people from Eastern Europe work here."
+      ]
+    ]
+  ],
+  "easy": [
+    [
+      "adjective",
+      "not difficult to do, and not needing much effort",
+      "typical: easy to do sth, an easy question, easy for sb opposite: difficult, hard NOT for: easy to read it (do not add it after the verb) | gradable, both positions; forms: easier/easiest",
+      [
+        "This exercise is easy to do.",
+        "She asked me an easy question."
+      ]
+    ],
+    [
+      "adverb",
+      "with ease (`easy' is sometimes used informally for `easily')"
+    ]
+  ],
+  "effective": [
+    [
+      "adjective",
+      "successful and working in the way that was intended",
+      "typical: an effective way, an effective method, an effective treatment opposite: ineffective NOT for: efficient for effective (efficient = without waste; effective = it works) | gradable, both positions; forms: more/most",
+      [
+        "This is a very effective way to learn vocabulary.",
+        "The medicine was effective against the pain."
+      ]
+    ]
+  ],
+  "efficient": [
+    [
+      "adjective",
+      "working well and quickly without wasting time, money or energy",
+      "typical: an efficient system, an efficient worker, energy efficient opposite: inefficient NOT for: efficient and effective are not the same: efficient = without waste, effective = achieves the result | gradable, both positions; forms: more/most",
+      [
+        "The new heating system is very efficient.",
+        "She is an efficient secretary who answers every email."
+      ]
+    ]
+  ],
+  "electronic": [
+    [
+      "adjective",
+      "using electricity that has passed through small parts such as chips, as in computers and televisions",
+      "typical: electronic equipment, an electronic device, electronic music opposite: mechanical, manual NOT for: electronic for electric (an electronic kettle is wrong; use an electric kettle) | non-gradable, before noun",
+      [
+        "Please switch off all electronic devices.",
+        "He sells electronic equipment in his shop."
+      ]
+    ],
+    [
+      "adjective",
+      "using or produced by electronic equipment",
+      "typical: electronic payment, an electronic book, electronic mail opposite: paper, printed NOT for: no common error | non-gradable, before noun",
+      [
+        "You can make an electronic payment on our website.",
+        "I prefer reading electronic books on my phone."
+      ]
+    ]
+  ],
+  "emotional": [
+    [
+      "adjective",
+      "relating to your feelings, or to how you control them",
+      "typical: emotional support, emotional problems, an emotional state opposite: physical NOT for: no common error | non-gradable, before noun",
+      [
+        "She needs emotional support after the accident.",
+        "Children can have emotional problems too."
+      ]
+    ],
+    [
+      "adjective",
+      "having strong feelings and showing them to other people, especially by crying",
+      "typical: get emotional, an emotional person, feel emotional opposite: calm, unemotional NOT for: emotive for emotional (emotive describes things that cause strong feeling) | gradable, both positions; forms: more/most",
+      [
+        "He got very emotional when he said goodbye.",
+        "She is an emotional person who cries easily."
+      ]
+    ]
+  ],
+  "empirical": [
+    [
+      "adjective",
+      "based on experience, observation or experiments rather than on theory",
+      "typical: empirical evidence, empirical research, empirical data opposite: theoretical NOT for: emperical (spelling: empirical) | non-gradable, before noun",
+      [
+        "The study provides empirical evidence for the theory.",
+        "They collected empirical data from fifty schools."
+      ]
+    ]
+  ],
+  "empty": [
+    [
+      "verb",
+      "to remove everything that is inside something",
+      "typical: empty a bag, a bin, a glass NOT for: places becoming empty",
+      [
+        "Did you empty the dishwasher?",
+        "She emptied the glass in one gulp."
+      ]
+    ],
+    [
+      "verb",
+      "if a place empties, everyone leaves it",
+      "typical: streets, stadiums, rooms NOT for: removing things from containers",
+      [
+        "The streets began to empty after midnight.",
+        "The stadium emptied quickly after the match."
+      ]
+    ],
+    [
+      "adjective",
+      "having nothing inside",
+      "typical: an empty box, an empty glass, an empty bottle opposite: full NOT for: no common error | gradable, both positions; forms: emptier/emptiest",
+      [
+        "The fridge is empty again.",
+        "She put the empty bottles in the bin."
+      ]
+    ],
+    [
+      "adjective",
+      "with no people in it, or not being used by anyone",
+      "typical: an empty street, an empty room, an empty seat opposite: crowded, full NOT for: no common error | gradable, both positions; forms: emptier/emptiest",
+      [
+        "The streets were empty at five in the morning.",
+        "We found an empty seat on the bus."
+      ]
+    ]
+  ],
+  "enormous": [
+    [
+      "adjective",
+      "extremely large in size or amount",
+      "typical: an enormous amount, an enormous house, enormous success opposite: tiny NOT for: very enormous (use really enormous; enormous is already very strong) | non-gradable, both positions",
+      [
+        "They live in an enormous house with twelve rooms.",
+        "The film was an enormous success."
+      ]
+    ]
+  ],
+  "environmental": [
+    [
+      "adjective",
+      "concerning or affecting the air, land and water on Earth",
+      "typical: environmental problems, environmental protection, environmental damage opposite: none NOT for: environment problems, an environment group (use environmental problems, an environmental group) | non-gradable, before noun",
+      [
+        "Plastic waste is a serious environmental problem.",
+        "She works for an environmental group."
+      ]
+    ]
+  ],
+  "equal": [
+    [
+      "noun",
+      "a person who is of equal standing with another in a group"
+    ],
+    [
+      "verb",
+      "be identical or equivalent to"
+    ],
+    [
+      "adjective",
+      "the same in size, number, amount or value as something else",
+      "typical: equal to sth, equal in size, equal amounts opposite: unequal NOT for: equal with sth (use equal to sth) | non-gradable, both positions",
+      [
+        "Cut the cake into four equal pieces.",
+        "Two plus two is equal to four."
+      ]
+    ],
+    [
+      "adjective",
+      "having the same rights and chances as everyone else",
+      "typical: equal rights, equal chances, equal opportunities opposite: unequal NOT for: no common error | non-gradable, both positions",
+      [
+        "Men and women should have equal rights.",
+        "All students have an equal chance to win."
+      ]
+    ]
+  ],
+  "equivalent": [
+    [
+      "noun",
+      "a person or thing equal to another in value or measure or force or effect or significance etc"
+    ],
+    [
+      "noun",
+      "the atomic weight of an element that has the same combining capacity as a given weight of another element; the standard is 8 for oxygen"
+    ],
+    [
+      "adjective",
+      "equal in value, amount, meaning or importance",
+      "typical: equivalent to sth, an equivalent amount, an equivalent qualification opposite: different, unequal NOT for: equivalent with sth, equivalent as sth (use equivalent to sth) | non-gradable, both positions",
+      [
+        "A British A level is equivalent to the Czech school-leaving exam.",
+        "He earns an equivalent salary in his new job."
+      ]
+    ]
+  ],
+  "equivocal": [
+    [
+      "adjective",
+      "deliberately unclear in the way you give information or your opinion",
+      "typical: an equivocal answer, an equivocal statement, be equivocal about sth opposite: clear, unequivocal NOT for: equivocal for equivalent (equivalent means equal in value or meaning) | gradable, both positions; forms: more/most",
+      [
+        "His answer was equivocal, and nobody knew his real opinion.",
+        "The minister was equivocal about the new law."
+      ]
+    ],
+    [
+      "adjective",
+      "equivocal information is difficult to understand because it can be explained in different ways",
+      "typical: equivocal results, equivocal evidence, equivocal data opposite: clear, definite NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "The test results were equivocal.",
+        "The evidence is equivocal and may mean two different things."
+      ]
+    ]
+  ],
+  "essential": [
+    [
+      "adjective",
+      "extremely important and necessary",
+      "typical: essential to/for sth, it is essential that, essential equipment opposite: unnecessary, optional NOT for: essential for do sth (use essential to do sth) | non-gradable, both positions",
+      [
+        "It is essential to drink enough water in hot weather.",
+        "A passport is essential for travel abroad."
+      ]
+    ],
+    [
+      "adjective",
+      "the most basic part, quality or feature of something",
+      "typical: the essential features, an essential quality, an essential part opposite: minor, secondary NOT for: no common error | non-gradable, before noun",
+      [
+        "Honesty is an essential quality in a friend.",
+        "She explained the essential features of the plan."
+      ]
+    ]
+  ],
+  "ethical": [
+    [
+      "adjective",
+      "relating to principles of what is right and wrong",
+      "typical: ethical issues, ethical standards, an ethical question opposite: none NOT for: ethic issues, ethic problem (use ethical issues, ethical problem) | non-gradable, before noun",
+      [
+        "The doctors discussed the ethical issues of the operation.",
+        "This raises a serious ethical question."
+      ]
+    ],
+    [
+      "adjective",
+      "morally good or correct",
+      "typical: ethical behaviour, ethical business, ethical to do sth opposite: unethical NOT for: no common error | non-gradable, both positions",
+      [
+        "It is not ethical to lie to your patients.",
+        "The company is proud of its ethical business practices."
+      ]
+    ]
+  ],
+  "exact": [
+    [
+      "verb",
+      "claim as due or just"
+    ],
+    [
+      "adjective",
+      "completely correct in every detail",
+      "typical: the exact amount, an exact copy, the exact time opposite: approximate NOT for: exact as an adverb (He is exact 20; use exactly 20) | gradable, both positions; forms: more/most",
+      [
+        "Do you know the exact time?",
+        "I need the exact amount of money."
+      ]
+    ],
+    [
+      "adjective",
+      "used to emphasize that something is that particular thing and no other",
+      "typical: the exact moment, the exact opposite, the exact same opposite: none NOT for: no common error | non-gradable, before noun",
+      [
+        "She arrived at the exact moment I left.",
+        "He is the exact opposite of his brother."
+      ]
+    ]
+  ],
+  "excellent": [
+    [
+      "adjective",
+      "extremely good, or of very high quality",
+      "typical: excellent service, in excellent health, an excellent idea opposite: terrible, poor NOT for: very excellent, more excellent (excellent is already very strong; use really excellent or just excellent) | non-gradable, both positions",
+      [
+        "The service in the hotel was excellent.",
+        "She speaks excellent English."
+      ]
+    ]
+  ],
+  "exceptional": [
+    [
+      "adjective",
+      "unusually good",
+      "typical: exceptional talent, an exceptional student, exceptional quality opposite: ordinary, poor NOT for: no common error | non-gradable, both positions",
+      [
+        "She is an exceptional teacher.",
+        "The quality of the food was exceptional."
+      ]
+    ],
+    [
+      "adjective",
+      "unusual and not likely to happen often",
+      "typical: exceptional circumstances, in exceptional cases, an exceptional event opposite: normal, usual NOT for: no common error | non-gradable, before noun",
+      [
+        "We only allow this in exceptional circumstances.",
+        "It was an exceptional case."
+      ]
+    ]
+  ],
+  "excited": [
+    [
+      "adjective",
+      "happy, interested or hopeful because something good has happened or will happen",
+      "typical: excited about sth, excited to do sth, excited that opposite: bored NOT for: I am exciting (use I am excited) | gradable, both positions; forms: more/most",
+      [
+        "The children are excited about the trip.",
+        "I'm excited to see my friends again."
+      ]
+    ]
+  ],
+  "exciting": [
+    [
+      "verb",
+      "arouse or elicit a feeling"
+    ],
+    [
+      "adjective",
+      "making you feel happy, interested and full of energy because something good is happening or will happen",
+      "typical: an exciting film, exciting news, exciting to do sth opposite: boring NOT for: The game was excited (use The game was exciting) | gradable, both positions; forms: more/most",
+      [
+        "The football match was very exciting.",
+        "It's exciting to travel to a new country."
+      ]
+    ]
+  ],
+  "exclusive": [
+    [
+      "noun",
+      "a news report that is reported first by one news organization"
+    ],
+    [
+      "adjective",
+      "available or belonging only to particular people, and not shared",
+      "typical: exclusive to sb, exclusive rights, an exclusive interview opposite: shared NOT for: exclusive for sb (use exclusive to sb) | non-gradable, both positions",
+      [
+        "The offer is exclusive to our members.",
+        "The magazine has an exclusive interview with the singer."
+      ]
+    ],
+    [
+      "adjective",
+      "so expensive that not many people can afford to use or buy it",
+      "typical: an exclusive hotel, an exclusive club, an exclusive restaurant opposite: cheap, ordinary NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "They stayed at an exclusive hotel by the sea.",
+        "It is one of the most exclusive clubs in the city."
+      ]
+    ]
+  ],
+  "expensive": [
+    [
+      "adjective",
+      "costing a lot of money",
+      "typical: expensive to do sth, an expensive car, an expensive restaurant opposite: cheap NOT for: expensive price, expensive rent (use a high price, high rent) | gradable, both positions; forms: more/most",
+      [
+        "Taxis are too expensive for me.",
+        "They live in an expensive part of town."
+      ]
+    ]
+  ],
+  "explicit": [
+    [
+      "adjective",
+      "expressed in a way that is very clear and direct",
+      "typical: explicit instructions, explicit about sth, an explicit statement opposite: implicit, vague NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "The rules are explicit about smoking.",
+        "She gave explicit instructions to the staff."
+      ]
+    ],
+    [
+      "adjective",
+      "explicit language or pictures show sex or violence very clearly",
+      "typical: sexually explicit, explicit scenes, explicit lyrics opposite: none NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "The film contains explicit scenes of violence.",
+        "Some of the lyrics are very explicit."
+      ]
+    ]
+  ],
+  "extensive": [
+    [
+      "adjective",
+      "large in size, amount or degree",
+      "typical: extensive damage, an extensive area, extensive experience opposite: limited, small NOT for: extensive for intensive (an extensive course covers a lot; an intensive course is concentrated) | gradable, both positions; forms: more/most",
+      [
+        "The storm caused extensive damage.",
+        "He has extensive experience in marketing."
+      ]
+    ],
+    [
+      "adjective",
+      "containing or dealing with a lot of information and details",
+      "typical: extensive research, an extensive list, an extensive survey opposite: brief NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "They did extensive research before writing the book.",
+        "The shop has an extensive list of wines."
+      ]
+    ]
+  ],
+  "external": [
+    [
+      "adjective",
+      "relating to the outside of something or of a person's body",
+      "typical: external walls, an external injury, the external surface opposite: internal NOT for: no common error | non-gradable, before noun",
+      [
+        "The external walls of the house are painted white.",
+        "The cream is for external use only."
+      ]
+    ],
+    [
+      "adjective",
+      "coming from or happening outside a particular organization or place",
+      "typical: an external examiner, external funding, an external auditor opposite: internal NOT for: no common error | non-gradable, before noun",
+      [
+        "The test is marked by an external examiner.",
+        "The project needs external funding."
+      ]
+    ]
   ]
 }

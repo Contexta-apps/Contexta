@@ -3393,5 +3393,674 @@
         "She systematically checked every answer before handing in the test."
       ]
     ]
+  ],
+  "safe": [
+    [
+      "noun",
+      "strongbox where valuables can be safely kept"
+    ],
+    [
+      "adjective",
+      "not in danger of being hurt or harmed",
+      "typical: safe from sth, feel safe, be safe opposite: in danger NOT for: I feel safely (use I feel safe) | gradable, after verb; forms: safer/safest",
+      [
+        "The children are safe from the storm in the house.",
+        "I feel safe when I walk home with my friends."
+      ]
+    ],
+    [
+      "adjective",
+      "not likely to cause harm or injury",
+      "typical: safe to do sth, safe for sb, a safe car opposite: dangerous, unsafe NOT for: no common error | gradable, both positions; forms: safer/safest",
+      [
+        "Is the water safe to drink?",
+        "This is a safe toy for small children."
+      ]
+    ]
+  ],
+  "same": [
+    [
+      "adjective",
+      "exactly like another person or thing",
+      "typical: the same as sth, at the same time, the same thing opposite: different NOT for: the same like sth (use the same as sth) | non-gradable, before noun",
+      [
+        "We go to the same school.",
+        "She has the same bag as me."
+      ]
+    ],
+    [
+      "adjective",
+      "not changing from one time to another",
+      "typical: stay the same, look the same, the same as ever opposite: different, changed NOT for: no common error | non-gradable, after verb",
+      [
+        "The village looks the same after twenty years.",
+        "Prices stayed the same this year."
+      ]
+    ]
+  ],
+  "sceptical": [
+    [
+      "adjective",
+      "doubting that something is true, right or useful",
+      "typical: sceptical about sth, sceptical of sb, a sceptical view opposite: trusting, convinced NOT for: sceptical for sth (use sceptical about sth); skeptical is the American spelling | gradable, both positions; forms: more/most",
+      [
+        "I am sceptical about his promises.",
+        "Many scientists remain sceptical of the claim."
+      ]
+    ]
+  ],
+  "sensible": [
+    [
+      "adjective",
+      "showing good judgment and being reasonable and practical",
+      "typical: a sensible decision, sensible advice, it is sensible to do sth opposite: foolish, silly NOT for: sensible for 'sensitive' (He is very sensible means reasonable; use sensitive for people who feel things deeply) | gradable, both positions; forms: more/most",
+      [
+        "It is sensible to carry some water on a hot day.",
+        "She gave me some sensible advice."
+      ]
+    ],
+    [
+      "adjective",
+      "suitable for a purpose and practical rather than fashionable",
+      "typical: sensible shoes, sensible clothes, a sensible car opposite: fashionable NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "You should wear sensible shoes for the walk.",
+        "He drives a sensible family car."
+      ]
+    ]
+  ],
+  "separate": [
+    [
+      "verb",
+      "to be between two places or things so that they are not touching",
+      "typical: separate sth from sth, a wall, a river, a fence, a channel separates NOT for: dividing something into parts",
+      [
+        "A narrow river separates the two villages.",
+        "A thin wall separates my room from my brother's."
+      ]
+    ],
+    [
+      "verb",
+      "to divide into different parts, or to make something do this",
+      "typical: separate into groups, parts, sth from sth, separate the eggs, a sauce separates NOT for: a couple ending a relationship",
+      [
+        "The teacher separated the class into four groups.",
+        "Separate the egg white from the yolk."
+      ]
+    ],
+    [
+      "verb",
+      "to stop living together (of a married couple or partners)",
+      "typical: a couple separate, separated last year, legally separated NOT for: dividing objects into groups",
+      [
+        "My parents separated when I was ten.",
+        "They separated a year ago but are not divorced."
+      ]
+    ],
+    [
+      "verb",
+      "to see that one thing or idea is different from another",
+      "typical: separate fact from fiction, sth from sth, hard to separate NOT for: physically moving things apart",
+      [
+        "It is hard to separate his work from his private life.",
+        "She cannot separate fact from rumour."
+      ]
+    ],
+    [
+      "verb",
+      "to move apart, or to make people or things move apart",
+      "typical: separate fighting dogs, be separated from the group, in the crowd NOT for: ending a marriage",
+      [
+        "A teacher stepped in to separate the two boys.",
+        "I got separated from my friends in the crowd."
+      ]
+    ],
+    [
+      "verb",
+      "to be the quality or fact that makes someone or something different from others",
+      "typical: separate sth from sth, what separates, the gap that separates NOT for: being between two places",
+      [
+        "Language separates humans from other animals.",
+        "Only skill separates the best players from the rest."
+      ]
+    ],
+    [
+      "verb",
+      "to be the amount by which two things differ, such as two teams in a competition",
+      "typical: points separate the teams, a few seconds separate, only X separates NOT for: dividing into parts",
+      [
+        "Only two points separate the top two teams.",
+        "Just a few seconds separated the runners."
+      ]
+    ],
+    [
+      "adjective",
+      "different from something else and not related to it or affected by it",
+      "typical: a separate room, separate beds, a separate question opposite: joint, shared NOT for: seperate, seperated (spelling: separate) | non-gradable, both positions",
+      [
+        "We need separate rooms for the children.",
+        "That is a separate question."
+      ]
+    ],
+    [
+      "adjective",
+      "not joined to or touching something else",
+      "typical: keep sth separate, separate from sth, a separate building opposite: joined NOT for: separate to sth (use separate from sth) | non-gradable, both positions",
+      [
+        "Keep raw meat separate from other food.",
+        "The kitchen is separate from the living room."
+      ]
+    ]
+  ],
+  "serious": [
+    [
+      "adjective",
+      "extremely bad or dangerous",
+      "typical: a serious problem, a serious accident, a serious illness opposite: minor, slight NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "He was in a serious accident last year.",
+        "Pollution is a serious problem in big cities."
+      ]
+    ],
+    [
+      "adjective",
+      "meaning what you say and not joking, or quiet and sensible",
+      "typical: serious about sth, a serious person, a serious face opposite: funny NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "Are you serious about leaving your job?",
+        "He looked very serious when he came in."
+      ]
+    ]
+  ],
+  "short": [
+    [
+      "adjective",
+      "lasting a small amount of time or covering a small distance",
+      "typical: a short walk, a short time, a short break opposite: long NOT for: no common error | gradable, both positions; forms: shorter/shortest",
+      [
+        "It's a short walk to the station.",
+        "We had a short break and then went back to work."
+      ]
+    ],
+    [
+      "adjective",
+      "not tall",
+      "typical: a short man, short and fat, short for your age opposite: tall NOT for: no common error | gradable, both positions; forms: shorter/shortest",
+      [
+        "My brother is shorter than me.",
+        "She is a short woman with dark hair."
+      ]
+    ],
+    [
+      "adjective",
+      "not having enough of something",
+      "typical: short of sth, short of money, short of time opposite: none NOT for: short from money (use short of money) | gradable, after verb; forms: shorter/shortest",
+      [
+        "We are short of time, so please hurry.",
+        "I'm a bit short of money this month."
+      ]
+    ]
+  ],
+  "significant": [
+    [
+      "adjective",
+      "having an important effect or influence, especially on the future",
+      "typical: a significant change, a significant role, a significant difference opposite: insignificant, minor NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "The new law will have a significant effect on small businesses.",
+        "She played a significant role in the project."
+      ]
+    ],
+    [
+      "adjective",
+      "large enough to be noticed or to have noticeable effects",
+      "typical: a significant amount, a significant increase, a significant number opposite: slight, insignificant NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "A significant number of students failed the test.",
+        "There was a significant increase in sales."
+      ]
+    ]
+  ],
+  "similar": [
+    [
+      "adjective",
+      "like someone or something else but not exactly the same",
+      "typical: similar to sb/sth, a similar problem, very similar opposite: different NOT for: similar with sth, similar as sth (use similar to sth) | gradable, both positions; forms: more/most",
+      [
+        "Your phone is similar to mine.",
+        "We have similar tastes in music."
+      ]
+    ]
+  ],
+  "single": [
+    [
+      "noun",
+      "a base hit on which the batter stops safely at first base"
+    ],
+    [
+      "verb",
+      "hit a single"
+    ],
+    [
+      "adjective",
+      "only one, and not more than one",
+      "typical: a single word, a single day, a single room opposite: double NOT for: no common error | non-gradable, before noun",
+      [
+        "She did not say a single word all evening.",
+        "I would like a single room for two nights."
+      ]
+    ],
+    [
+      "adjective",
+      "not married, or not in a romantic relationship",
+      "typical: be single, a single mother, single people opposite: married NOT for: no common error | non-gradable, both positions",
+      [
+        "My brother is still single.",
+        "She is a single mother with two children."
+      ]
+    ]
+  ],
+  "slow": [
+    [
+      "verb",
+      "lose velocity; move more slowly"
+    ],
+    [
+      "adjective",
+      "not moving or happening quickly",
+      "typical: a slow train, slow progress, slow traffic opposite: fast, quick NOT for: walk slow (use walk slowly) | gradable, both positions; forms: slower/slowest",
+      [
+        "The train was very slow today.",
+        "Traffic is slower in the city centre."
+      ]
+    ],
+    [
+      "adjective",
+      "taking too long to do something",
+      "typical: slow to do sth, slow in doing sth, a slow reader opposite: quick NOT for: no common error | gradable, both positions; forms: slower/slowest",
+      [
+        "He was slow to answer my question.",
+        "My computer is old and very slow."
+      ]
+    ]
+  ],
+  "small": [
+    [
+      "adjective",
+      "not large in size or amount",
+      "typical: a small house, a small town, a small amount opposite: big, large NOT for: more small, the most small (use smaller, the smallest) | gradable, both positions; forms: smaller/smallest",
+      [
+        "We live in a small flat near the park.",
+        "This shirt is too small for me."
+      ]
+    ],
+    [
+      "adjective",
+      "not important, or having little effect",
+      "typical: a small problem, a small mistake, a small change opposite: big, serious NOT for: no common error | gradable, both positions; forms: smaller/smallest",
+      [
+        "It was only a small mistake, so don't worry.",
+        "The problem is small and easy to fix."
+      ]
+    ]
+  ],
+  "social": [
+    [
+      "adjective",
+      "relating to human society and its organization",
+      "typical: social problems, social change, social services opposite: none NOT for: society problems, society services (use social problems, social services) | non-gradable, before noun",
+      [
+        "Poverty is a serious social problem.",
+        "The government is changing the social services."
+      ]
+    ],
+    [
+      "adjective",
+      "relating to meeting people and spending time with them",
+      "typical: a social life, a social event, a social club opposite: none NOT for: no common error | non-gradable, before noun",
+      [
+        "She has a busy social life.",
+        "The school organizes a social event every month."
+      ]
+    ],
+    [
+      "adjective",
+      "enjoying meeting and talking to other people",
+      "typical: a social person, very social, social animals opposite: shy, unsociable NOT for: no common error | gradable, after verb; forms: more/most",
+      [
+        "My sister is very social and has many friends.",
+        "Dogs are social animals."
+      ]
+    ]
+  ],
+  "special": [
+    [
+      "adjective",
+      "different from what is ordinary or usual, and often better or more important",
+      "typical: a special day, a special occasion, a special gift opposite: ordinary, normal NOT for: special for 'strange' (use strange or unusual) | gradable, both positions; forms: more/most",
+      [
+        "Today is a special day for our family.",
+        "I bought a special gift for her birthday."
+      ]
+    ],
+    [
+      "adjective",
+      "particularly important to you and deserving love and attention",
+      "typical: special to sb, a special friend, someone special opposite: ordinary NOT for: special for sb (use special to sb) | gradable, both positions; forms: more/most",
+      [
+        "This old photo is very special to me.",
+        "You are a special person in my life."
+      ]
+    ]
+  ],
+  "specific": [
+    [
+      "noun",
+      "a fact about some part (as opposed to general)"
+    ],
+    [
+      "adjective",
+      "one particular thing, person or group and not another",
+      "typical: a specific purpose, a specific person, a specific time opposite: general NOT for: specific for 'special' (a specific gift is a particular gift, not a special one) | non-gradable, before noun",
+      [
+        "I came here for a specific reason.",
+        "Is there a specific time that suits you?"
+      ]
+    ],
+    [
+      "adjective",
+      "detailed and exact",
+      "typical: specific instructions, be more specific, specific details opposite: vague, general NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "Can you be more specific about the problem?",
+        "She gave us specific instructions."
+      ]
+    ],
+    [
+      "adjective",
+      "limited to or affecting only one particular thing (formal)",
+      "typical: specific to sth, specific to a region, specific to children opposite: general NOT for: specific for sth (use specific to sth) | non-gradable, after verb (formal)",
+      [
+        "This illness is specific to young children.",
+        "The custom is specific to this region."
+      ]
+    ]
+  ],
+  "straightforward": [
+    [
+      "adjective",
+      "simple and easy to understand or do",
+      "typical: a straightforward question, a straightforward process, straightforward instructions opposite: complicated NOT for: straight forward (spelling: straightforward, one word) | gradable, both positions; forms: more/most",
+      [
+        "The instructions are quite straightforward.",
+        "It was a straightforward question with a simple answer."
+      ]
+    ],
+    [
+      "adjective",
+      "honest about your feelings and opinions, and not hiding anything",
+      "typical: a straightforward person, a straightforward answer, straightforward about sth opposite: evasive NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "She is a straightforward woman who says what she thinks.",
+        "I asked for a straightforward answer."
+      ]
+    ]
+  ],
+  "strange": [
+    [
+      "adjective",
+      "unusual or surprising, especially in a way that is hard to explain",
+      "typical: a strange noise, strange behaviour, it's strange that opposite: normal, ordinary NOT for: no common error | gradable, both positions; forms: stranger/strangest",
+      [
+        "I heard a strange noise in the night.",
+        "It's strange that he didn't call."
+      ]
+    ],
+    [
+      "adjective",
+      "not known or familiar because you have not seen or met it before",
+      "typical: a strange city, a strange place, strange to sb opposite: familiar, known NOT for: strange for sb (use strange to sb), strange as 'foreign' for people (use foreign or unknown) | gradable, both positions; forms: stranger/strangest",
+      [
+        "Everything felt strange to her on the first day.",
+        "He was alone in a strange city."
+      ]
+    ]
+  ],
+  "strategic": [
+    [
+      "adjective",
+      "relating to the planning of how to achieve an important aim",
+      "typical: strategic planning, a strategic decision, a strategic alliance opposite: tactical, short-term NOT for: strategy plan (use strategic plan; strategy is a noun) | non-gradable, before noun",
+      [
+        "The company made a strategic decision to open an office abroad.",
+        "We need a strategic plan for the next ten years."
+      ]
+    ],
+    [
+      "adjective",
+      "giving someone an important advantage, especially in a war or competition",
+      "typical: a strategic location, a strategic withdrawal, a strategic asset opposite: none NOT for: no common error | non-gradable, before noun",
+      [
+        "The town has a strategic location on the border.",
+        "The army made a strategic withdrawal."
+      ]
+    ]
+  ],
+  "strong": [
+    [
+      "adjective",
+      "having a lot of physical power",
+      "typical: a strong man, strong arms, strong enough to do sth opposite: weak NOT for: more strong (use stronger) | gradable, both positions; forms: stronger/strongest",
+      [
+        "He is strong enough to lift the heavy box.",
+        "My grandmother has strong hands."
+      ]
+    ],
+    [
+      "adjective",
+      "great in force or effect, so that you notice it a lot",
+      "typical: a strong wind, a strong smell, strong feelings opposite: weak, light NOT for: no common error | gradable, both positions; forms: stronger/strongest",
+      [
+        "A strong wind blew the leaves off the trees.",
+        "This cheese has a very strong smell."
+      ]
+    ]
+  ],
+  "subjective": [
+    [
+      "adjective",
+      "influenced by personal opinion, and therefore possibly unfair",
+      "typical: a subjective view, a subjective judgement, a subjective opinion opposite: objective NOT for: subject opinion, subject view (use subjective opinion) | gradable, both positions; forms: more/most",
+      [
+        "Choosing the best film is a subjective decision.",
+        "His report is too subjective."
+      ]
+    ],
+    [
+      "adjective",
+      "existing only in your mind or imagination",
+      "typical: subjective experience, subjective feelings, a subjective impression opposite: objective NOT for: no common error | non-gradable, both positions",
+      [
+        "Pain is a subjective experience.",
+        "The problem is subjective and exists only in her mind."
+      ]
+    ]
+  ],
+  "subordinate": [
+    [
+      "noun",
+      "a person who has a lower position and less power than someone else in an organization",
+      "typical: his subordinates, a loyal subordinate, treat subordinates well, a boss and his subordinates, direct subordinates NOT for: subordinate for a friend or colleague at the same level (use colleague) | countable",
+      [
+        "The manager gave the report to one of his subordinates.",
+        "A good boss listens to her subordinates."
+      ]
+    ],
+    [
+      "adjective",
+      "in a less important position than someone else",
+      "typical: subordinate to sb, a subordinate role, a subordinate position opposite: senior, superior NOT for: subordinate of sb (use subordinate to sb) | non-gradable, both positions",
+      [
+        "Officers are subordinate to the general.",
+        "He was given a subordinate role in the company."
+      ]
+    ],
+    [
+      "adjective",
+      "less important than something else",
+      "typical: subordinate to sth, a subordinate issue opposite: primary, main NOT for: no common error | non-gradable, both positions",
+      [
+        "Price is subordinate to quality for most buyers.",
+        "These questions are subordinate to the main one."
+      ]
+    ]
+  ],
+  "substantial": [
+    [
+      "adjective",
+      "large in amount or number",
+      "typical: a substantial amount, a substantial profit, a substantial difference opposite: small, insubstantial NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "The company made a substantial profit last year.",
+        "There is a substantial difference between the two prices."
+      ]
+    ],
+    [
+      "adjective",
+      "large and strongly made",
+      "typical: a substantial building, a substantial meal, a substantial table opposite: flimsy NOT for: no common error | gradable, before noun; forms: more/most",
+      [
+        "They live in a substantial old house.",
+        "We had a substantial meal after the walk."
+      ]
+    ]
+  ],
+  "subtle": [
+    [
+      "adjective",
+      "not easy to notice or understand unless you pay careful attention",
+      "typical: a subtle difference, a subtle change, a subtle hint opposite: obvious NOT for: subtil, suttle (spelling: subtle; the b is silent) | gradable, both positions; forms: subtler/subtlest",
+      [
+        "There is a subtle difference between the two words.",
+        "He gave a subtle hint that he wanted to leave."
+      ]
+    ],
+    [
+      "adjective",
+      "skilful and clever, using indirect methods to get what you want",
+      "typical: a subtle approach, a subtle way, subtle humour opposite: direct, blunt NOT for: no common error | gradable, both positions; forms: subtler/subtlest",
+      [
+        "She has a subtle sense of humour.",
+        "He used a subtle way of changing the subject."
+      ]
+    ]
+  ],
+  "successful": [
+    [
+      "adjective",
+      "achieving what you wanted, or having the result you intended",
+      "typical: successful in doing sth, a successful attempt, a successful operation opposite: unsuccessful NOT for: succesful, successfull (spelling: successful) | gradable, both positions; forms: more/most",
+      [
+        "The operation was successful.",
+        "She was successful in finding a job."
+      ]
+    ],
+    [
+      "adjective",
+      "making a lot of money, or being well known and respected",
+      "typical: a successful businessman, a successful film, a successful career opposite: unsuccessful, failed NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "He is a successful lawyer.",
+        "The film was very successful in Europe."
+      ]
+    ]
+  ],
+  "sudden": [
+    [
+      "adjective",
+      "happening quickly or when you do not expect it",
+      "typical: a sudden change, a sudden noise, a sudden death opposite: gradual, slow NOT for: sudden used as an adverb (He sudden left; use suddenly) | gradable, before noun; forms: more/most",
+      [
+        "There was a sudden noise outside.",
+        "The sudden change in the weather surprised us."
+      ]
+    ]
+  ],
+  "sufficient": [
+    [
+      "adjective",
+      "enough for a particular purpose (formal)",
+      "typical: sufficient for sth, sufficient time, sufficient evidence opposite: insufficient NOT for: sufficient for do sth, suficient (use sufficient to do sth; spelling: sufficient) | non-gradable, both positions (formal)",
+      [
+        "We do not have sufficient time to finish the work.",
+        "One hour is sufficient to see the museum."
+      ]
+    ]
+  ],
+  "suitable": [
+    [
+      "adjective",
+      "right for a particular person, purpose or occasion",
+      "typical: suitable for sb/sth, a suitable place, suitable clothes opposite: unsuitable NOT for: suitable to sth (use suitable for sth) | gradable, both positions; forms: more/most",
+      [
+        "This film is not suitable for young children.",
+        "We are looking for a suitable place for the party."
+      ]
+    ]
+  ],
+  "sure": [
+    [
+      "adjective",
+      "feeling certain that something is true",
+      "typical: sure about sth, sure that, sure of sth opposite: unsure, uncertain NOT for: sure from sth (use sure about sth) | gradable, after verb; forms: surer/surest",
+      [
+        "I'm not sure about the answer.",
+        "Are you sure that the shop is open today?"
+      ]
+    ],
+    [
+      "adjective",
+      "certain to happen or to give a good result",
+      "typical: sure to do sth, a sure sign, a sure way opposite: unlikely NOT for: no common error | non-gradable, both positions",
+      [
+        "She is sure to pass the exam.",
+        "Regular practice is a sure way to improve your English."
+      ]
+    ],
+    [
+      "adverb",
+      "definitely or positively (`sure' is sometimes used informally for `surely')"
+    ]
+  ],
+  "sweet": [
+    [
+      "adjective",
+      "tasting like sugar",
+      "typical: a sweet taste, sweet tea, sweet fruit opposite: sour, bitter NOT for: no common error | gradable, both positions; forms: sweeter/sweetest",
+      [
+        "I don't like sweet tea.",
+        "These oranges are very sweet."
+      ]
+    ],
+    [
+      "adjective",
+      "kind, gentle and friendly",
+      "typical: a sweet girl, a sweet smile, sweet of you opposite: nasty, unkind NOT for: no common error | gradable, both positions; forms: sweeter/sweetest",
+      [
+        "She is a sweet girl and everybody likes her.",
+        "It was sweet of you to bring me flowers."
+      ]
+    ]
+  ],
+  "systematic": [
+    [
+      "adjective",
+      "done in an organized way, following a fixed plan or system",
+      "typical: a systematic approach, a systematic method, a systematic search opposite: random, haphazard NOT for: systemic for systematic (systemic means affecting a whole system) | gradable, both positions; forms: more/most",
+      [
+        "The police made a systematic search of the building.",
+        "She took a systematic approach to learning vocabulary."
+      ]
+    ]
   ]
 }

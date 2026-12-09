@@ -1660,5 +1660,375 @@
         "We bought the tickets beforehand, so we did not have to wait."
       ]
     ]
+  ],
+  "bad": [
+    [
+      "adjective",
+      "unpleasant, harmful, or likely to cause problems",
+      "typical: bad for sb/sth, bad news, bad weather opposite: good NOT for: more bad, the most bad (use worse, the worst) | gradable, both positions; forms: worse/worst",
+      [
+        "Too much sugar is bad for your teeth.",
+        "We have some bad news for you."
+      ]
+    ],
+    [
+      "adjective",
+      "not good at something, or low in quality",
+      "typical: bad at sth, a bad driver, a bad film opposite: good NOT for: bad in maths, bad on football (use bad at) | gradable, both positions; forms: worse/worst",
+      [
+        "I'm really bad at maths.",
+        "He is a bad driver and often has accidents."
+      ]
+    ]
+  ],
+  "basic": [
+    [
+      "noun",
+      "a popular programming language that is relatively easy to learn; an acronym for beginner's all-purpose symbolic instruction code; no longer in general use"
+    ],
+    [
+      "adjective",
+      "forming the most important or most necessary part of something",
+      "typical: basic needs, basic rules, a basic idea opposite: none NOT for: basical rules (use basic rules) | non-gradable, both positions",
+      [
+        "Food and water are basic needs.",
+        "You must learn the basic rules of the game first."
+      ]
+    ],
+    [
+      "adjective",
+      "at the simplest level, with nothing extra",
+      "typical: basic English, a basic room, basic skills opposite: advanced NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "I only have basic computer skills.",
+        "The hotel is basic, but it is clean."
+      ]
+    ]
+  ],
+  "beautiful": [
+    [
+      "adjective",
+      "extremely attractive to look at",
+      "typical: a beautiful woman, a beautiful view, beautiful scenery opposite: ugly NOT for: more beautifuler, beautifuller (use more beautiful) | gradable, both positions; forms: more/most",
+      [
+        "The view from the top of the hill is beautiful.",
+        "She lives in a beautiful old house."
+      ]
+    ],
+    [
+      "adjective",
+      "very good, or giving you great pleasure",
+      "typical: a beautiful day, a beautiful song, a beautiful meal opposite: awful, terrible NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "It was a beautiful day, so we went for a walk.",
+        "The weather is beautiful today."
+      ]
+    ]
+  ],
+  "beneficial": [
+    [
+      "adjective",
+      "having a good effect, or helping someone or something",
+      "typical: beneficial to sb/sth, beneficial effects, mutually beneficial opposite: harmful NOT for: benificial, benefitial (spelling: beneficial) | gradable, both positions; forms: more/most",
+      [
+        "Regular exercise is beneficial to your health.",
+        "The agreement is beneficial for both sides."
+      ]
+    ]
+  ],
+  "best": [
+    [
+      "noun",
+      "the supreme effort one can make"
+    ],
+    [
+      "adjective",
+      "better than all others in quality or skill",
+      "typical: the best player, the best of, by far the best opposite: worst NOT for: the most best, bestest | non-gradable, both positions",
+      [
+        "She is the best player in our team.",
+        "Of all the cafés in town, this one is the best."
+      ]
+    ],
+    [
+      "adjective",
+      "used about the friend you know and like better than any other",
+      "typical: best friend, my best friend opposite: none NOT for: no common error | non-gradable, before noun",
+      [
+        "Lucy is my best friend.",
+        "He told his best friend the secret."
+      ]
+    ],
+    [
+      "adverb",
+      "in a most excellent way or manner"
+    ]
+  ],
+  "big": [
+    [
+      "adjective",
+      "large in size or amount",
+      "typical: a big house, a big city, a big problem opposite: small, little NOT for: more big, the most big (use bigger, the biggest) | gradable, both positions; forms: bigger/biggest",
+      [
+        "They live in a big house near the river.",
+        "Our new flat is bigger than the old one."
+      ]
+    ],
+    [
+      "adjective",
+      "important or serious",
+      "typical: a big decision, a big mistake, big news opposite: minor, small NOT for: no common error | gradable, both positions; forms: bigger/biggest",
+      [
+        "Choosing a university is a big decision.",
+        "The problem is bigger than we thought."
+      ]
+    ]
+  ],
+  "black": [
+    [
+      "noun",
+      "the quality or state of the achromatic color of least lightness (bearing the least resemblance to white)"
+    ],
+    [
+      "adjective",
+      "having the darkest colour, like coal or night",
+      "typical: a black dress, black hair, a black cat opposite: white NOT for: no common error | gradable, both positions; forms: blacker/blackest",
+      [
+        "She wore a long black dress.",
+        "The cat was completely black."
+      ]
+    ],
+    [
+      "adjective",
+      "with no milk added (about coffee or tea)",
+      "typical: black coffee, black tea opposite: white NOT for: no common error | non-gradable, before noun",
+      [
+        "I'd like a black coffee, please.",
+        "He always drinks black tea in the morning."
+      ]
+    ]
+  ],
+  "blind": [
+    [
+      "noun",
+      "people who have severe visual impairments, considered as a group"
+    ],
+    [
+      "adjective",
+      "unable to see",
+      "typical: a blind man, blind in one eye, the blind opposite: none NOT for: no common error | non-gradable, both positions",
+      [
+        "He has been blind since he was a child.",
+        "The school has a special room for blind children."
+      ]
+    ]
+  ],
+  "blue": [
+    [
+      "noun",
+      "blue color or pigment; resembling the color of the clear sky in the daytime"
+    ],
+    [
+      "adjective",
+      "having the colour of a clear sky or the sea on a sunny day",
+      "typical: blue eyes, a blue sky, light blue opposite: none NOT for: no common error | non-gradable, both positions",
+      [
+        "He has short brown hair and blue eyes.",
+        "The sea was bright blue."
+      ]
+    ],
+    [
+      "adjective",
+      "feeling sad",
+      "typical: feel blue, feeling blue opposite: happy, cheerful NOT for: no common error | non-gradable, after verb (informal)",
+      [
+        "I feel a bit blue today because it is raining.",
+        "She was feeling blue after her friends left."
+      ]
+    ]
+  ],
+  "boring": [
+    [
+      "noun",
+      "the act of drilling"
+    ],
+    [
+      "noun",
+      "the act of drilling a hole in the earth in the hope of producing petroleum"
+    ],
+    [
+      "adjective",
+      "not interesting in any way",
+      "typical: boring to do sth, a boring film, a boring lesson opposite: interesting, exciting NOT for: I am boring (use I am bored when you feel it), the film is bored | gradable, both positions; forms: more/most",
+      [
+        "The lesson was so boring that I almost fell asleep.",
+        "I watched a boring film last night."
+      ]
+    ]
+  ],
+  "brave": [
+    [
+      "verb",
+      "face and withstand with courage"
+    ],
+    [
+      "adjective",
+      "showing that you are not afraid to do things that other people find dangerous or difficult",
+      "typical: brave to do sth, it is brave of sb to do sth, a brave decision opposite: afraid, cowardly NOT for: It was brave from you (use It was brave of you to do sth) | gradable, both positions; forms: braver/bravest",
+      [
+        "It was very brave of you to tell her the truth.",
+        "The firefighters were brave and saved the family."
+      ]
+    ]
+  ],
+  "brief": [
+    [
+      "noun",
+      "official instructions that explain what someone's job is and what they have to do",
+      "typical: the brief is to, a clear brief, a design brief, a narrow brief, a tight brief NOT for: brief for a long official meeting (use meeting) | countable (usually singular)",
+      [
+        "The architect's brief was to design a modern house.",
+        "She was given a very clear brief by her manager."
+      ]
+    ],
+    [
+      "noun",
+      "a short report or summary about something",
+      "typical: a news brief, a policy brief, a daily brief, a brief on, read the brief NOT for: brief for a long book (use book) | countable",
+      [
+        "I read the daily brief before the meeting.",
+        "The ministry published a brief on the new rules."
+      ]
+    ],
+    [
+      "noun",
+      "short underwear that men or women wear on the lower part of the body",
+      "typical: a pair of briefs, men's briefs, women's briefs, cotton briefs, buy briefs NOT for: briefs for long trousers (use trousers) | countable (plural only)",
+      [
+        "He bought a pack of cotton briefs.",
+        "She wore a pair of black briefs under her dress."
+      ]
+    ],
+    [
+      "adjective",
+      "continuing for a short time",
+      "typical: a brief visit, a brief pause, a brief moment opposite: long NOT for: no common error | gradable, both positions; forms: briefer/briefest",
+      [
+        "We had a brief meeting this morning.",
+        "There was a brief pause before she answered."
+      ]
+    ],
+    [
+      "adjective",
+      "using very few words or including only a few details",
+      "typical: a brief description, a brief summary, a brief statement opposite: detailed, long NOT for: no common error | gradable, both positions; forms: briefer/briefest",
+      [
+        "Please give a brief summary of the report.",
+        "His answer was brief and clear."
+      ]
+    ]
+  ],
+  "bright": [
+    [
+      "adjective",
+      "shining strongly, or (about colours) strong and easy to see",
+      "typical: a bright light, bright colours, bright sunshine opposite: dull, dark NOT for: no common error | gradable, both positions; forms: brighter/brightest",
+      [
+        "The sun was so bright that I needed sunglasses.",
+        "She was wearing a bright red coat."
+      ]
+    ],
+    [
+      "adjective",
+      "intelligent and quick to learn",
+      "typical: a bright child, a bright student opposite: stupid, slow NOT for: no common error | gradable, both positions; forms: brighter/brightest",
+      [
+        "Their daughter is a very bright student.",
+        "He is bright and learns new things fast."
+      ]
+    ]
+  ],
+  "broad": [
+    [
+      "adjective",
+      "wide, used about roads, rivers or parts of the body",
+      "typical: a broad street, broad shoulders, a broad river opposite: narrow NOT for: two metres broad (use two metres wide when you give a measurement) | gradable, both positions; forms: broader/broadest",
+      [
+        "He is a tall man with broad shoulders.",
+        "The river is broad and slow here."
+      ]
+    ],
+    [
+      "adjective",
+      "including many different kinds of things or people",
+      "typical: a broad range, a broad variety, broad experience opposite: narrow, limited NOT for: no common error | gradable, before noun; forms: broader/broadest",
+      [
+        "The shop sells a broad range of products.",
+        "She has broad experience in teaching."
+      ]
+    ],
+    [
+      "adjective",
+      "general, dealing with the main ideas rather than the details",
+      "typical: a broad outline, in broad terms, a broad idea opposite: detailed NOT for: no common error | gradable, before noun; forms: broader/broadest",
+      [
+        "Let me give you a broad outline of the plan.",
+        "In broad terms, the project was a success."
+      ]
+    ]
+  ],
+  "broken": [
+    [
+      "adjective",
+      "damaged, so that it does not work or is in pieces",
+      "typical: a broken window, a broken phone, a broken leg opposite: whole, working NOT for: my phone is broke, the window is breaked (use broken) | non-gradable, both positions",
+      [
+        "I can't call you because my phone is broken.",
+        "Be careful with the broken glass."
+      ]
+    ]
+  ],
+  "brown": [
+    [
+      "noun",
+      "an orange of low brightness and saturation"
+    ],
+    [
+      "verb",
+      "fry in a pan until it changes color"
+    ],
+    [
+      "adjective",
+      "having the colour of earth, wood, or coffee",
+      "typical: brown hair, brown eyes, brown bread opposite: none NOT for: no common error | non-gradable, both positions",
+      [
+        "Do you want brown or white bread?",
+        "The leaves turn brown in autumn."
+      ]
+    ]
+  ],
+  "busy": [
+    [
+      "verb",
+      "keep busy with"
+    ],
+    [
+      "adjective",
+      "having a lot of things to do",
+      "typical: busy with sth, busy doing sth, a busy day opposite: free NOT for: busy by sth, busy to do sth | gradable, both positions; forms: busier/busiest",
+      [
+        "I'm busy with my homework right now.",
+        "She has a very busy week ahead."
+      ]
+    ],
+    [
+      "adjective",
+      "full of people or vehicles and movement",
+      "typical: a busy street, a busy road, a busy station opposite: quiet NOT for: no common error | gradable, both positions; forms: busier/busiest",
+      [
+        "We live on a busy road.",
+        "The shops are always busy on Saturdays."
+      ]
+    ]
   ]
 }

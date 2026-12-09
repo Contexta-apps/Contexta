@@ -120,37 +120,28 @@
     [
       "adjective",
       "correct or true",
-      "typical: be right, the right answer/time. NOT for: direction.",
+      "typical: the right answer, right about sth, that's right opposite: wrong NOT for: I have right (use I am right) | non-gradable, both positions",
       [
-        "You are right about the date.",
-        "That's not the right answer."
+        "You are right about the time of the train.",
+        "Is this the right answer?"
       ]
     ],
     [
       "adjective",
-      "most suitable for a purpose or person",
-      "typical: the right person/tool/choice for sth. NOT for: correctness of facts.",
+      "most suitable for a purpose, situation or person",
+      "typical: right for sb, the right size, the right person opposite: wrong NOT for: no common error | non-gradable, both positions",
       [
-        "She is the right person for this job.",
-        "Is this the right size for you?"
+        "This is the right size for me.",
+        "I don't think this job is right for her."
       ]
     ],
     [
       "adjective",
-      "morally acceptable or fair",
-      "typical: it is right to do sth. NOT for: practical suitability.",
+      "on the side of the body that is opposite to the left",
+      "typical: the right hand, the right side, the right arm opposite: left NOT for: no common error | non-gradable, before noun",
       [
-        "It isn't right to lie to your family.",
-        "Do you think it's right to report them?"
-      ]
-    ],
-    [
-      "adjective",
-      "on or towards the side opposite to left",
-      "typical: turn right, right hand, on the right. NOT for: correctness.",
-      [
-        "Turn right at the lights.",
-        "He writes with his right hand."
+        "He writes with his right hand.",
+        "Turn to the right side of the page."
       ]
     ],
     [
@@ -989,6 +980,398 @@
       [
         "The guard pushed him roughly out of the room.",
         "Do not handle the glasses roughly."
+      ]
+    ]
+  ],
+  "rapid": [
+    [
+      "noun",
+      "a part of a river where the current is very fast"
+    ],
+    [
+      "adjective",
+      "happening, moving or developing very quickly",
+      "typical: rapid growth, a rapid change, a rapid increase opposite: slow, gradual NOT for: a rapid car, a rapid runner (use fast; rapid is used for change and development) | gradable, both positions; forms: more/most",
+      [
+        "The city has seen rapid growth in the last ten years.",
+        "There was a rapid change in the weather."
+      ]
+    ]
+  ],
+  "rare": [
+    [
+      "adjective",
+      "not often seen, found or happening",
+      "typical: a rare bird, a rare disease, very rare opposite: common NOT for: I rare go there (use I rarely go there) | gradable, both positions; forms: rarer/rarest",
+      [
+        "This bird is very rare in Europe.",
+        "It is rare for him to be late."
+      ]
+    ],
+    [
+      "adjective",
+      "meat that is rare has been cooked for only a short time and is still red inside",
+      "typical: a rare steak, rare beef, cooked rare opposite: well done NOT for: no common error | non-gradable, both positions",
+      [
+        "I like my steak rare.",
+        "A rare steak is red in the middle."
+      ]
+    ]
+  ],
+  "rational": [
+    [
+      "noun",
+      "an integer or a fraction"
+    ],
+    [
+      "adjective",
+      "based on reasons rather than on emotions",
+      "typical: a rational decision, rational thinking, a rational explanation opposite: irrational, emotional NOT for: rationale for rational (rationale is a noun meaning 'reason') | gradable, both positions; forms: more/most",
+      [
+        "There must be a rational explanation for this.",
+        "It is not rational to be afraid of such a small spider."
+      ]
+    ],
+    [
+      "adjective",
+      "able to think calmly and sensibly",
+      "typical: a rational person, a rational being, rational behaviour opposite: irrational NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "She is a very rational person who never panics.",
+        "Humans are rational beings."
+      ]
+    ]
+  ],
+  "ready": [
+    [
+      "noun",
+      "poised for action"
+    ],
+    [
+      "adjective",
+      "prepared and able to do something now",
+      "typical: ready for sth, ready to do sth, get ready opposite: unprepared NOT for: ready to the exam (use ready for the exam) | non-gradable, after verb",
+      [
+        "Are you ready for the exam tomorrow?",
+        "I'm ready to go when you are."
+      ]
+    ],
+    [
+      "adjective",
+      "finished and available to use now",
+      "typical: ready to eat, ready to use, dinner is ready opposite: none NOT for: no common error | non-gradable, after verb",
+      [
+        "Dinner will be ready in ten minutes.",
+        "Your passport is ready to collect."
+      ]
+    ]
+  ],
+  "real": [
+    [
+      "adjective",
+      "existing and not imaginary or not false",
+      "typical: a real person, a real place, real life opposite: imaginary, fake NOT for: real (as an adverb: it is real good; use really good) | non-gradable, both positions",
+      [
+        "The story is about a real person.",
+        "Is the diamond real?"
+      ]
+    ],
+    [
+      "adjective",
+      "true or actual, and not invented, or strongly felt",
+      "typical: the real reason, real feelings, real friends opposite: false, pretended NOT for: no common error | non-gradable, before noun",
+      [
+        "What was the real reason for his decision?",
+        "She has real friends who help her."
+      ]
+    ],
+    [
+      "adverb",
+      "used as intensifiers; `real' is sometimes used informally for `really'; `rattling' is informal"
+    ]
+  ],
+  "reasonable": [
+    [
+      "adjective",
+      "fair and sensible",
+      "typical: a reasonable person, a reasonable decision, it is reasonable to do sth opposite: unreasonable NOT for: reasonable for 'reasoned' (a reasonable argument is fair, not clever) | gradable, both positions; forms: more/most",
+      [
+        "It is reasonable to ask for a refund.",
+        "She is a reasonable person who listens to others."
+      ]
+    ],
+    [
+      "adjective",
+      "fairly good, or fairly large, but not especially so",
+      "typical: a reasonable amount, a reasonable chance, a reasonable result opposite: poor, tiny NOT for: no common error | gradable, before noun; forms: more/most",
+      [
+        "There is a reasonable chance of rain tomorrow.",
+        "We had a reasonable amount of time."
+      ]
+    ],
+    [
+      "adjective",
+      "not too expensive",
+      "typical: a reasonable price, reasonable prices, quite reasonable opposite: expensive NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "The hotel has reasonable prices.",
+        "The restaurant is nice and quite reasonable."
+      ]
+    ]
+  ],
+  "reciprocal": [
+    [
+      "adjective",
+      "involving two people or groups who each do or give the same to the other (formal)",
+      "typical: a reciprocal agreement, reciprocal trust, reciprocal feelings opposite: one-sided NOT for: no common error | non-gradable, both positions (formal)",
+      [
+        "The two countries have a reciprocal agreement on travel.",
+        "Friendship needs reciprocal trust."
+      ]
+    ]
+  ],
+  "red": [
+    [
+      "noun",
+      "red color or pigment; the chromatic color resembling the hue of blood"
+    ],
+    [
+      "adjective",
+      "having the colour of blood",
+      "typical: a red dress, a red car, a red light opposite: none NOT for: no common error | gradable, both positions; forms: redder/reddest",
+      [
+        "She bought a red dress for the party.",
+        "Stop when the traffic light is red."
+      ]
+    ],
+    [
+      "adjective",
+      "having a face that has become pink or red because of embarrassment, anger or effort",
+      "typical: go red, turn red, red in the face opposite: pale, white NOT for: no common error | gradable, after verb; forms: redder/reddest",
+      [
+        "He went red when everyone laughed at him.",
+        "After the race, her face was red."
+      ]
+    ]
+  ],
+  "redundant": [
+    [
+      "adjective",
+      "if you are redundant (BrE), your employer no longer has a job for you",
+      "typical: be made redundant, redundant workers, redundant staff opposite: employed NOT for: I was redundant, I was fired for redundant (use I was made redundant) | non-gradable, after verb",
+      [
+        "Two hundred workers were made redundant last year.",
+        "He was redundant at the age of fifty."
+      ]
+    ],
+    [
+      "adjective",
+      "not necessary because something else means or does the same thing",
+      "typical: a redundant word, redundant information, redundant data opposite: necessary, essential NOT for: no common error | non-gradable, both positions",
+      [
+        "The last sentence is redundant, so you can delete it.",
+        "The old computer is redundant now."
+      ]
+    ]
+  ],
+  "regular": [
+    [
+      "adjective",
+      "happening every hour, day, week or month, usually with the same amount of time between each time",
+      "typical: regular meetings, a regular job, regular exercise opposite: irregular NOT for: regular for 'normal' (use normal, ordinary: regular means happening at equal intervals) | gradable, both positions; forms: more/most",
+      [
+        "I have regular lessons every Tuesday.",
+        "The buses are quite regular on this route."
+      ]
+    ],
+    [
+      "adjective",
+      "happening or doing something often",
+      "typical: a regular customer, a regular visitor, regular visits opposite: irregular NOT for: no common error | non-gradable, before noun",
+      [
+        "She is a regular customer at our shop.",
+        "He is a regular visitor to the library."
+      ]
+    ]
+  ],
+  "relevant": [
+    [
+      "adjective",
+      "connected with what is being discussed or done",
+      "typical: relevant to sth, relevant information, a relevant question opposite: irrelevant NOT for: relevant for sth (use relevant to sth) | gradable, both positions; forms: more/most",
+      [
+        "Please send only the information that is relevant to the case.",
+        "That is not a relevant question."
+      ]
+    ]
+  ],
+  "reliable": [
+    [
+      "adjective",
+      "able to be trusted or depended on",
+      "typical: a reliable friend, reliable information, a reliable car opposite: unreliable NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "She is a reliable worker who is never late.",
+        "This website gives reliable information about trains."
+      ]
+    ]
+  ],
+  "remote": [
+    [
+      "adjective",
+      "far from towns or other places where people live",
+      "typical: a remote village, a remote area, a remote island opposite: nearby, central NOT for: no common error | gradable, both positions; forms: remoter/remotest",
+      [
+        "They live in a remote village in the mountains.",
+        "The island is very remote."
+      ]
+    ],
+    [
+      "adjective",
+      "a chance or possibility that is remote is not very likely to happen",
+      "typical: a remote chance, a remote possibility, remote possibility of sth opposite: likely NOT for: no common error | gradable, both positions; forms: remoter/remotest",
+      [
+        "There is only a remote chance of rain tomorrow.",
+        "The possibility of winning is remote."
+      ]
+    ]
+  ],
+  "representative": [
+    [
+      "noun",
+      "a person who has been chosen to speak, vote or act for another person or a group",
+      "typical: a sales representative, a union representative, a company representative, an elected representative, a representative of NOT for: representative for a person who sells at a market stall (use seller) | countable",
+      [
+        "Each class chose a representative for the student council.",
+        "A representative of the company will call you tomorrow."
+      ]
+    ],
+    [
+      "noun",
+      "Representative: a member of the House of Representatives in the United States Congress",
+      "typical: a Democratic Representative, a Republican Representative, the Representative for Ohio, a Representative from Texas, elected Representative NOT for: Representative for a British member of parliament (use MP) | countable (AmE, usually with a capital letter)",
+      [
+        "The Representative from Ohio voted against the bill.",
+        "She is a Representative in Congress."
+      ]
+    ],
+    [
+      "adjective",
+      "typical of a particular group or thing",
+      "typical: representative of sth, a representative sample, a representative example opposite: unrepresentative, untypical NOT for: representative for sth (use representative of sth) | gradable, both positions; forms: more/most",
+      [
+        "The survey is representative of the whole country.",
+        "This painting is representative of his early work."
+      ]
+    ],
+    [
+      "adjective",
+      "a representative system of government lets people vote for others to represent them",
+      "typical: representative government, a representative democracy, a representative system opposite: none NOT for: no common error | non-gradable, before noun",
+      [
+        "Britain has a representative system of government.",
+        "A representative democracy gives citizens a vote for their leaders."
+      ]
+    ]
+  ],
+  "respective": [
+    [
+      "adjective",
+      "belonging to each of the people or things you have just mentioned, separately",
+      "typical: their respective homes, their respective roles, in their respective fields opposite: none NOT for: respective for respectful (respectful means showing respect) | non-gradable, before noun",
+      [
+        "The two sisters went to their respective rooms.",
+        "The teachers spoke about their respective subjects."
+      ]
+    ]
+  ],
+  "responsible": [
+    [
+      "adjective",
+      "in charge of something, being the cause of it, or to blame for it",
+      "typical: responsible for sth, responsible to sb, hold sb responsible opposite: none NOT for: responsible of sth, responsible from sth (use responsible for sth) | gradable, after verb; forms: more/most",
+      [
+        "Who is responsible for this mistake?",
+        "She is responsible for training new staff."
+      ]
+    ],
+    [
+      "adjective",
+      "sensible and able to make good decisions, so that other people can trust you",
+      "typical: a responsible person, responsible behaviour, a responsible attitude opposite: irresponsible NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "He is a responsible young man who always keeps his promises.",
+        "It is not responsible to drive when you are tired."
+      ]
+    ]
+  ],
+  "rich": [
+    [
+      "adjective",
+      "having a lot of money or valuable things",
+      "typical: a rich man, a rich country, rich and famous opposite: poor NOT for: no common error | gradable, both positions; forms: richer/richest",
+      [
+        "He became rich after he sold his company.",
+        "Rich people often live in big houses."
+      ]
+    ],
+    [
+      "adjective",
+      "containing a lot of something good or useful",
+      "typical: rich in sth, rich in vitamins, a rich history opposite: poor NOT for: rich of vitamins (use rich in vitamins) | gradable, both positions; forms: richer/richest",
+      [
+        "Oranges are rich in vitamin C.",
+        "The city has a rich history."
+      ]
+    ]
+  ],
+  "rigorous": [
+    [
+      "adjective",
+      "careful, thorough and exact",
+      "typical: rigorous testing, a rigorous examination, rigorous standards opposite: careless, loose NOT for: rigorous for rigid (rigid means stiff and not changing) | gradable, both positions; forms: more/most",
+      [
+        "The drug went through rigorous testing.",
+        "The school has rigorous standards."
+      ]
+    ],
+    [
+      "adjective",
+      "very strict or severe",
+      "typical: rigorous discipline, rigorous training, rigorous rules opposite: lenient NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "The soldiers had rigorous training.",
+        "He follows a rigorous diet."
+      ]
+    ]
+  ],
+  "round": [
+    [
+      "noun",
+      "a charge of ammunition for a single shot"
+    ],
+    [
+      "verb",
+      "wind around; move along a circular course"
+    ],
+    [
+      "adjective",
+      "shaped like a circle or a ball",
+      "typical: a round table, a round face, round eyes opposite: square NOT for: no common error | gradable, both positions; forms: rounder/roundest",
+      [
+        "We sat at a big round table.",
+        "The baby has a round face."
+      ]
+    ]
+  ],
+  "rude": [
+    [
+      "adjective",
+      "speaking or behaving in a way that is not polite and may offend or annoy other people",
+      "typical: rude to sb, a rude question, rude words opposite: polite NOT for: rude with sb, rude for sb (use rude to sb) | gradable, both positions; forms: ruder/rudest",
+      [
+        "It is rude to talk with your mouth full.",
+        "The waiter was very rude to us."
       ]
     ]
   ]

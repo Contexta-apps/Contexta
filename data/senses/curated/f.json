@@ -1159,7 +1159,21 @@
     ],
     [
       "adjective",
-      "acting or moving or capable of acting or moving quickly"
+      "moving or able to move quickly",
+      "typical: a fast car, a fast train, a fast runner opposite: slow NOT for: he runs fastly (use fast or quickly) | gradable, both positions; forms: faster/fastest",
+      [
+        "Our new car is very fast.",
+        "She took a fast train to Prague."
+      ]
+    ],
+    [
+      "adjective",
+      "done or happening in a short time",
+      "typical: fast service, a fast reply, fast delivery opposite: slow NOT for: no common error | gradable, both positions; forms: faster/fastest",
+      [
+        "Thank you for your fast reply.",
+        "The service in this café is fast."
+      ]
     ],
     [
       "adverb",
@@ -1269,6 +1283,378 @@
       [
         "The two plans are fundamentally different.",
         "Fundamentally, we agree on the main point."
+      ]
+    ]
+  ],
+  "fair": [
+    [
+      "noun",
+      "a traveling show; having sideshows and rides and games of skill etc."
+    ],
+    [
+      "adjective",
+      "treating everyone in a right and equal way, or seeming reasonable and acceptable",
+      "typical: fair to sb, a fair decision, a fair price opposite: unfair NOT for: a fare decision, a fare price (spelling: fair) | gradable, both positions; forms: fairer/fairest",
+      [
+        "The teacher is fair to all the students.",
+        "That seems like a fair price for the book."
+      ]
+    ],
+    [
+      "adjective",
+      "having a very light colour, used about hair or skin",
+      "typical: fair hair, fair skin opposite: dark NOT for: no common error | non-gradable, both positions",
+      [
+        "She has fair hair and blue eyes.",
+        "People with fair skin burn easily in the sun."
+      ]
+    ]
+  ],
+  "famous": [
+    [
+      "adjective",
+      "known about by a lot of people in many places",
+      "typical: famous for sth, a famous singer, a famous painting opposite: unknown NOT for: famous from sth, famous with sth (use famous for sth) | gradable, both positions; forms: more/most",
+      [
+        "The city is famous for its old bridge.",
+        "She became famous after her first film."
+      ]
+    ]
+  ],
+  "favourite": [
+    [
+      "noun",
+      "a competitor thought likely to win"
+    ],
+    [
+      "noun",
+      "a special loved one"
+    ],
+    [
+      "noun",
+      "something regarded with special favor or liking"
+    ],
+    [
+      "adjective",
+      "liked more than all others of the same kind",
+      "typical: favourite colour, favourite food, favourite singer opposite: none NOT for: the most favourite, more favourite (favourite is already the highest degree) | non-gradable, before noun",
+      [
+        "My favourite colour is green.",
+        "What is your favourite song?"
+      ]
+    ]
+  ],
+  "financial": [
+    [
+      "adjective",
+      "relating to money, banks and the way people or companies manage money",
+      "typical: financial problems, financial support, a financial crisis opposite: none NOT for: finance problems, finance support (use financial problems, financial support) | non-gradable, before noun",
+      [
+        "The family has serious financial problems.",
+        "Students can get financial support from the university."
+      ]
+    ]
+  ],
+  "fine": [
+    [
+      "adjective",
+      "satisfactory or acceptable, or in good health",
+      "typical: fine with sb, that's fine, I'm fine opposite: bad, unacceptable NOT for: no common error | non-gradable, after verb (spoken)",
+      [
+        "'Is Friday OK for you?' 'Yes, that's fine.'",
+        "I had a cold last week, but I'm fine now."
+      ]
+    ],
+    [
+      "adjective",
+      "about weather that is bright and not raining",
+      "typical: a fine day, fine weather opposite: wet, rainy NOT for: no common error | gradable, both positions; forms: finer/finest",
+      [
+        "It was a fine day, so we went to the beach.",
+        "The weather will be fine tomorrow."
+      ]
+    ],
+    [
+      "adverb",
+      "an expression of agreement normally occurring at the beginning of a sentence"
+    ]
+  ],
+  "fit": [
+    [
+      "verb",
+      "if a piece of clothing fits you, it is the right size for your body",
+      "typical: clothes, shoes fitting NOT for: looking attractive on someone",
+      [
+        "His clothes did not fit him very well.",
+        "The jacket's fine, but the trousers don't fit."
+      ]
+    ],
+    [
+      "verb",
+      "to try a piece of clothing on someone to see if it is the right size, or to make sure a special piece of equipment is right for someone",
+      "typical: be fitted for a suit, with a hearing aid NOT for: clothes simply being the right size",
+      [
+        "I'm being fitted for a new suit tomorrow.",
+        "He may need to be fitted with a hearing aid."
+      ]
+    ],
+    [
+      "verb",
+      "if something fits in a place, it is the right size or shape to go there",
+      "typical: a key fitting a lock, a cover fitting a frame NOT for: having enough space",
+      [
+        "I couldn't find a key which fitted the lock.",
+        "The plastic cover fits neatly over the frame."
+      ]
+    ],
+    [
+      "verb",
+      "if something fits into a place, there is enough space for it",
+      "typical: fit into a car, a room, a suitcase NOT for: being the right shape",
+      [
+        "I don't think we'll be able to fit any more people into the car.",
+        "We should be able to fit one more in."
+      ]
+    ],
+    [
+      "verb",
+      "to put a piece of equipment or a new part onto a machine so that it is ready to be used",
+      "typical: fit a lock, a part, a device NOT for: clothes fitting",
+      [
+        "I need to fit a lock on the door.",
+        "The windows are all fitted with security locks."
+      ]
+    ],
+    [
+      "verb",
+      "if something fits another thing, it is similar to it or suitable for it",
+      "typical: fit a description, a theory, a pattern NOT for: physical size",
+      [
+        "The punishment should fit the crime.",
+        "Police said the car fits the description of the stolen vehicle."
+      ]
+    ],
+    [
+      "adjective",
+      "strong and healthy, especially because you exercise regularly",
+      "typical: keep fit, get fit, fit and healthy opposite: unfit NOT for: no common error | gradable, both positions; forms: fitter/fittest",
+      [
+        "She runs every day to keep fit.",
+        "My grandfather is very fit for his age."
+      ]
+    ],
+    [
+      "adjective",
+      "suitable or good enough for something",
+      "typical: fit for sth, fit to do sth, not fit to drive opposite: unfit NOT for: fit with sth (use fit for sth) | gradable, after verb; forms: fitter/fittest",
+      [
+        "The water is not fit to drink.",
+        "This room is not fit for guests."
+      ]
+    ]
+  ],
+  "flat": [
+    [
+      "noun",
+      "a level tract of land"
+    ],
+    [
+      "adjective",
+      "smooth and level, without raised or hollow areas",
+      "typical: a flat surface, flat land, a flat roof opposite: uneven, hilly NOT for: no common error | gradable, both positions; forms: flatter/flattest",
+      [
+        "The table has a flat surface.",
+        "The land around here is very flat."
+      ]
+    ],
+    [
+      "adjective",
+      "about a tyre or ball that has no air, or not enough air, in it",
+      "typical: a flat tyre, a flat ball opposite: none NOT for: no common error | non-gradable, both positions",
+      [
+        "I had a flat tyre on the way to work.",
+        "The ball is flat, so we can't play."
+      ]
+    ]
+  ],
+  "flexible": [
+    [
+      "adjective",
+      "able to change or be changed easily to suit a new situation",
+      "typical: flexible about sth, flexible working hours, a flexible approach opposite: inflexible, rigid NOT for: flexible for sth, flexible to sth (use flexible about sth) | gradable, both positions; forms: more/most",
+      [
+        "My boss is flexible about working hours.",
+        "We need a more flexible approach to this problem."
+      ]
+    ],
+    [
+      "adjective",
+      "able to bend easily without breaking",
+      "typical: a flexible material, a flexible pipe, flexible plastic opposite: rigid, stiff NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "The cable is thin and flexible.",
+        "Yoga makes your body more flexible."
+      ]
+    ]
+  ],
+  "foreign": [
+    [
+      "adjective",
+      "from or relating to a country that is not your own",
+      "typical: a foreign language, a foreign country, a foreign visitor opposite: local, native NOT for: a foreign (as a noun; use a foreigner) | non-gradable, both positions",
+      [
+        "She speaks three foreign languages.",
+        "Many foreign students study at our university."
+      ]
+    ],
+    [
+      "adjective",
+      "involving or dealing with other countries",
+      "typical: foreign policy, foreign trade, a foreign minister opposite: domestic NOT for: no common error | non-gradable, before noun",
+      [
+        "The foreign minister visited Prague yesterday.",
+        "Foreign trade is important for small countries."
+      ]
+    ]
+  ],
+  "formal": [
+    [
+      "adjective",
+      "made or done officially or publicly",
+      "typical: a formal complaint, a formal agreement, a formal request opposite: informal NOT for: no common error | non-gradable, before noun",
+      [
+        "She made a formal complaint to the manager.",
+        "The two countries signed a formal agreement."
+      ]
+    ],
+    [
+      "adjective",
+      "polite, serious and suitable for official or important situations",
+      "typical: formal language, a formal letter, formal clothes opposite: informal, casual NOT for: unformal for informal (use informal) | gradable, both positions; forms: more/most",
+      [
+        "You should use formal language in a job application.",
+        "It was a formal dinner, so we wore suits."
+      ]
+    ]
+  ],
+  "fortunate": [
+    [
+      "adjective",
+      "having something good happen to you, or being in a good situation",
+      "typical: fortunate to do sth, fortunate that, fortunate enough opposite: unfortunate, unlucky NOT for: I have fortunate (use I am fortunate) | gradable, both positions; forms: more/most",
+      [
+        "We were fortunate to find a free table.",
+        "You are fortunate that you have such a good family."
+      ]
+    ]
+  ],
+  "free": [
+    [
+      "verb",
+      "grant freedom to; free from confinement"
+    ],
+    [
+      "adjective",
+      "not costing any money",
+      "typical: a free ticket, free Wi-Fi, free entry opposite: paid NOT for: no common error | non-gradable, both positions",
+      [
+        "The museum is free on Sundays.",
+        "He gave me a free ticket to the concert."
+      ]
+    ],
+    [
+      "adjective",
+      "not busy, or not being used by anyone",
+      "typical: free time, free this evening, a free table opposite: busy NOT for: no common error | non-gradable, both positions",
+      [
+        "Are you free on Friday evening?",
+        "Is this seat free?"
+      ]
+    ]
+  ],
+  "fresh": [
+    [
+      "adjective",
+      "about food or flowers that have been produced or picked recently, and have not been frozen or put into cans",
+      "typical: fresh bread, fresh fruit, fresh vegetables opposite: stale, frozen NOT for: no common error | gradable, both positions; forms: fresher/freshest",
+      [
+        "We buy fresh bread every morning.",
+        "The fish is fresh, because it was caught today."
+      ]
+    ],
+    [
+      "adjective",
+      "new, or clean and different from the one before; also used about air that is clean and cool",
+      "typical: fresh air, a fresh start, a fresh sheet of paper opposite: stale, old NOT for: no common error | gradable, both positions; forms: fresher/freshest",
+      [
+        "Let's open the window and get some fresh air.",
+        "He took a fresh sheet of paper and started again."
+      ]
+    ]
+  ],
+  "friendly": [
+    [
+      "noun",
+      "troops belonging to or allied with your own military forces"
+    ],
+    [
+      "adjective",
+      "behaving towards other people in a way that shows you like them and are ready to talk to them or help them",
+      "typical: friendly to/towards sb, a friendly smile, a friendly person opposite: unfriendly, hostile NOT for: friendly for sb (use friendly to sb), speak friendly (use in a friendly way) | gradable, both positions; forms: friendlier/friendliest",
+      [
+        "Our new neighbours are very friendly to us.",
+        "She gave me a friendly smile when I came in."
+      ]
+    ]
+  ],
+  "full": [
+    [
+      "adjective",
+      "containing as much or as many things or people as possible, so that there is no space left",
+      "typical: full of sth, a full bus, a full glass opposite: empty NOT for: full from sth, full with sth (use full of sth) | gradable, both positions; forms: fuller/fullest",
+      [
+        "The bus was full, so we had to wait for the next one.",
+        "The kitchen is full of smoke."
+      ]
+    ],
+    [
+      "adjective",
+      "complete, with all the parts or details",
+      "typical: a full name, a full list, full details opposite: partial NOT for: no common error | non-gradable, before noun",
+      [
+        "Please write your full name on the form.",
+        "The teacher gave us a full list of the books."
+      ]
+    ]
+  ],
+  "fundamental": [
+    [
+      "adjective",
+      "relating to the most basic and important parts of something, and very necessary",
+      "typical: a fundamental change, fundamental rights, a fundamental difference opposite: minor, secondary NOT for: fundamental for sth (use fundamental to sth) | gradable, both positions; forms: more/most",
+      [
+        "Education is a fundamental right.",
+        "There is a fundamental difference between the two ideas."
+      ]
+    ]
+  ],
+  "funny": [
+    [
+      "adjective",
+      "making you laugh",
+      "typical: a funny story, a funny joke, a funny film opposite: serious, sad NOT for: funny meaning enjoyable (use fun: The party was fun) | gradable, both positions; forms: funnier/funniest",
+      [
+        "He told us a funny story about his dog.",
+        "That film was really funny."
+      ]
+    ],
+    [
+      "adjective",
+      "strange or unusual and difficult to explain",
+      "typical: a funny noise, a funny smell, it's funny that opposite: normal NOT for: no common error | gradable, both positions; forms: funnier/funniest",
+      [
+        "There is a funny smell in the kitchen.",
+        "It's funny that nobody saw him leave."
       ]
     ]
   ]

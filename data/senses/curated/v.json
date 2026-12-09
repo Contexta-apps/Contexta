@@ -77,5 +77,129 @@
         "He was visibly angry after the meeting."
       ]
     ]
+  ],
+  "valid": [
+    [
+      "adjective",
+      "legally or officially acceptable",
+      "typical: a valid ticket, a valid passport, valid for one year opposite: invalid, expired NOT for: valid to one year (use valid for one year) | non-gradable, both positions",
+      [
+        "Your passport must be valid for six months.",
+        "The ticket is valid for one month."
+      ]
+    ],
+    [
+      "adjective",
+      "a valid reason or argument is based on what is reasonable or sensible",
+      "typical: a valid reason, a valid point, a valid argument opposite: invalid, weak NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "She made a valid point about the cost.",
+        "That is a valid reason for staying at home."
+      ]
+    ]
+  ],
+  "valuable": [
+    [
+      "noun",
+      "something of value"
+    ],
+    [
+      "adjective",
+      "worth a lot of money",
+      "typical: valuable jewellery, a valuable painting, valuable objects opposite: worthless NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "She keeps her valuable jewellery in a safe.",
+        "The painting is extremely valuable."
+      ]
+    ],
+    [
+      "adjective",
+      "very useful because it helps you to do something",
+      "typical: valuable advice, valuable help, a valuable lesson opposite: useless NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "Thank you for your valuable advice.",
+        "The trip was a valuable experience for the students."
+      ]
+    ]
+  ],
+  "various": [
+    [
+      "adjective",
+      "several different types of the same thing",
+      "typical: various reasons, various kinds, in various ways opposite: none NOT for: a various idea, various thing (use various ideas, various things) | non-gradable, before noun",
+      [
+        "We talked about various subjects.",
+        "There are various ways to solve this problem."
+      ]
+    ]
+  ],
+  "viable": [
+    [
+      "adjective",
+      "a viable idea, plan or method can work successfully",
+      "typical: a viable option, a viable alternative, a viable plan opposite: unworkable, impractical NOT for: viable for visible (visible means able to be seen) | gradable, both positions; forms: more/most",
+      [
+        "We need a viable alternative to the old system.",
+        "The plan is not economically viable."
+      ]
+    ],
+    [
+      "adjective",
+      "able to continue to live or to develop into a living thing (technical)",
+      "typical: a viable seed, a viable embryo, not viable opposite: non-viable NOT for: no common error | non-gradable, both positions",
+      [
+        "The seeds are no longer viable after ten years.",
+        "The baby was born early but is viable."
+      ]
+    ]
+  ],
+  "visible": [
+    [
+      "adjective",
+      "able to be seen",
+      "typical: visible from sth, clearly visible, visible to the naked eye opposite: invisible, hidden NOT for: visible for sb (use visible to sb) | gradable, both positions; forms: more/most",
+      [
+        "The mountains are visible from my window.",
+        "The stars are not visible in the city."
+      ]
+    ],
+    [
+      "adjective",
+      "great enough to be noticed",
+      "typical: a visible improvement, a visible change, visible signs opposite: slight, hidden NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "There has been a visible improvement in his work.",
+        "She showed visible signs of tiredness."
+      ]
+    ]
+  ],
+  "vital": [
+    [
+      "adjective",
+      "extremely important and necessary for something to succeed or exist",
+      "typical: vital to sth, a vital role, it is vital that opposite: unimportant, trivial NOT for: vital for do sth (use vital to do sth) | non-gradable, both positions",
+      [
+        "It is vital to keep your passport safe.",
+        "Teachers play a vital role in education."
+      ]
+    ],
+    [
+      "adjective",
+      "full of energy in an exciting and attractive way",
+      "typical: a vital person, a vital style, a vital performance opposite: lifeless NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "She is a vital woman who loves life.",
+        "The dancer gave a vital performance."
+      ]
+    ],
+    [
+      "adjective",
+      "necessary to keep you alive",
+      "typical: vital organs, vital for life, vital functions opposite: none NOT for: no common error | non-gradable, before noun",
+      [
+        "The heart is a vital organ.",
+        "Water is vital for all living things."
+      ]
+    ]
   ]
 }

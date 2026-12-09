@@ -2385,5 +2385,191 @@
         "The weather was typically cold for January."
       ]
     ]
+  ],
+  "tall": [
+    [
+      "noun",
+      "a garment size for a tall person"
+    ],
+    [
+      "adjective",
+      "greater in height than most people or things of the same kind",
+      "typical: a tall man, a tall building, tall trees opposite: short NOT for: a tall mountain (use a high mountain) | gradable, both positions; forms: taller/tallest",
+      [
+        "My father is very tall.",
+        "This is the tallest building in the city."
+      ]
+    ],
+    [
+      "adjective",
+      "used for giving the height of a person or thing",
+      "typical: six feet tall, two metres tall, how tall opposite: none NOT for: no common error | non-gradable, after verb",
+      [
+        "How tall is your brother?",
+        "The tree is ten metres tall."
+      ]
+    ]
+  ],
+  "technical": [
+    [
+      "adjective",
+      "connected with knowledge of how machines work, or with the practical use of science",
+      "typical: technical skills, technical equipment, a technical problem opposite: none NOT for: technic problems, technic skills (use technical problems, technical skills) | non-gradable, before noun",
+      [
+        "He has good technical skills.",
+        "We had a technical problem with the projector."
+      ]
+    ],
+    [
+      "adjective",
+      "technical language uses words that are difficult for most people to understand",
+      "typical: technical language, technical terms, too technical opposite: simple, plain NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "The instructions are too technical for me.",
+        "Doctors often use technical terms."
+      ]
+    ]
+  ],
+  "tentative": [
+    [
+      "adjective",
+      "not definite or certain, because you may want to change things",
+      "typical: a tentative plan, a tentative agreement, tentative conclusions opposite: definite, firm NOT for: tentative for tempting (tempting means attractive and making you want it) | gradable, both positions; forms: more/most",
+      [
+        "We made a tentative arrangement to meet on Friday.",
+        "The scientists reached only tentative conclusions."
+      ]
+    ],
+    [
+      "adjective",
+      "done without confidence, in a hesitant way",
+      "typical: a tentative smile, tentative steps, a tentative attempt opposite: confident NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "She gave a tentative smile.",
+        "He made a tentative suggestion."
+      ]
+    ]
+  ],
+  "terrible": [
+    [
+      "adjective",
+      "extremely bad or unpleasant",
+      "typical: terrible weather, a terrible mistake, feel terrible opposite: wonderful, excellent NOT for: very terrible (use really terrible; terrible is already very strong) | gradable, both positions; forms: more/most",
+      [
+        "The weather was terrible all week.",
+        "I feel terrible about what I said."
+      ]
+    ],
+    [
+      "adjective",
+      "extremely severe, causing harm or damage",
+      "typical: a terrible accident, a terrible fire, a terrible storm opposite: minor, slight NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "There was a terrible accident on the motorway.",
+        "The earthquake caused terrible damage."
+      ]
+    ]
+  ],
+  "theoretical": [
+    [
+      "adjective",
+      "based on ideas and theories rather than on practical experience",
+      "typical: theoretical research, a theoretical framework, theoretical knowledge opposite: practical, applied NOT for: theory knowledge, theory research (use theoretical knowledge; theory is a noun) | gradable, both positions; forms: more/most",
+      [
+        "She has a lot of theoretical knowledge but little experience.",
+        "The course is more theoretical than practical."
+      ]
+    ],
+    [
+      "adjective",
+      "possible in theory, but unlikely to happen in real life",
+      "typical: a theoretical chance, a theoretical possibility, a theoretical right opposite: real, practical NOT for: no common error | non-gradable, before noun",
+      [
+        "There is a theoretical chance of infection, but it is very small.",
+        "Students have the theoretical right to choose any school."
+      ]
+    ]
+  ],
+  "thin": [
+    [
+      "adjective",
+      "having only a small distance between the two opposite sides",
+      "typical: thin paper, a thin slice, a thin layer opposite: thick NOT for: no common error | gradable, both positions; forms: thinner/thinnest",
+      [
+        "Cut the bread into thin slices.",
+        "The walls in this flat are very thin."
+      ]
+    ],
+    [
+      "adjective",
+      "having little fat on the body",
+      "typical: thin arms, tall and thin, thin legs opposite: fat NOT for: no common error | gradable, both positions; forms: thinner/thinnest",
+      [
+        "He is tall and thin, with long arms.",
+        "She has become thinner since her illness."
+      ]
+    ]
+  ],
+  "thirsty": [
+    [
+      "adjective",
+      "feeling that you want or need a drink",
+      "typical: feel thirsty, get thirsty, thirsty after sth opposite: none NOT for: I have thirsty (use I am thirsty) | gradable, both positions; forms: thirstier/thirstiest",
+      [
+        "I'm very thirsty after the long walk.",
+        "The thirsty children drank all the water."
+      ]
+    ]
+  ],
+  "traditional": [
+    [
+      "adjective",
+      "being part of the traditions of a country or group of people",
+      "typical: traditional food, traditional music, a traditional costume opposite: modern NOT for: tradition food, tradition music (use traditional food, traditional music) | gradable, both positions; forms: more/most",
+      [
+        "We eat traditional food at Christmas.",
+        "She wore a traditional costume at the festival."
+      ]
+    ],
+    [
+      "adjective",
+      "following ideas and methods that have existed for a long time",
+      "typical: traditional methods, traditional values, a traditional family opposite: modern, progressive NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "My grandparents have very traditional values.",
+        "The farmer uses traditional methods."
+      ]
+    ]
+  ],
+  "true": [
+    [
+      "adjective",
+      "based on facts and not false",
+      "typical: true of sth, a true story, it's true that opposite: false NOT for: say the true (use say the truth) | non-gradable, both positions",
+      [
+        "Is it true that you are moving to Prague?",
+        "This film is based on a true story."
+      ]
+    ],
+    [
+      "adjective",
+      "real, and not pretended",
+      "typical: a true friend, true love, the true meaning opposite: false, fake NOT for: no common error | non-gradable, before noun",
+      [
+        "She is a true friend, and I trust her.",
+        "What is the true meaning of this word?"
+      ]
+    ]
+  ],
+  "typical": [
+    [
+      "adjective",
+      "having the usual features of a particular type of person or thing, or behaving in the way you expect",
+      "typical: typical of sb/sth, a typical example, a typical day opposite: unusual, untypical NOT for: typical for sb (use typical of sb) | gradable, both positions; forms: more/most",
+      [
+        "It was typical of him to forget my birthday.",
+        "This is a typical English breakfast."
+      ]
+    ]
   ]
 }

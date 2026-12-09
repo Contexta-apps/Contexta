@@ -527,5 +527,401 @@
         "The two problems are intrinsically linked."
       ]
     ]
+  ],
+  "ideal": [
+    [
+      "noun",
+      "the idea of something that is perfect; something that one hopes to attain"
+    ],
+    [
+      "noun",
+      "model of excellence or perfection of a kind; one having no equal"
+    ],
+    [
+      "adjective",
+      "the best or most suitable that something could be",
+      "typical: ideal for sth, an ideal place, ideal conditions opposite: unsuitable NOT for: ideal for to do sth (use ideal for doing sth) | non-gradable, both positions",
+      [
+        "This is an ideal place for a picnic.",
+        "The weather was ideal for sailing."
+      ]
+    ],
+    [
+      "adjective",
+      "imagined as perfect, though it may not really exist",
+      "typical: an ideal world, an ideal job, the ideal partner opposite: real, realistic NOT for: no common error | non-gradable, before noun",
+      [
+        "In an ideal world, nobody would be hungry.",
+        "He is looking for his ideal job."
+      ]
+    ]
+  ],
+  "ill": [
+    [
+      "adjective",
+      "suffering from a disease, or not feeling well",
+      "typical: ill with sth, to be ill, to fall ill opposite: well, healthy NOT for: an ill child (use a sick child; ill is used after a verb) | gradable, after verb; forms: worse/worst",
+      [
+        "I stayed at home because I was ill.",
+        "She has been ill with flu all week."
+      ]
+    ],
+    [
+      "adverb",
+      "(`ill' is often used as a combining form) in a poor or improper or unsatisfactory manner; not well"
+    ]
+  ],
+  "implicit": [
+    [
+      "adjective",
+      "suggested or understood without being stated directly",
+      "typical: implicit criticism, an implicit agreement, implicit in sth opposite: explicit NOT for: implicit to sth (use implicit in sth) | non-gradable, both positions",
+      [
+        "There was implicit criticism in his words.",
+        "An implicit agreement existed between the two sides."
+      ]
+    ],
+    [
+      "adjective",
+      "complete and containing no doubts",
+      "typical: implicit trust, implicit faith, implicit obedience opposite: doubtful NOT for: no common error | non-gradable, before noun",
+      [
+        "She has implicit trust in her doctor.",
+        "He showed implicit faith in his team."
+      ]
+    ]
+  ],
+  "important": [
+    [
+      "adjective",
+      "having a big effect or influence on people's lives or on future events",
+      "typical: important to do sth, important for sb, an important decision opposite: unimportant, minor NOT for: important for do sth (use important to do sth) | gradable, both positions; forms: more/most",
+      [
+        "It is important to drink enough water.",
+        "She made an important decision about her job."
+      ]
+    ],
+    [
+      "adjective",
+      "an important person has a lot of power or influence",
+      "typical: an important person, an important man, an important guest opposite: unimportant NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "The mayor is an important person in our town.",
+        "He is one of the most important people in the company."
+      ]
+    ]
+  ],
+  "impressive": [
+    [
+      "adjective",
+      "making you admire someone or something because it is very good, big or skilful",
+      "typical: an impressive performance, impressive results, an impressive building opposite: unimpressive, poor NOT for: I was very impressive by the film (use impressed when it is your feeling) | gradable, both positions; forms: more/most",
+      [
+        "The team gave an impressive performance.",
+        "The results were very impressive."
+      ]
+    ]
+  ],
+  "independent": [
+    [
+      "noun",
+      "a neutral or uncommitted person (especially in politics)"
+    ],
+    [
+      "adjective",
+      "not controlled or ruled by someone or something else",
+      "typical: independent of sb/sth, an independent country, an independent company opposite: dependent NOT for: independent from sth (use independent of sth) | non-gradable, both positions",
+      [
+        "The country became independent in 1993.",
+        "The school is independent of the government."
+      ]
+    ],
+    [
+      "adjective",
+      "able to live and make decisions without help from other people",
+      "typical: financially independent, an independent person, become independent opposite: dependent NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "She is a very independent child.",
+        "Moving to another city made him more independent."
+      ]
+    ]
+  ],
+  "individual": [
+    [
+      "noun",
+      "one person, thought of as separate from the group or society that they live in",
+      "typical: the rights of the individual, private individuals, each individual, a talented individual, individuals and groups NOT for: individual for a whole group of people (use group) | countable",
+      [
+        "The rights of the individual are important in a free society.",
+        "Each individual in the team has a different job."
+      ]
+    ],
+    [
+      "noun",
+      "a person of a particular kind, especially someone who is unusual in some way",
+      "typical: a strange individual, a dangerous individual, an odd individual, a cheerful individual, a wealthy individual NOT for: individual for a polite way to talk about a person you know well (use man, woman or name) | countable",
+      [
+        "A strange-looking individual was standing outside the shop.",
+        "She is a very independent individual."
+      ]
+    ],
+    [
+      "adjective",
+      "considered separately from others in a group, or intended for one person only",
+      "typical: each individual student, individual needs, individual attention opposite: collective, general NOT for: no common error | non-gradable, before noun",
+      [
+        "The teacher gives individual attention to every student.",
+        "Each individual case is different."
+      ]
+    ],
+    [
+      "adjective",
+      "different from anyone else's, and showing your own style",
+      "typical: an individual style, an individual way of doing sth, individual taste opposite: ordinary, typical NOT for: no common error | gradable, before noun; forms: more/most",
+      [
+        "She has a very individual style of dressing.",
+        "He found an individual way to solve the problem."
+      ]
+    ]
+  ],
+  "industrial": [
+    [
+      "adjective",
+      "relating to industry or the people who work in it",
+      "typical: industrial production, an industrial worker, industrial waste opposite: agricultural NOT for: industrious for industrial (industrious means hard-working) | non-gradable, before noun",
+      [
+        "The factory dumps industrial waste into the river.",
+        "Industrial production fell last year."
+      ]
+    ],
+    [
+      "adjective",
+      "having many industries",
+      "typical: an industrial country, an industrial area, an industrial city opposite: rural NOT for: no common error | non-gradable, before noun",
+      [
+        "Germany is a highly industrial country.",
+        "He grew up in an industrial city in the north."
+      ]
+    ]
+  ],
+  "inevitable": [
+    [
+      "noun",
+      "an unavoidable event"
+    ],
+    [
+      "adjective",
+      "certain to happen and impossible to avoid",
+      "typical: an inevitable result, an inevitable consequence, it is inevitable that opposite: avoidable NOT for: very inevitable, more inevitable (inevitable is already absolute; use almost inevitable) | non-gradable, both positions",
+      [
+        "It was inevitable that prices would rise.",
+        "Delays are an inevitable result of the heavy snow."
+      ]
+    ]
+  ],
+  "informal": [
+    [
+      "adjective",
+      "relaxed and friendly, without strict rules of behaviour",
+      "typical: an informal meeting, an informal chat, an informal atmosphere opposite: formal NOT for: unformal for informal (use informal) | gradable, both positions; forms: more/most",
+      [
+        "We had an informal meeting in the cafe.",
+        "The party was very informal."
+      ]
+    ],
+    [
+      "adjective",
+      "suitable for ordinary conversation or everyday situations, in language or clothes",
+      "typical: informal language, informal clothes, an informal email opposite: formal NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "You can wear informal clothes to work on Fridays.",
+        "He wrote an informal email to his friend."
+      ]
+    ]
+  ],
+  "inherent": [
+    [
+      "adjective",
+      "existing as a natural and permanent part of something (formal)",
+      "typical: inherent in sth, an inherent risk, an inherent weakness opposite: acquired, external NOT for: inherent to sth (use inherent in sth) | non-gradable, both positions (formal)",
+      [
+        "There are inherent risks in any kind of sport.",
+        "Some weakness is inherent in the design."
+      ]
+    ]
+  ],
+  "initial": [
+    [
+      "noun",
+      "the first letter of a word (especially a person's name)"
+    ],
+    [
+      "verb",
+      "mark with one's initials"
+    ],
+    [
+      "adjective",
+      "happening at the beginning, or first",
+      "typical: the initial stage, an initial reaction, initial costs opposite: final NOT for: no common error | non-gradable, before noun",
+      [
+        "My initial reaction was surprise.",
+        "The initial costs of the project were high."
+      ]
+    ]
+  ],
+  "inner": [
+    [
+      "adjective",
+      "on the inside, or close to the centre of something",
+      "typical: an inner room, the inner city, the inner ear opposite: outer NOT for: no common error | non-gradable, before noun",
+      [
+        "The inner rooms of the castle were very dark.",
+        "He lives in the inner city."
+      ]
+    ],
+    [
+      "adjective",
+      "inner feelings are ones you feel strongly but do not always show to other people",
+      "typical: inner peace, inner strength, inner feelings opposite: outer NOT for: no common error | non-gradable, before noun",
+      [
+        "Yoga helps me find inner peace.",
+        "She has great inner strength."
+      ]
+    ]
+  ],
+  "innovative": [
+    [
+      "adjective",
+      "new, different and better than what existed before",
+      "typical: an innovative idea, an innovative approach, an innovative design opposite: traditional, conventional NOT for: innovation idea, innovation design (use innovative idea; innovation is a noun) | gradable, both positions; forms: more/most",
+      [
+        "The school uses an innovative approach to teaching languages.",
+        "The design is very innovative."
+      ]
+    ],
+    [
+      "adjective",
+      "using clever new ideas and methods",
+      "typical: an innovative company, an innovative designer, an innovative team opposite: old-fashioned NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "She works for an innovative software company.",
+        "He is one of the most innovative artists of his time."
+      ]
+    ]
+  ],
+  "insufficient": [
+    [
+      "adjective",
+      "not enough for a particular purpose (formal)",
+      "typical: insufficient evidence, insufficient funds, insufficient for sth opposite: sufficient, adequate NOT for: insuficient (spelling: insufficient) | non-gradable, both positions (formal)",
+      [
+        "There was insufficient evidence to prove his guilt.",
+        "The money is insufficient for the repairs."
+      ]
+    ]
+  ],
+  "integral": [
+    [
+      "noun",
+      "the result of a mathematical integration; F(x) is the integral of f(x) if dF/dx = f(x)"
+    ],
+    [
+      "adjective",
+      "forming a necessary part of something",
+      "typical: an integral part of sth, integral to sth, an integral element opposite: separate, optional NOT for: integral for sth (use integral to sth) | non-gradable, both positions",
+      [
+        "Music is an integral part of our culture.",
+        "Trust is integral to any good relationship."
+      ]
+    ],
+    [
+      "adjective",
+      "provided as a part of something, rather than being separate (BrE)",
+      "typical: an integral garage, an integral lock, integral storage opposite: separate NOT for: no common error | non-gradable, before noun",
+      [
+        "The house has an integral garage.",
+        "The cupboard has an integral light."
+      ]
+    ]
+  ],
+  "intellectual": [
+    [
+      "noun",
+      "a person who uses the mind creatively"
+    ],
+    [
+      "adjective",
+      "relating to the ability to think and understand ideas, rather than to feelings or the body",
+      "typical: intellectual development, an intellectual challenge, intellectual ability opposite: physical, manual NOT for: intellectual for intelligent (intelligent means clever; intellectual means connected with the mind and ideas) | gradable, both positions; forms: more/most",
+      [
+        "The book offers an intellectual challenge.",
+        "Children need intellectual development as well as exercise."
+      ]
+    ]
+  ],
+  "intelligent": [
+    [
+      "adjective",
+      "having a high level of mental ability and good at understanding ideas",
+      "typical: an intelligent child, an intelligent person, highly intelligent opposite: stupid, foolish NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "She is an intelligent girl who learns quickly.",
+        "Dolphins are very intelligent animals."
+      ]
+    ],
+    [
+      "adjective",
+      "showing that you have thought carefully about something",
+      "typical: an intelligent question, an intelligent comment, an intelligent answer opposite: stupid, foolish NOT for: no common error | gradable, both positions; forms: more/most",
+      [
+        "He asked an intelligent question about the project.",
+        "That was a very intelligent decision."
+      ]
+    ]
+  ],
+  "interesting": [
+    [
+      "verb",
+      "excite the curiosity of; engage the interest of"
+    ],
+    [
+      "verb",
+      "be on the mind of"
+    ],
+    [
+      "adjective",
+      "making you want to know more, or to pay attention",
+      "typical: interesting to do sth, interesting that, an interesting idea opposite: boring, dull NOT for: I am interesting in music (use interested in), an interested book (use interesting) | gradable, both positions; forms: more/most",
+      [
+        "It was interesting to meet your family.",
+        "The teacher told us an interesting story."
+      ]
+    ]
+  ],
+  "international": [
+    [
+      "noun",
+      "any of several international socialist organizations"
+    ],
+    [
+      "adjective",
+      "relating to or involving more than one nation",
+      "typical: an international airport, an international company, international news opposite: local, national NOT for: no common error | non-gradable, before noun",
+      [
+        "Prague has an international airport.",
+        "She works for an international company."
+      ]
+    ]
+  ],
+  "intrinsic": [
+    [
+      "adjective",
+      "belonging to the true nature of something, and not coming from outside",
+      "typical: intrinsic value, intrinsic motivation, intrinsic to sth opposite: extrinsic, external NOT for: intrinsic for sth (use intrinsic to sth) | non-gradable, both positions",
+      [
+        "The painting has little intrinsic value, but it is very old.",
+        "Curiosity is intrinsic to human nature."
+      ]
+    ]
   ]
 }

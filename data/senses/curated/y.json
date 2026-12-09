@@ -71,5 +71,39 @@
         "Yesterday, it rained all day."
       ]
     ]
+  ],
+  "yellow": [
+    [
+      "noun",
+      "yellow color or pigment; the chromatic color resembling the hue of sunflowers or ripe lemons"
+    ],
+    [
+      "verb",
+      "turn yellow"
+    ],
+    [
+      "adjective",
+      "having the colour of a lemon or the middle part of an egg",
+      "typical: a yellow flower, a yellow shirt, bright yellow opposite: none NOT for: no common error | non-gradable, both positions",
+      [
+        "She picked a yellow flower from the garden.",
+        "The walls in my room are bright yellow."
+      ]
+    ]
+  ],
+  "young": [
+    [
+      "noun",
+      "any immature animal"
+    ],
+    [
+      "adjective",
+      "having lived or existed for only a short time",
+      "typical: a young man, young children, young people opposite: old NOT for: more young (use younger) | gradable, both positions; forms: younger/youngest",
+      [
+        "She is too young to drive a car.",
+        "My younger sister is still at school."
+      ]
+    ]
   ]
 }
