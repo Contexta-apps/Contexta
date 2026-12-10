@@ -201,5 +201,38 @@
         "Water is vital for all living things."
       ]
     ]
+  ],
+  "validate a theory": [
+    [
+      "collocation",
+      "to prove that a theory is correct",
+      "also: disprove a theory, test a theory, confirm a theory NOT for: approve a theory, make valid a theory | verb + noun",
+      [
+        "The experiment helped to validate the theory.",
+        "New data may validate a theory about the universe."
+      ]
+    ]
+  ],
+  "validate results": [
+    [
+      "collocation",
+      "to prove or check that the results of research are correct",
+      "also: confirm results, verify results, yield results NOT for: approve results (less exact), make valid results | verb + noun",
+      [
+        "The second test will validate results from the first.",
+        "Scientists must validate results before they publish them."
+      ]
+    ]
+  ],
+  "vilify an opponent": [
+    [
+      "collocation",
+      "to say very bad things about someone who disagrees with you or competes with you, in order to make people hate them",
+      "also: attack an opponent, smear an opponent, demonize an opponent NOT for: vilify at an opponent | verb + noun (formal)",
+      [
+        "Some newspapers vilified the opponent of the new law.",
+        "It is easy to vilify an opponent instead of answering his argument."
+      ]
+    ]
   ]
 }

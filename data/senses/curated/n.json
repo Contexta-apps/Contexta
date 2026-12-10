@@ -564,5 +564,38 @@
         "She made a notable contribution to science."
       ]
     ]
+  ],
+  "negotiate a deal": [
+    [
+      "collocation",
+      "to discuss the details of an agreement until both sides accept it",
+      "also: close a deal, strike a deal, broker a deal NOT for: discuss a deal, bargain a deal | verb + noun",
+      [
+        "They negotiated a deal to share the costs.",
+        "The manager is trying to negotiate a deal with the union."
+      ]
+    ]
+  ],
+  "negotiate a settlement": [
+    [
+      "collocation",
+      "to discuss until both sides agree and end a legal or political disagreement",
+      "also: reach a settlement, settle a dispute, negotiate a deal NOT for: discuss a settlement, bargain a settlement | verb + noun",
+      [
+        "The two companies negotiated a settlement.",
+        "They are trying to negotiate a settlement out of court."
+      ]
+    ]
+  ],
+  "nominate a candidate": [
+    [
+      "collocation",
+      "to officially suggest a person for a job or for an election",
+      "also: endorse a candidate, put up a candidate, choose a candidate NOT for: name a candidate (less exact), propose a candidate (British English, formal) | verb + noun",
+      [
+        "The party will nominate a candidate in June.",
+        "Each school may nominate a candidate for the prize."
+      ]
+    ]
   ]
 }
