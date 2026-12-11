@@ -11967,8 +11967,8 @@ var DM_PRESETS = {
 /* ═══════ SENSES – ověřené významy slov (statické JSON v data/senses/, bez AI a bez backendu) ═══════ */
 var _sensesState = {};   // písmeno -> objekt se slovy | 'loading' | 'fail'
 function _sensesKeys(intent) {
-  var k = (intent || '').toLowerCase().replace(/\s+/g, ' ').trim().replace(/^to /, '');
-  if (!/^[a-z]+( [a-z]+)*$/.test(k)) return [];
+  var k = (intent || '').toLowerCase().replace(/[\u2018\u2019]/g, "'").replace(/\s+/g, ' ').trim().replace(/^to /, '');
+  if (!/^[a-z]+(['-][a-z]+)*( [a-z]+(['-][a-z]+)*)*$/.test(k)) return [];
   return [k];   // jen přesná shoda (např. "come up with" není "come up")
 }
 function _sensesReady(intent) {
