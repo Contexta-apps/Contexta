@@ -1432,5 +1432,38 @@
         "The captain exuded confidence before the match."
       ]
     ]
+  ],
+  "easier said than done": [
+    [
+      "idiom",
+      "used to say that something is difficult to do, although it sounds simple",
+      "also: that's the hard part, a lot harder than it looks NOT for: more easy said than done, easy said than done | saying (neutral), fixed",
+      [
+        "Stopping work at five o'clock is easier said than done.",
+        "'Just ignore him.' 'That's easier said than done.'"
+      ]
+    ]
+  ],
+  "every cloud has a silver lining": [
+    [
+      "idiom",
+      "used to say that even a bad situation has something good in it",
+      "also: look on the bright side, it's not all bad NOT for: every cloud has silver lining, every cloud has a golden lining | proverb (neutral), fixed",
+      [
+        "I lost my job, but I found a better one; every cloud has a silver lining.",
+        "Don't be sad about the rain; every cloud has a silver lining, and the garden needs the water."
+      ]
+    ]
+  ],
+  "everything but the kitchen sink": [
+    [
+      "idiom",
+      "almost everything you can think of, including things that you do not need",
+      "also: the whole lot, a huge amount of stuff NOT for: everything but a kitchen sink, everything and the kitchen sink | idiom (humorous), fixed",
+      [
+        "She packed everything but the kitchen sink for a weekend trip.",
+        "When my parents come to stay, they bring everything but the kitchen sink."
+      ]
+    ]
   ]
 }
