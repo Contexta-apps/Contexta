@@ -12032,6 +12032,7 @@ function buildWordPlan(intent, fromLang, toName, totalDialogs, nTurns, nExamples
   if (preset && !/^English/i.test(toName)) preset = null;           // presety jsou jen pro angličtinu jako cílový jazyk
   var useCz = preset && fromLang === 'cz';
   var dictSenses = (!preset && (fromLang === 'en' || toName.indexOf('English') === 0)) ? _sensesLookup(intent) : null;
+  if (dictSenses && selectedCEFR === 'A1-A2') dictSenses = dictSenses.slice(0, 3);
   var K = preset ? preset.senses.length : 0;
 
   // 1) turn schedule: never turn 1, never the last turn (final reaction), respects minTurn of each sense, consecutive dialogues differ
@@ -12410,6 +12411,7 @@ function genGenerate() {
     : `PRIORITY IF RULES CONFLICT: 1) correct format and correct language on every line, 2) natural collocations and a logical dialogue, 3) required occurrences of the target word, 4) everything else.`);
 
   P.push(buildWordPlan(intent, fromLang, toName, totalDialogs, nTurns, nExamples, miniCtx));
+  if (cefrLevel === 'A1-A2') P.push('A1-A2 LIMIT (overrides the sentence shapes and idiom rules above, but not the grammar focus): short sentences of about 8-10 words, only very common words, simple idioms only. No conditionals, passive voice or perfect tenses. Textbook-simple sentences are fine.');
 
   P.push(
     `FLASHCARDS AND QUIZ (ONLY after the learner replies 1; the first answer never contains them; build both only from the lesson lines as they now stand, with any corrections; directly before the flashcards a line with only ---, with a blank line before and after it): create INTERACTIVE FLASHCARDS (tap-to-flip) with the flashcards tool, never as plain text: exactly 10 cards (count them before sending), every card with both sides filled in, taken from the dialogues and example sentences (the cards of (2) and (3) word for word, the cards of (1) in dictionary form as described there), in this order: ` +
@@ -13568,14 +13570,6 @@ button.howto-qmark{position:relative;padding:0;background:transparent;cursor:poi
     <div class="howto-step howto-feat"><span class="howto-num">6</span><span><b id="howToH5"></b> <span id="howToF5"></span></span></div>
     <div class="howto-step howto-feat"><span class="howto-num">7</span><span><b id="howToH6"></b> <span id="howToF6"></span></span></div>
     <p class="howto-ai" id="howToAi"></p>
-    <details class="howto-note" lang="en">
-      <summary style="cursor:pointer;padding:6px 0;text-decoration:underline">Sources &amp; licences</summary>
-      <p>Word lists and senses were created with Claude and ChatGPT.</p>
-      <p>Frequency lists: <a href="https://www.newgeneralservicelist.com" target="_blank" rel="noopener">New General Service List 1.2</a> by Browne, Culligan &amp; Phillips, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Adapted (function words removed) and supplemented from <a href="https://github.com/rspeer/wordfreq" target="_blank" rel="noopener">wordfreq</a> by Robyn Speer; these lists are shared under CC BY-SA 4.0.</p>
-      <p>Flags: <a href="https://github.com/twitter/twemoji" target="_blank" rel="noopener">Twemoji</a>, © Twitter and contributors, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>.</p>
-      <p>Senses are based on <a href="https://wordnet.princeton.edu" target="_blank" rel="noopener">WordNet</a>. Its licence:</p>
-      <p>WordNet Release 3.0 This software and database is being provided to you, the LICENSEE, by Princeton University under the following license. By obtaining, using and/or copying this software and database, you agree that you have read, understood, and will comply with these terms and conditions.: Permission to use, copy, modify and distribute this software and database and its documentation for any purpose and without fee or royalty is hereby granted, provided that you agree to comply with the following copyright notice and statements, including the disclaimer, and that the same appear on ALL copies of the software, database and documentation, including modifications that you make for internal use or for distribution. WordNet 3.0 Copyright 2006 by Princeton University. All rights reserved. THIS SOFTWARE AND DATABASE IS PROVIDED "AS IS" AND PRINCETON UNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR IMPLIED. BY WAY OF EXAMPLE, BUT NOT LIMITATION, PRINCETON UNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES OF MERCHANT- ABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR THAT THE USE OF THE LICENSED SOFTWARE, DATABASE OR DOCUMENTATION WILL NOT INFRINGE ANY THIRD PARTY PATENTS, COPYRIGHTS, TRADEMARKS OR OTHER RIGHTS. The name of Princeton University or Princeton may not be used in advertising or publicity pertaining to distribution of the software and/or database. Title to copyright in this software, database and any associated documentation shall at all times remain with Princeton University and LICENSEE agrees to preserve same.</p>
-    </details>
     <div class="howto-contact">
       <p class="howto-note"><span aria-hidden="true">📩</span> <span id="howToMailT"></span> <a href="mailto:contexta.eu@gmail.com">contexta.eu@gmail.com</a></p>
       <p class="howto-note"><span aria-hidden="true">☕</span> <span id="howToCoffee"></span></p>
